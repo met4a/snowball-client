@@ -168,6 +168,89 @@ ones in PLAN.md §2.
 - The click through the real mouse path. The game test calls `SpotifyHud.click` with GUI
   coordinates; the `ChatScreenMixin` inject itself is only exercised by compiling and loading.
 
-## Next
+## Committed: P4 and P6 launcher reliability (`2a28548`)
 
-1. P2: the benchmark harness and launch timing (`PLAN.md` §3, P2).
+Mod update rollback, failed-install clean-up, interrupted-change recovery, running-game guards,
+plain Modrinth errors, damaged-file copies, and the Java detection tests and case fix. On the
+commit's own tree, exported and tested: 212 launcher tests pass and typecheck is clean.
+
+## Committed: P2 measuring (`58eed9a`)
+
+- **The FPS benchmark** is a development-only mod (`client/src/bench`), run by
+  `tools/perf/run-bench.mjs`. The method is in `docs/perf/README.md`, and the results with every
+  table in `docs/perf/results.md`. Raw files are under `docs/perf/raw/`, the frame files gzipped.
+- **Results on this PC:**
+  - **26.2:** FPS BOOST Maximum FPS +11.9% (1% low +24%), and Custom Sky +1.7%. Glass, HUD, Smart
+    Culling and Balanced: no measurable change (each under 0.01 ms a frame).
+  - **1.21.11:** no setting changes the frame rate measurably.
+  - **Launch:** the launcher's part is 0.15–0.2 s and Snowball Client's start-up 0.08–0.16 s, of a
+    12.6–15.6 s launch. The Maximum FPS profile's mods add 0.7–0.9 s.
+  - **So nothing in Snowball changes for speed:** the numbers support no change.
+- **Found and fixed while running it:**
+  - **Both versions shared one game folder.** 1.21.11 then sat all night on the error screen for
+    26.2's world. Each version now has its own folder, and a run that can't reach its world in 5
+    minutes stops.
+  - **The first runs of each session were much slower,** whatever the setting: 11 runs, likely
+    window focus while someone was using the PC. They're kept apart in `docs/perf/raw/excluded/`
+    with the reason. The benchmark now counts the frames drawn while its window isn't in front.
+  - **The launch script waited forever** on Minecraft's first-launch accessibility screen. It now
+    answers it in advance, and closes the game if it gives up.
+- **Not measured:**
+  - 1.8.9 (the benchmark mod needs the modern Fabric API).
+  - The candidate mods and the profiles' own mods.
+  - Cold launches and Java start-up flags.
+  - 1.21.11's default, glass, HUD and culling runs have two clean runs each, not three.
+
+## Committed: P3 launcher (`1050b04`)
+
+- **Look:**
+  - Status colours in the design tokens, checked by the drift test.
+  - The Snowball scene behind the launcher (`appearance.scene`, default on).
+  - Glass panels, buttons and fields.
+- **States:** a dark band behind page titles, one empty-list style, spinners on busy buttons, and
+  Enter on Home plays.
+- **Pages:**
+  - Wider instance cards; a broken instance explains itself.
+  - An "Install optimisation mods" switch, and Settings split into cards.
+- **Screenshots:** `docs/v3/screenshots/launcher/before` (2.1.0) and `after`, at 1280×720 and
+  1920×1080.
+- **Independent reviews of the after set:**
+  - First review: 9 of 16 passed. Mostly the scene's sun as a grey square, and low contrast on
+    the scene.
+  - Second review: 14 of 16 passed.
+    - **The two failures, now fixed:** Home at 1920, where the empty Output left the columns
+      uneven, and Java at 1920, where the memory tiles were narrow.
+    - **Its smaller points, also done:** glass fields, page titles at one height, Settings cards,
+      and a warm sun. `scripts/make-scene.py` makes `scene.jpg`.
+  - The fixes were re-photographed and checked by eye. There was no third review.
+
+## Committed: P5 1.8.9 Lyrics bar (`4f267b7`)
+
+- **What changed:**
+  - The bar's drawing is shared (`lyrics/LyricsBar`).
+  - 1.8.9 gets the Lyrics module, off by default, without the floating words or the title card.
+- **Not run in game on 1.8.9:** there are no automated 1.8.9 game tests.
+- **The rest of P5 wasn't done:** a review of the 2.1.0 features (Custom Sky, Hit Colour, Crystal
+  Glow, HUD, the HUD editor).
+
+## Final checks, December 7, 2026 (before the P2, P3 and P5 commits)
+
+| Check | Result |
+|---|---|
+| `build buildAndCollect` | passes |
+| `-p legacy build` | passes |
+| `:26.2:runClientGameTest` | passes (8 m 17 s) |
+| `:1.21.11:runClientGameTest` | passes (8 m 4 s) |
+| Launcher, P2's own tree | 214 tests pass, typecheck clean |
+| Launcher, P3's tree | 218 tests pass, typecheck clean |
+
+## Open questions for the user
+
+1. **Q11, offline play:** an expired cached session blocks offline play. A fix touches sign-in.
+2. **Spotify and Keystrokes overlap** at their default positions.
+3. **The Snowball scene is on by default** for every player.
+4. **Candidate mods:** benchmark ModernFix, MoreCulling, EBE, Dynamic FPS, C2ME and Async
+   Particles? That's about 10 minutes per mod per version, with the PC left alone, and they'd
+   download from Modrinth.
+5. **Re-run 1.21.11's four two-run configurations** for a third clean run each? About 14 minutes.
+6. **Does P0.5 ship as 2.1.1?**
