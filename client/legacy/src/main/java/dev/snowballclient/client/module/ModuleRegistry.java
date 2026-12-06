@@ -15,6 +15,7 @@ import dev.snowballclient.client.module.client.Skins;
 import dev.snowballclient.client.module.fps.FpsBoost;
 import dev.snowballclient.client.module.fps.SmartCulling;
 import dev.snowballclient.client.module.misc.DiscordPresenceModule;
+import dev.snowballclient.client.module.misc.LyricsModule;
 import dev.snowballclient.client.module.misc.NickHider;
 import dev.snowballclient.client.module.misc.Notifications;
 import dev.snowballclient.client.module.misc.ServerInfo;
@@ -103,6 +104,7 @@ public final class ModuleRegistry {
 		NOTIFICATIONS = m.register(new Notifications());
 		m.register(new SessionTimer());
 		m.register(new SpotifyHud());
+		m.register(new LyricsModule());
 		NICK_HIDER = m.register(new NickHider());
 		m.register(new DiscordPresenceModule("1.8.9"));
 
@@ -123,7 +125,7 @@ public final class ModuleRegistry {
 		m.order(ModuleCategory.CLIENT, "client_hud", "hud_layout", "skins", "fps_counter", "ping_display", "coordinates", "direction_hud",
 				"speed_display", "combo_counter", "reach_display", "memory_usage", "armor_hud", "interface", "menu_3d", "anti_crash");
 		m.order(ModuleCategory.RENDER, "fps_boost", "fullbright", "zoom", "potion_hud", "low_fire", "fov_settings", "render_distance");
-		m.order(ModuleCategory.MISC, "nick_hider", "spotify", "discord_presence", "notifications", "clock", "server_info", "session_timer");
+		m.order(ModuleCategory.MISC, "nick_hider", "spotify", "lyrics", "discord_presence", "notifications", "clock", "server_info", "session_timer");
 		m.order(ModuleCategory.QOL, "keystrokes", "toggle_sprint", "zoom", "snaplook", "waypoints", "nether_travel", "cps_counter", "coordinates");
 	}
 }

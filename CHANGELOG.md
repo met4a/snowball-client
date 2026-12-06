@@ -22,6 +22,10 @@ installer once.
     disappearing. Turn off "When Spotify is closed" to hide it as before.
   - When Spotify can't be read, the card says why: PowerShell not working on
     Windows, or macOS needing permission under Privacy & Security, Automation.
+- **Lyrics on 1.8.9.** The Lyrics bar is in 1.8.9's Snowball menu too: the
+  line being sung, word by word, with the same colour, timing and width
+  settings. The words floating in the world and the song's title card stay on
+  the newer versions.
 - **The launcher looks like Snowball.**
   - A sunset from Snowball's world sits behind it, and its panels are glass,
     like the menus in game. Turn off "Snowball scene" in Settings for a plain
