@@ -87,6 +87,40 @@ describe('ModManager', () => {
     expect(after.map((i) => i.code)).not.toContain('duplicate');
   });
 
+  it("says before launch when a mod's breaks list matches another mod, as Fabric would stop the game", async () => {
+    const game = tempDir();
+    const mods = join(game, 'mods');
+    mkdirSync(mods, { recursive: true });
+    const jar = (meta: object) => makeZip({ 'fabric.mod.json': JSON.stringify(meta) });
+    // Sodium 0.9.4-beta.1 for 26.2, as published, and the newest Iris for 26.2.
+    writeFileSync(join(mods, 'sodium.jar'), jar({ id: 'sodium', name: 'Sodium', version: '0.9.4-beta.1+mc26.2', breaks: { iris: '<=1.11.4', embeddium: '*', broken: 42 } }));
+    writeFileSync(join(mods, 'iris.jar'), jar({ id: 'iris', name: 'Iris', version: '1.11.4+mc26.2', depends: { sodium: '*' } }));
+    const manager = new ModManager();
+    let list = await manager.list(game);
+    expect(list.find((m) => m.id === 'sodium')?.breaks).toEqual({ iris: '<=1.11.4', embeddium: '*' });
+    const clash = manager.analyze(list, '26.2', 'fabric').filter((i) => i.code === 'breaks');
+    expect(clash).toEqual([{
+      severity: 'error',
+      code: 'breaks',
+      message: "Sodium 0.9.4-beta.1+mc26.2 doesn't work with Iris 1.11.4+mc26.2, so Minecraft won't start. Update Iris, or use another version of Sodium.",
+      files: ['sodium.jar', 'iris.jar'],
+    }]);
+
+    // A newer Iris, a turned-off Iris, a version that is not a number, or a Forge instance: no clash.
+    writeFileSync(join(mods, 'iris.jar'), jar({ id: 'iris', name: 'Iris', version: '1.11.5+mc26.2' }));
+    expect(manager.analyze(await manager.list(game), '26.2', 'fabric').some((i) => i.code === 'breaks')).toBe(false);
+    writeFileSync(join(mods, 'iris.jar'), jar({ id: 'iris', name: 'Iris', version: 'mc26.2-1.11.4' }));
+    expect(manager.analyze(await manager.list(game), '26.2', 'fabric').some((i) => i.code === 'breaks')).toBe(false);
+    writeFileSync(join(mods, 'iris.jar'), jar({ id: 'iris', name: 'Iris', version: '1.11.4' }));
+    await manager.setEnabled(game, 'iris.jar', false);
+    list = await manager.list(game);
+    expect(manager.analyze(list, '26.2', 'fabric').some((i) => i.code === 'breaks')).toBe(false);
+    await manager.setEnabled(game, 'iris.jar.disabled', true);
+    list = await manager.list(game);
+    expect(manager.analyze(list, '26.2', 'quilt').some((i) => i.code === 'breaks')).toBe(true);
+    expect(manager.analyze(list, '26.2', 'forge').some((i) => i.code === 'breaks')).toBe(false);
+  });
+
   it('detects known rendering conflicts', async () => {
     const game = tempDir();
     mkdirSync(join(game, 'mods'), { recursive: true });

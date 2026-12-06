@@ -15,7 +15,7 @@ import { fabricApiFor, usesLegacyFabric } from './minecraft/fabricFamily.js';
 import type { VersionJson } from './minecraft/types.js';
 import { usesLwjgl2, VersionManager } from './minecraft/VersionManager.js';
 import { ModLoaderRegistry } from './modloader/ModLoaderRegistry.js';
-import { ModManager } from './mods/ModManager.js';
+import { ModManager, type ModIssue } from './mods/ModManager.js';
 import { ModrinthService } from './mods/Modrinth.js';
 import { getProfile, installProfile, PERFORMANCE_PROFILES, resolveProfile } from './performance/PerformanceProfiles.js';
 import { scanJars, type ScanReport } from './security/ModScanner.js';
@@ -377,9 +377,37 @@ export class Launcher extends EventEmitter {
     const modsReady = this.prepareMods(instanceId, config, gameDir, signal, stage);
     const [javaPath, core] = await Promise.all([javaFound, modsReady, filesChecked]);
 
-    const issues = this.mods.analyze(await this.mods.list(gameDir), mc, config.loader).filter((i) => i.severity === 'error');
+    let issues = this.mods.analyze(await this.mods.list(gameDir), mc, config.loader).filter((i) => i.severity === 'error');
+    if (await this.repairProfileClash(instanceId, issues, signal)) {
+      issues = this.mods.analyze(await this.mods.list(gameDir), mc, config.loader).filter((i) => i.severity === 'error');
+    }
     if (issues.length) throw new LaunchBlockedError(issues.map((i) => i.message));
     return { config: await this.instances.load(instanceId), version, javaPath, clientJar: core.clientJar };
+  }
+
+  /**
+   * Mods a performance profile installed that refuse each other (Sodium 0.9.4-beta.1 refuses Iris
+   * 1.11.4 on 26.2) are repaired by installing the profile again, which picks releases. Only the
+   * launcher's own files are replaced, and only when the player lets profiles download mods.
+   * Returns true when the profile was installed again.
+   */
+  private async repairProfileClash(instanceId: string, issues: ModIssue[], signal?: AbortSignal): Promise<boolean> {
+    const clashes = issues.filter((i) => i.code === 'breaks');
+    if (!clashes.length) return false;
+    const config = await this.instances.load(instanceId);
+    if (config.performanceProfile === 'none' || !this.settings.get().performance.installMods) return false;
+    const managed = new Set(config.managedMods);
+    if (!clashes.every((i) => i.files.some((f) => managed.has(f.replace(/\.disabled$/i, ''))))) return false;
+    this.progress(instanceId, 'Applying performance profile');
+    this.activity.add(instanceId, 'info', 'Two optimisation mods of the performance profile refuse each other; installing the profile again');
+    try {
+      await this.applyPerformanceProfile(instanceId, config.performanceProfile, signal);
+      return true;
+    } catch (err) {
+      if (signal?.aborted) throw err;
+      log.warn('Could not repair the performance profile', { instanceId, error: (err as Error).message });
+      return false;
+    }
   }
 
   /** Fabric API, the client's mod requests, a performance profile, then Snowball Client itself. */

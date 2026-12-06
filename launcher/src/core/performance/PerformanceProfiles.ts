@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import type { DownloadManager } from '../download/DownloadManager.js';
 import type { PerformanceProfileId } from '../instance/InstanceManager.js';
 import { getLogger } from '../logging/Logger.js';
+import { pickVersion, type ModrinthVersion } from '../mods/Modrinth.js';
 import { folderProtection } from '../snowball/protection.js';
 import { safeJoin, sanitizeFileName } from '../util/paths.js';
 
@@ -36,7 +37,7 @@ const IRIS: OptimizationMod = { slug: 'iris', modId: 'iris', name: 'Iris Shaders
 export const PERFORMANCE_PROFILES: PerformanceProfile[] = [
   { id: 'balanced', name: 'Balanced', description: 'Rendering, logic and memory optimisations with no visual changes.', mods: [SODIUM, LITHIUM, FERRITE] },
   { id: 'fps-boost', name: 'FPS Boost', description: 'Balanced plus faster HUD rendering and entity culling.', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST, ENTITY_CULLING] },
-  { id: 'maximum-fps', name: 'Maximum FPS', description: 'Everything in FPS Boost plus load-time fixes where available.', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST, ENTITY_CULLING, MODERNFIX] },
+  { id: 'maximum-fps', name: 'Maximum FPS', description: 'Everything in FPS Boost, plus ModernFix on the Minecraft versions it supports (not 1.21.11 or 26.2).', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST, ENTITY_CULLING, MODERNFIX] },
   { id: 'visual-quality', name: 'Visual Quality', description: 'Sodium with Iris for shader packs, plus memory savings.', mods: [SODIUM, IRIS, FERRITE, IMMEDIATELY_FAST] },
 ];
 
@@ -67,14 +68,14 @@ export interface ResolvedFile {
   size?: number;
 }
 
-interface ModrinthVersion {
-  version_number: string;
-  files: Array<{ url: string; filename: string; primary: boolean; size: number; hashes: { sha1?: string } }>;
-}
-
 const MODRINTH_API = 'https://api.modrinth.com/v2';
 
-/** Looks up the newest compatible file for each mod of a profile on Modrinth. */
+/**
+ * Looks up the file for each mod of a profile on Modrinth: the newest release for this exact
+ * Minecraft version and loader, or the newest beta when a mod has no release. Betas came first
+ * until 2.1.0, and a beta can refuse a mod its release accepts: Sodium 0.9.4-beta.1 for 26.2
+ * declares that it breaks Iris 1.11.4, the newest Iris for 26.2, so Visual Quality failed to start.
+ */
 export async function resolveProfile(profile: PerformanceProfile, minecraftVersion: string, loader: 'fabric' | 'quilt', downloads: Pick<DownloadManager, 'fetchJson'>): Promise<{ files: ResolvedFile[]; unavailable: OptimizationMod[] }> {
   const files: ResolvedFile[] = [];
   const unavailable: OptimizationMod[] = [];
@@ -89,7 +90,7 @@ export async function resolveProfile(profile: PerformanceProfile, minecraftVersi
       unavailable.push(mod);
       continue;
     }
-    const version = Array.isArray(versions) ? versions[0] : undefined;
+    const version = pickVersion(Array.isArray(versions) ? versions : [], minecraftVersion, loaders);
     const file = version?.files?.find((f) => f.primary) ?? version?.files?.[0];
     if (!file || !/^https:\/\/cdn\.modrinth\.com\//.test(file.url) || !/\.jar$/i.test(file.filename)) {
       unavailable.push(mod);

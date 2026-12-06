@@ -1,7 +1,17 @@
 # Snowball 3.0: audit and plan (Phase 0)
 
-Status: **waiting for your approval.** Nothing in the product has changed yet. Branch:
+Status: **approved 2026-12-06 with the recommended answers to all ten questions (§6).** Branch:
 `claude/v3-audit-5b5569` (a worktree, not pushed). Written 2026-12-06 against 2.1.0 (`4c03566`).
+Progress is in `PROGRESS.md`.
+
+Added after approval:
+- §2.2.7 was corrected once P0.5 ran: the live path to the Sodium/Iris bug is the Mods page's
+  update check, not the profiles.
+- The user asked for "OneClient's FPS boost". It is a bundle of mods, not a setting. Snowball's
+  profiles already have most of it. C2ME and Async Particles join MoreCulling as benchmark
+  candidates in P2, and go into a profile only with numbers and your yes. Noxesium (Noxcrew's
+  servers only) and OptiFine (its licence forbids redistribution) are left out. Nothing from
+  OneClient's code or UI is copied.
 
 Everything marked *verified* was checked in this session against the code, by running the build,
 or from the sources listed. Everything marked *to measure* or *to test* has not been, and is
@@ -150,21 +160,27 @@ either. The Spotify Web API could, but it can't be offered to every player:
    modules, opens every disabled jar in `mods/` (`ModScanner.disabledMods`), loads custom capes,
    and starts Spotify and presence threads. *To measure* with a timer around it.
 6. **The game's part of launch time is not measured at all**: JVM start to title screen.
-7. **A live bug: Visual Quality on 26.2 should fail to start** (inferred from metadata; not
-   launched).
-   - What the profile installer does: it takes the first version Modrinth lists, betas included
-     (`PerformanceProfiles.ts:92`). The mod browser already prefers releases (`pickVersion` in
-     `Modrinth.ts`).
-   - What it gets today on 26.2 is Sodium `0.9.4-beta.1` (2026-11-24).
-     - Its `fabric.mod.json` says `"breaks": {"iris": "<=1.11.4"}`.
-     - The newest Iris for 26.2 is `1.11.4`.
-     - Fabric treats a matching `breaks` as a hard failure.
-   - The release, Sodium `0.9.2`, only breaks Iris `<=1.11.2`, so it would work.
-   - I checked all three facts myself against Modrinth's API and Sodium's source at both tags.
-   - Who is hit: players who turned on "Install optimisation mods" (off by default) and pick
-     Visual Quality in the launcher, or the Quality Boost preset in game (`FpsBoost.java:201`),
-     on 26.2 since 2026-11-24.
-   - 1.21.11 is fine today, but it also gets a Sodium beta.
+7. **A live bug: a Sodium beta that stops Iris from starting on 26.2.** Since 2026-11-24 the
+   newest Sodium for 26.2 is `0.9.4-beta.1`.
+   - Its `fabric.mod.json` says `"breaks": {"iris": "<=1.11.4"}`, and the newest Iris for 26.2
+     is `1.11.4`.
+   - **Verified by running it** (after approval, P0.5): Fabric refuses to start with
+     "Incompatible mods found!". With the release, Sodium `0.9.2`, the same Iris loads and the menu
+     game test passes.
+   - **The path players can actually hit is the Mods page's update check.**
+     - It asks Modrinth's `version_files/update` with no release-channel filter.
+     - For someone on Sodium 0.9.2 (which Browse installs, since it prefers releases), Modrinth
+       answers `0.9.4-beta.1`, and the launcher offers it as an update. I checked this against the
+       live API.
+     - Updating gives a game that won't start.
+   - **The profile installer has the same flaw**: it takes the first version Modrinth lists,
+     betas included (`PerformanceProfiles.ts:92`). But it only downloads when
+     `performance.installMods` is on.
+     - That setting is off by default, and **the launcher has never had a switch for it** (git
+       history of the renderer), so only a hand-edited `settings.json` reaches this path.
+     - The website's FAQ tells players to turn on "Install optimisation mods" in Settings
+       (`website/index.html:521`), which they can't do. That is handled in P3.
+   - 1.21.11 is fine today: its Sodium beta only breaks Iris `<=1.10.7`.
 8. **Maximum FPS installs exactly what FPS Boost does.** Its extra mod, ModernFix, has no Fabric
    build for 26.2 or 1.21.11; I checked the API, and the research found that its author has
    stopped Fabric support for new versions. The in-game Max FPS preset still differs through its
@@ -258,12 +274,17 @@ Each milestone ends with the full check from the brief (§5 of it):
 - Profile mods resolve release-first, through the same `pickVersion` the mod browser uses, with a
   beta only when a mod has no release for that version. Today that picks Sodium 0.9.2 on 26.2 and
   0.8.14 on 1.21.11; the other profile mods' newest builds are already releases.
+- The Mods page's update check asks for releases only for a mod installed as a release (Modrinth's
+  `version_types` filter). A mod already on a beta is still offered newer betas.
 - Before launch, the launcher checks the installed mods' `breaks` against each other. Today
-  `ModManager.analyze` checks loader, version and known conflicts, but not `breaks`. A clash gets
-  a plain message and a one-click fix instead of Fabric's crash.
+  `ModManager.analyze` checks loader, version and known conflicts, but not `breaks`.
+  - A clash gets a plain message naming both mods, instead of Fabric's error window.
+  - When the clash is between files a performance profile installed, the profile is installed
+    again (now release-first) before launch, so it repairs itself.
 - Tests with the two Sodium version lists as fixtures.
-- It is a fix to what 2.1.0 players can hit today. Whether it ships alone as 2.1.1 is your call
-  (Q10).
+- It is a fix to what 2.1.0 players can hit today through the update check. Whether it ships alone
+  as 2.1.1 is your call (Q10).
+- *Done; see PROGRESS.md.*
 
 ### P1: Spotify (no sign-in, kept)
 
@@ -383,6 +404,9 @@ driver; Q7), and what couldn't be measured.
 - **Fastest path to playing:** already one click. Kept, with a test of it in the screenshot run
   (open the launcher, then Play is focused and enabled). Enter on Home starts the selected
   instance.
+- **"Install optimisation mods" switch** in Settings, default off. The core has had this setting
+  since 1.4.0 and the website tells players to use it, but the launcher never showed it (§2.2.7).
+  It goes in only after P0.5's fix, since it is the door to the profile installer.
 - **Navigation:** no change proposed. Any later proposal comes with before-and-after screenshots
   first.
 - **`app.ts`:** pages move into `renderer/pages/*.ts` only as each page is reworked; shared

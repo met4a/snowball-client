@@ -27,6 +27,8 @@ export interface ModInfo {
   depends?: string[];
   /** Mod ids this jar makes available: its own, declared "provides" and bundled jar-in-jar mods. */
   provides?: string[];
+  /** Fabric's "breaks": mod id to the versions this mod refuses to run with (the loader stops the game). */
+  breaks?: Record<string, string | string[]>;
   /** Set for the Fabric API a Snowball instance needs ("required"); it can be updated but not removed or turned off. */
   protection?: Protection;
   error?: string;
@@ -41,7 +43,7 @@ export interface MissingDependency {
 
 export interface ModIssue {
   severity: 'error' | 'warning';
-  code: 'duplicate' | 'wrong-loader' | 'minecraft-version' | 'conflict' | 'unreadable' | 'vanilla' | 'missing-dependency';
+  code: 'duplicate' | 'wrong-loader' | 'minecraft-version' | 'conflict' | 'breaks' | 'unreadable' | 'vanilla' | 'missing-dependency';
   message: string;
   files: string[];
   dependency?: MissingDependency;
@@ -117,7 +119,7 @@ export async function readModMetadata(path: string): Promise<Omit<ModInfo, 'file
     if (fabric) {
       const j = JSON.parse(fabric.replace(/^﻿/, '')) as Record<string, any>;
       const depends = j.depends && typeof j.depends === 'object' && !Array.isArray(j.depends) ? requiredIds(Object.keys(j.depends)) : [];
-      return { id: str(j.id), name: str(j.name) ?? str(j.id) ?? fallbackName, version: str(j.version), loader: 'fabric', minecraft: j.depends?.minecraft, depends, provides: jarProvides(zip) };
+      return { id: str(j.id), name: str(j.name) ?? str(j.id) ?? fallbackName, version: str(j.version), loader: 'fabric', minecraft: j.depends?.minecraft, depends, provides: jarProvides(zip), breaks: fabricBreaks(j.breaks) };
     }
     const quilt = zip.readText('quilt.mod.json');
     if (quilt) {
@@ -153,6 +155,28 @@ function str(v: unknown): string | null {
 }
 
 const asArray = (v: unknown): any[] => (Array.isArray(v) ? v : []);
+
+/** The "breaks" table of a fabric.mod.json, keeping only well-formed entries (a string or a list of strings). */
+function fabricBreaks(raw: unknown): Record<string, string | string[]> | undefined {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return undefined;
+  const out: Record<string, string | string[]> = {};
+  for (const [id, predicate] of Object.entries(raw as Record<string, unknown>).slice(0, 200)) {
+    if (id.length > 100) continue;
+    if (typeof predicate === 'string') out[id] = predicate;
+    else if (Array.isArray(predicate) && predicate.every((p) => typeof p === 'string')) out[id] = predicate as string[];
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
+/**
+ * Whether a "breaks" entry matches an installed version. Only versions that start with a number are
+ * compared: Fabric compares other version strings by exact text, and a wrong "yes" here would stop a
+ * game the loader would have started.
+ */
+export function breaksVersion(version: string | null, predicate: string | string[]): boolean {
+  if (!version || !/^v?\d/i.test(version.trim())) return false;
+  return matchesFabricPredicate(version, predicate);
+}
 
 function requiredIds(ids: unknown[]): string[] {
   return [...new Set(ids.filter((id): id is string => typeof id === 'string' && id.length > 0 && id.length <= 100 && !BUILTIN_DEPENDENCIES.has(id)))];
@@ -304,6 +328,23 @@ export class ModManager {
     }
     for (const [id, list] of byId) {
       if (list.length > 1) issues.push({ severity: 'error', code: 'duplicate', message: `Mod "${id}" is installed ${list.length} times.`, files: list.map((m) => m.fileName) });
+    }
+    // A mod's own "breaks" list: Fabric refuses to start when an installed mod matches it, with an
+    // error players rarely understand. Saying it here, before launch, names both mods.
+    if (loader === 'fabric' || loader === 'quilt') {
+      for (const m of enabled) {
+        for (const [id, predicate] of Object.entries(m.breaks ?? {})) {
+          for (const other of byId.get(id) ?? []) {
+            if (other === m || !breaksVersion(other.version, predicate)) continue;
+            issues.push({
+              severity: 'error',
+              code: 'breaks',
+              message: `${m.name} ${m.version ?? ''} doesn't work with ${other.name} ${other.version}, so Minecraft won't start. Update ${other.name}, or use another version of ${m.name}.`.replace(/ {2,}/g, ' '),
+              files: [m.fileName, other.fileName],
+            });
+          }
+        }
+      }
     }
     for (const rule of CONFLICT_RULES) {
       const a = byId.get(rule.modA);

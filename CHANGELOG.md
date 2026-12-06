@@ -9,6 +9,25 @@ installer once.
 
 ---
 
+## Unreleased
+
+### Fixed
+- **Updating Sodium could stop Minecraft 26.2 from starting with Iris.** The
+  Mods page offered Sodium's newest test build (0.9.4-beta.1), which refuses to
+  run with the newest Iris for 26.2, so the game stopped with "Incompatible
+  mods found". A mod you have as a full release is now only offered full
+  releases. Mods already on a test build still get newer test builds.
+- **Two mods that refuse each other are named before you play**, instead of
+  Minecraft's error window: the launcher says which mod won't run with which,
+  and what to do. When both came from a performance profile, Snowball fixes it
+  itself by installing the profile again.
+- Performance profiles install full releases, and only take a test build when
+  a mod has no release for your Minecraft version.
+- The Maximum FPS profile now says what it does. On 1.21.11 and 26.2 it is the
+  same as FPS Boost, because ModernFix has no build for them.
+
+---
+
 ## 2.1.0
 
 ### What's new

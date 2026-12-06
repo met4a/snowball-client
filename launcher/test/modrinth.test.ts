@@ -194,11 +194,40 @@ describe('Modrinth installs and updates', () => {
     const service = new ModrinthService(http as never, new ModManager());
     const target = { gameDir: dir, minecraftVersion: '1.21.1', loader: 'quilt' as const };
     expect(await service.checkUpdates(target)).toEqual([{ fileName: 'sodium-0.5.jar.disabled', projectId: 'sodium', currentVersion: '0.5', newVersion: '0.6.0' }]);
-    expect(requested).toMatchObject({ loaders: ['quilt', 'fabric'], game_versions: ['1.21.1'] });
+    // Installed as a release, so only releases are offered.
+    expect(requested).toMatchObject({ loaders: ['quilt', 'fabric'], game_versions: ['1.21.1'], version_types: ['release'] });
     const result = await service.update(target, 'sodium-0.5.jar.disabled');
     expect(result.newFile).toBe('sodium-0.6.0.jar.disabled');
     expect(existsSync(join(dir, 'mods', 'sodium-0.5.jar.disabled'))).toBe(false);
     expect(existsSync(join(dir, 'mods', 'sodium-0.6.0.jar.disabled'))).toBe(true);
+  });
+
+  it('offers a mod on a release only releases, and a mod on a beta any newer build', async () => {
+    // Sodium's newest 26.2 build was a beta that refused Iris 1.11.4; a player on the release must
+    // not be offered it as an update.
+    const dir = gameDir();
+    writeFileSync(join(dir, 'mods', 'sodium.jar'), jarFor('sodium.jar'));
+    writeFileSync(join(dir, 'mods', 'iris.jar'), jarFor('iris.jar'));
+    const sodiumHash = await sha1File(join(dir, 'mods', 'sodium.jar'));
+    const irisHash = await sha1File(join(dir, 'mods', 'iris.jar'));
+    const asked: any[] = [];
+    const http = fakeHttp({}, {
+      '/version_files': () => ({
+        [sodiumHash]: version('s1', 'sodium', '0.9.2', { version_type: 'release', date_published: '2026-09-11T00:00:00Z' }),
+        [irisHash]: version('i1', 'iris', '1.12.0-beta.1', { version_type: 'beta', date_published: '2026-11-01T00:00:00Z' }),
+      }),
+      '/version_files/update': (body) => {
+        asked.push(body);
+        return body.version_types
+          ? {}
+          : { [irisHash]: version('i2', 'iris', '1.12.0-beta.2', { version_type: 'beta', date_published: '2026-11-30T00:00:00Z' }) };
+      },
+    });
+    const service = new ModrinthService(http as never, new ModManager());
+    const updates = await service.checkUpdates({ gameDir: dir, minecraftVersion: '1.21.1', loader: 'fabric' });
+    expect(updates.map((u) => [u.projectId, u.newVersion])).toEqual([['iris', '1.12.0-beta.2']]);
+    expect(asked.find((b) => b.version_types)?.hashes).toEqual([sodiumHash]);
+    expect(asked.find((b) => !b.version_types)?.hashes).toEqual([irisHash]);
   });
 
   it('maps search results and drops icons from other hosts', async () => {
