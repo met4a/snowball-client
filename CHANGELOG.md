@@ -22,6 +22,17 @@ installer once.
     disappearing. Turn off "When Spotify is closed" to hide it as before.
   - When Spotify can't be read, the card says why: PowerShell not working on
     Windows, or macOS needing permission under Privacy & Security, Automation.
+- **The launcher looks like Snowball.**
+  - A sunset from Snowball's world sits behind it, and its panels are glass,
+    like the menus in game. Turn off "Snowball scene" in Settings for a plain
+    background; a picture of your own still replaces it.
+  - Home is about Play. Enter plays the instance shown, and until you press
+    Play the output box only says what it will show.
+  - Buttons show a small spinner while they work. Empty lists, the warning,
+    success and error colours, and the instance cards all match from page to
+    page.
+- **"Install optimisation mods"** is in Settings. Turn it on to let performance
+  profiles download their mods from Modrinth.
 
 ### Fixed
 - **Play/pause could pause the wrong app on Windows.** It pressed the
@@ -55,6 +66,8 @@ installer once.
   Browse pages, instead of "fetch failed".
 - **A damaged settings or accounts file is kept** beside the fresh one, instead
   of being overwritten.
+- **A broken instance says what is wrong** and offers its folder, so its worlds
+  can be kept safe.
 
 ---
 

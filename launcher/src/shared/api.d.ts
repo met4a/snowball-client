@@ -151,6 +151,8 @@ declare namespace Snowball {
       density: 'cosy' | 'compact';
       /** A picture behind the launcher. The file itself lives in the data folder. */
       background: { enabled: boolean; opacity: number; blur: number };
+      /** Snowball's own scene behind the launcher when no picture of the player's is set. */
+      scene: boolean;
     };
     downloads: { concurrency: number; retries: number };
     java: { autoDownloadRuntime: boolean; defaultMaxMemoryMb: number | null };

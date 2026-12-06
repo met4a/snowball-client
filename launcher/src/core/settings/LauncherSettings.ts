@@ -13,6 +13,8 @@ export interface LauncherSettings {
     density: 'cosy' | 'compact';
     /** A picture behind the launcher. The file itself lives in the data folder. */
     background: { enabled: boolean; opacity: number; blur: number };
+    /** Snowball's own scene behind the launcher when no picture of the player's is set (the website's sunset). */
+    scene: boolean;
   };
   downloads: { concurrency: number; retries: number };
   java: { autoDownloadRuntime: boolean; defaultMaxMemoryMb: number | null };
@@ -41,6 +43,7 @@ export function defaultSettings(): LauncherSettings {
       accent: '#7fcbff',
       density: 'cosy',
       background: { enabled: false, opacity: 35, blur: 0 },
+      scene: true,
     },
     downloads: { concurrency: 8, retries: 3 },
     java: { autoDownloadRuntime: true, defaultMaxMemoryMb: null },
@@ -74,6 +77,7 @@ export function normalizeSettings(raw: unknown): LauncherSettings {
         opacity: int(r.appearance?.background?.opacity, 0, 100, d.appearance.background.opacity),
         blur: int(r.appearance?.background?.blur, 0, 40, d.appearance.background.blur),
       },
+      scene: bool(r.appearance?.scene, d.appearance.scene),
     },
     downloads: { concurrency: int(r.downloads?.concurrency, 1, 32, d.downloads.concurrency), retries: int(r.downloads?.retries, 0, 10, d.downloads.retries) },
     java: {
