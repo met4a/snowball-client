@@ -199,7 +199,8 @@ commit's own tree, exported and tested: 212 launcher tests pass and typecheck is
   - 1.8.9 (the benchmark mod needs the modern Fabric API).
   - The candidate mods and the profiles' own mods.
   - Cold launches and Java start-up flags.
-  - 1.21.11's default, glass, HUD and culling runs have two clean runs each, not three.
+  - 1.21.11's default, glass Lite, glass Off, HUD off and culling off have two clean runs
+    each, not three.
 
 ## Committed: P3 launcher (`1050b04`)
 
@@ -252,5 +253,5 @@ commit's own tree, exported and tested: 212 launcher tests pass and typecheck is
 4. **Candidate mods:** benchmark ModernFix, MoreCulling, EBE, Dynamic FPS, C2ME and Async
    Particles? That's about 10 minutes per mod per version, with the PC left alone, and they'd
    download from Modrinth.
-5. **Re-run 1.21.11's four two-run configurations** for a third clean run each? About 14 minutes.
+5. **Re-run 1.21.11's five two-run configurations** for a third clean run each? About 17 minutes.
 6. **Does P0.5 ship as 2.1.1?**
