@@ -1,4 +1,4 @@
-import { readJson, writeJsonAtomic } from '../util/fsutil.js';
+import { keepCorruptCopy, readJson, writeJsonAtomic } from '../util/fsutil.js';
 import { getLogger } from '../logging/Logger.js';
 
 const log = getLogger('settings');
@@ -109,7 +109,10 @@ export class SettingsStore {
 
   async load(): Promise<LauncherSettings> {
     const result = await readJson(this.file);
-    if (!result.ok && result.reason === 'malformed') log.warn('settings.json was malformed; defaults will be used', { error: result.error });
+    if (!result.ok && result.reason === 'malformed') {
+      const copy = await keepCorruptCopy(this.file);
+      log.warn('settings.json was malformed; defaults will be used, and a copy was kept', { error: result.error, copy });
+    }
     this.current = normalizeSettings(result.ok ? result.value : undefined);
     return this.current;
   }

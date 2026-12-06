@@ -8,7 +8,7 @@ import { fabricApiFor, usesLegacyFabric } from '../minecraft/fabricFamily.js';
 import { sha1File } from '../util/fsutil.js';
 import { assertModChangeAllowed } from '../snowball/protection.js';
 import { safeJoin, sanitizeFileName } from '../util/paths.js';
-import { readModMetadata, type ModInfo, type ModManager } from './ModManager.js';
+import { BACKUP_SUFFIX, readModMetadata, STAGED_SUFFIX, type ModInfo, type ModManager } from './ModManager.js';
 import { compareVersions } from './versionRange.js';
 
 const log = getLogger('modrinth');
@@ -241,9 +241,20 @@ export class ModrinthService {
       if (newFile !== fileName && (existsSync(safeJoin(modsDir, jarName)) || existsSync(safeJoin(modsDir, `${jarName}.disabled`)))) {
         throw new ModInstallError(`Cannot update: ${jarName} already exists in this instance.`);
       }
-      await this.http.downloadAll([{ url: file.url, dest: safeJoin(modsDir, `${jarName}.part-update`), sha1: file.hashes.sha1, size: file.size, label: jarName }], signal);
-      await rm(safeJoin(modsDir, fileName));
-      await rename(safeJoin(modsDir, `${jarName}.part-update`), safeJoin(modsDir, newFile));
+      const staged = safeJoin(modsDir, `${jarName}${STAGED_SUFFIX}`);
+      const backup = safeJoin(modsDir, `${fileName}${BACKUP_SUFFIX}`);
+      await this.http.downloadAll([{ url: file.url, dest: staged, sha1: file.hashes.sha1, size: file.size, label: jarName }], signal);
+      // The old version is set aside, not deleted, until the new one is in place: a failure (or the
+      // launcher stopping) in between can always go back to it (see ModManager.recoverInterrupted).
+      await rename(safeJoin(modsDir, fileName), backup);
+      try {
+        await rename(staged, safeJoin(modsDir, newFile));
+      } catch (err) {
+        await rename(backup, safeJoin(modsDir, fileName)).catch(() => undefined);
+        await rm(staged, { force: true });
+        throw new ModInstallError(`Could not put the new version of ${fileName} in place (${(err as Error).message}), so the old one was kept.`);
+      }
+      await rm(backup, { force: true });
       log.info(`Updated ${fileName} to ${newFile}`);
       return { oldFile: fileName, newFile, version: next.version_number };
     });
@@ -351,7 +362,14 @@ export class ModrinthService {
       }
       tasks.push({ url: file.url, dest, sha1: file.hashes.sha1, size: file.size, label: entry.title, root: entry.root });
     }
-    await this.http.downloadAll(tasks.map(({ root: _root, ...task }) => task), signal);
+    try {
+      await this.http.downloadAll(tasks.map(({ root: _root, ...task }) => task), signal);
+    } catch (err) {
+      // A mod without its dependencies (or the other way round) is worse than nothing: every file this
+      // install added is taken out again, so the instance is as it was.
+      for (const task of tasks) await rm(task.dest, { force: true });
+      throw err;
+    }
 
     // Last line of defence against duplicates: a jar whose mod id is already present is removed again.
     const added: string[] = [];

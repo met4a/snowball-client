@@ -43,6 +43,18 @@ installer once.
   a mod has no release for your Minecraft version.
 - The Maximum FPS profile now says what it does. On 1.21.11 and 26.2 it is the
   same as FPS Boost, because ModernFix has no build for them.
+- **Updating a mod can no longer lose it.** The old version is kept until the
+  new one is in place, and put back if anything goes wrong. A mod that comes
+  with other mods it needs is installed whole or not at all.
+- **A download cut off half way is cleaned up** the next time Snowball starts or
+  you press Play, and an update that was cut off is undone.
+- **Mods can't be changed while the game is running.** Turning them on or off,
+  adding, removing and applying a performance profile now wait for the game to
+  close, as installing and updating already did.
+- **No internet, or Modrinth busy, is said in plain words** on the Mods and
+  Browse pages, instead of "fetch failed".
+- **A damaged settings or accounts file is kept** beside the fresh one, instead
+  of being overwritten.
 
 ---
 

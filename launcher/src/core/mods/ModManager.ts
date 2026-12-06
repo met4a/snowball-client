@@ -79,6 +79,10 @@ export function describeDependency(id: string): MissingDependency {
 }
 
 const DISABLED_SUFFIX = '.disabled';
+/** A mod update's new jar, downloaded and checked, waiting to replace the old one. */
+export const STAGED_SUFFIX = '.part-update';
+/** The old jar of a mod update, kept aside until the new one is in place. */
+export const BACKUP_SUFFIX = '.bak-update';
 
 /** Minimal TOML reader for mods.toml / neoforge.mods.toml: [[mods]] and [[dependencies.x]] tables of key = value. */
 export function parseModsToml(text: string): { mods: Array<Record<string, string>>; dependencies: Record<string, Array<Record<string, string>>> } {
@@ -242,6 +246,47 @@ export class ModManager {
       if (p) mod.protection = p;
     }
     return out.sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  /**
+   * Finishes or undoes a mod change the launcher was in the middle of when it stopped (closed,
+   * killed, the power went):
+   * - a download still under way (`*.part`) or done but not yet put in place (`*.part-update`) is
+   *   deleted
+   * - an old version set aside by an update (`*.bak-update`) is put back, unless that mod is already
+   *   in the folder again (the update finished and only the clean-up was missed)
+   *
+   * Run only when nothing else can be writing the folder: at start-up and before a launch.
+   * Returns what it did, in words.
+   */
+  async recoverInterrupted(gameDir: string): Promise<string[]> {
+    const dir = this.modsDir(gameDir);
+    if (!existsSync(dir)) return [];
+    const names = (await readdir(dir, { withFileTypes: true })).filter((e) => e.isFile()).map((e) => e.name);
+    const unfinished = names.filter((n) => /\.part$/i.test(n) || n.toLowerCase().endsWith(STAGED_SUFFIX));
+    const setAside = names.filter((n) => n.toLowerCase().endsWith(BACKUP_SUFFIX));
+    if (!unfinished.length && !setAside.length) return [];
+    const done: string[] = [];
+    for (const name of unfinished) {
+      await rm(join(dir, name), { force: true });
+      done.push(`Removed ${name}, a download that did not finish`);
+    }
+    const present = new Set((await this.list(gameDir)).map((m) => m.id).filter((id): id is string => !!id));
+    for (const name of setAside) {
+      const original = name.slice(0, -BACKUP_SUFFIX.length);
+      const path = join(dir, name);
+      const id = (await readModMetadata(path)).id;
+      if (existsSync(join(dir, original)) || (id && present.has(id))) {
+        await rm(path, { force: true });
+        done.push(`Removed the old copy of ${original} kept during an update`);
+      } else {
+        await rename(path, join(dir, original));
+        if (id) present.add(id);
+        done.push(`Put ${original} back: its update did not finish`);
+      }
+    }
+    log.info('Recovered interrupted mod changes', { gameDir, done });
+    return done;
   }
 
   /** Copies a jar into the instance. Refuses non-jars, unreadable jars and name collisions. */

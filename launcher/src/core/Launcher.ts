@@ -168,6 +168,7 @@ export class Launcher extends EventEmitter {
     });
     log.info('Launcher started', { root: paths.root, version: options.launcherVersion });
     await launcher.repairMisreadImports().catch((err) => log.warn('Could not check imported instances', { error: String(err) }));
+    await launcher.recoverInterruptedModChanges().catch((err) => log.warn('Could not check for interrupted mod changes', { error: String(err) }));
     return launcher;
   }
 
@@ -177,6 +178,17 @@ export class Launcher extends EventEmitter {
    * is numbered 0.x, so they are recognisable, and the folder they were copied from still says
    * which release that loader was installed for.
    */
+  /**
+   * A mod download or update the launcher was in the middle of when it last stopped is finished or
+   * undone, in every instance, before anything else can touch the mods folders.
+   */
+  async recoverInterruptedModChanges(): Promise<void> {
+    for (const summary of await this.instances.list()) {
+      if (summary.error) continue;
+      for (const line of await this.mods.recoverInterrupted(this.instances.gameDir(summary.config.id))) this.activity.add(summary.config.id, 'info', line);
+    }
+  }
+
   async repairMisreadImports(): Promise<void> {
     const misread = (await this.instances.list()).filter(
       (s) => !s.error && /^0\.\d+\.\d+$/.test(s.config.minecraftVersion) && (s.config.loader === 'fabric' || s.config.loader === 'quilt'),
@@ -414,6 +426,7 @@ export class Launcher extends EventEmitter {
   private async prepareMods(instanceId: string, config: InstanceConfig, gameDir: string, signal: AbortSignal | undefined, stage: (name: string) => void) {
     const mc = config.minecraftVersion;
     if (config.loader !== 'vanilla') stage('Checking mods');
+    for (const line of await this.mods.recoverInterrupted(gameDir)) this.activity.add(instanceId, 'info', line);
     if (config.loader === 'fabric' || config.loader === 'quilt') {
       if (config.pendingFabricApi) {
         stage(`Installing ${fabricApiFor(mc).name}`);

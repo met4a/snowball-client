@@ -5,6 +5,7 @@ import { recommendMemory } from '../core/java/JavaManager.js';
 import type { Launcher } from '../core/Launcher.js';
 import { getLogger, logSink } from '../core/logging/Logger.js';
 import { modrinthLoaders, SEARCH_SORTS } from '../core/mods/Modrinth.js';
+import { explainModError } from '../core/mods/modErrors.js';
 import { PERFORMANCE_PROFILES } from '../core/performance/PerformanceProfiles.js';
 import { splitArgs } from '../core/process/LaunchArguments.js';
 import { SKIN_ID } from '../core/skins/SkinLibrary.js';
@@ -199,7 +200,9 @@ export function registerIpc(launcher: Launcher, win: BrowserWindow, updates?: Up
         return await fn(...args);
       } catch (err) {
         log.warn(`${channel} failed`, { error: (err as Error).message });
-        throw new Error((err as Error).message);
+        // Mod work talks to Modrinth: network trouble is said in plain words instead of "fetch failed".
+        const plain = /^(browse|mods|perf):/.test(channel) ? explainModError(err) : null;
+        throw new Error(plain ?? (err as Error).message);
       }
     });
   };
@@ -314,8 +317,14 @@ export function registerIpc(launcher: Launcher, win: BrowserWindow, updates?: Up
     };
   });
 
+  /** The mods folder is the game's while it runs: Windows locks loaded jars, and elsewhere a change would not reach the running game. */
+  const assertStopped = (iid: string, doing: string) => {
+    if (launcher.processes.isRunning(iid) || launcher.launchPhase(iid)) throw new Error(`Stop the game before ${doing}.`);
+  };
+
   handle('mods:set-enabled', async (id: unknown, fileName: unknown, enabled: unknown) => {
     const iid = await instanceId(id);
+    assertStopped(iid, 'turning mods on or off');
     const gameDir = launcher.instances.gameDir(iid);
     const name = str(fileName, 'file name');
     const mod = (await launcher.mods.list(gameDir)).find((m) => m.fileName === name);
@@ -326,11 +335,13 @@ export function registerIpc(launcher: Launcher, win: BrowserWindow, updates?: Up
 
   handle('mods:remove', async (id: unknown, fileName: unknown) => {
     const iid = await instanceId(id);
+    assertStopped(iid, 'removing mods');
     await launcher.mods.remove(launcher.instances.gameDir(iid), str(fileName, 'file name'));
   });
 
   handle('mods:add', async (id: unknown) => {
     const iid = await instanceId(id);
+    assertStopped(iid, 'adding mods');
     const result = await dialog.showOpenDialog(win, { title: 'Add mods', properties: ['openFile', 'multiSelections'], filters: [{ name: 'Minecraft mods', extensions: ['jar'] }] });
     const errors: string[] = [];
     let added = 0;
@@ -384,6 +395,7 @@ export function registerIpc(launcher: Launcher, win: BrowserWindow, updates?: Up
   handle('perf:apply', async (id: unknown, profile: unknown) => {
     const iid = await instanceId(id);
     if (!PROFILE_IDS.includes(profile as never)) throw new Error('Unknown performance profile');
+    assertStopped(iid, 'changing the performance profile');
     return launcher.applyPerformanceProfile(iid, profile as InstanceConfig['performanceProfile']);
   });
 
