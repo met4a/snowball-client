@@ -14,6 +14,8 @@ import dev.snowballclient.client.module.setting.ColorSetting;
 import dev.snowballclient.client.module.setting.NumberSetting;
 import dev.snowballclient.client.module.setting.Setting;
 import dev.snowballclient.client.module.setting.StringSetting;
+import dev.snowballclient.client.spotify.NowPlaying;
+import dev.snowballclient.client.spotify.SpotifyCard;
 import dev.snowballclient.client.ui.Canvas;
 import dev.snowballclient.client.ui.Keys;
 import dev.snowballclient.client.ui.View;
@@ -39,8 +41,17 @@ public final class ModuleSettingsView extends View {
 	private static final int SEGMENTED_MAX_W = 150;
 	private static final int SLIDER_VALUE_W = 34;
 	private static final float TOOLTIP_DELAY = 0.4f;
+	/** The now-playing strip on the Spotify page: the card with its buttons, and room around it. */
+	private static final int STRIP_H = 44;
+	/** Where the room for the strip starts: under the module's description. */
+	private static final int STRIP_TOP = 34;
 
 	private final Module module;
+	/** The Spotify page shows what is playing, with previous, play/pause and next to click. */
+	private final boolean nowPlaying;
+	private int stripHover = -1;
+	/** Where the strip's card was last drawn: x, y, width, height (empty before the first frame). */
+	private int[] strip = new int[4];
 	private final SnowballClient client;
 	private final Theme theme;
 	private final List<Setting<?>> settings;
@@ -83,6 +94,7 @@ public final class ModuleSettingsView extends View {
 	public ModuleSettingsView(Module module, SnowballClient client) {
 		super(module.name() + " settings");
 		this.module = module;
+		this.nowPlaying = "spotify".equals(module.id());
 		this.client = client;
 		this.theme = client.theme();
 		this.settings = module.settings().stream().filter(s -> !s.hidden()).toList();
@@ -92,12 +104,16 @@ public final class ModuleSettingsView extends View {
 		open.setTarget(1f);
 	}
 
+	private int headerH() {
+		return HEADER_H + (nowPlaying ? STRIP_H : 0);
+	}
+
 	private int rowCount() {
 		return settings.size() + 2;
 	}
 
 	private int panelH() {
-		return HEADER_H + 2 + visibleRows * ROW_H + 6;
+		return headerH() + 2 + visibleRows * ROW_H + 6;
 	}
 
 	private int right() {
@@ -109,7 +125,7 @@ public final class ModuleSettingsView extends View {
 	}
 
 	private int rowTop(int row) {
-		return panelY + HEADER_H + 2 + (row - scroll) * ROW_H;
+		return panelY + headerH() + 2 + (row - scroll) * ROW_H;
 	}
 
 	/** A point on a row's name, in GUI units, for tests that point at a row. */
@@ -120,7 +136,7 @@ public final class ModuleSettingsView extends View {
 	@Override
 	protected void init() {
 		panelW = Math.min(PANEL_MAX_W, width - 16);
-		visibleRows = Math.max(3, Math.min(rowCount(), (height - HEADER_H - 40) / ROW_H));
+		visibleRows = Math.max(3, Math.min(rowCount(), (height - headerH() - 40) / ROW_H));
 		panelX = (width - panelW) / 2;
 		panelY = Math.max(8, (height - panelH()) / 2);
 		scroll = Math.max(0, Math.min(scroll, rowCount() - visibleRows));
@@ -158,8 +174,9 @@ public final class ModuleSettingsView extends View {
 		Glass.panel(c, theme, panelX, panelY, panelW, panelH, 6, a);
 		UiText.draw(c, module.name().toUpperCase(Locale.ROOT), UiText.titleFor(c, 16), panelX + 12, panelY + 9, scaleAlpha(theme.text(), a));
 		UiText.draw(c, UiText.fit(c, module.description(), UiText.DETAIL, panelW - 24), UiText.DETAIL, panelX + 12, panelY + 25, scaleAlpha(theme.mutedText(), a));
-		c.fill(panelX + 10, panelY + HEADER_H - 3, panelX + panelW - 10, panelY + HEADER_H - 2, scaleAlpha(Theme.withAlpha(theme.highlight(), 0.08f), a));
-		c.fill(panelX + 10, panelY + HEADER_H - 3, panelX + 42, panelY + HEADER_H - 2, scaleAlpha(theme.accent(), a));
+		if (nowPlaying) drawNowPlaying(c, mouseX, mouseY - rise, a);
+		c.fill(panelX + 10, panelY + headerH() - 3, panelX + panelW - 10, panelY + headerH() - 2, scaleAlpha(Theme.withAlpha(theme.highlight(), 0.08f), a));
+		c.fill(panelX + 10, panelY + headerH() - 3, panelX + 42, panelY + headerH() - 2, scaleAlpha(theme.accent(), a));
 
 		int end = Math.min(rowCount(), scroll + visibleRows);
 		boolean onRow = hovered >= scroll && hovered < end && hovered < rowCount() - 1;
@@ -190,13 +207,53 @@ public final class ModuleSettingsView extends View {
 			Controls.focusRing(c, theme, panelX + 6, rowTop(focused), panelW - 12, ROW_H - 4, 4, a);
 		}
 		if (rowCount() > visibleRows) {
-			int top = panelY + HEADER_H + 2;
+			int top = panelY + headerH() + 2;
 			boolean overBar = mouseX >= panelX + panelW - 6 && mouseX < panelX + panelW && mouseY >= top && mouseY < top + visibleRows * ROW_H;
 			Controls.scrollbar(c, theme, panelX + panelW - 5, top, visibleRows * ROW_H - 4, scroll, visibleRows, rowCount(), overBar, a);
 		}
 		drawPopover(c, a);
 		drawTooltip(c, a);
 		c.pop();
+	}
+
+	// ---- the Spotify page's now-playing strip ----
+
+	private SpotifyCard.Style stripStyle() {
+		return new SpotifyCard.Style(true, true, panelW - 12, true);
+	}
+
+	/** In line with the setting rows below, centred between the description and the divider. */
+	private int[] stripBox(Canvas c) {
+		SpotifyCard.Model model = SpotifyCard.Model.of(NowPlaying.get());
+		int h = Math.max(SpotifyCard.height(c::textWidth, model, stripStyle(), true), 16);
+		int room = headerH() - 3 - STRIP_TOP;
+		return new int[]{panelX + 6, panelY + STRIP_TOP + Math.max(0, (room - h) / 2), panelW - 12, h};
+	}
+
+	private void drawNowPlaying(Canvas c, int mouseX, float mouseY, float a) {
+		NowPlaying now = NowPlaying.get();
+		SpotifyCard.Model model = SpotifyCard.Model.of(now);
+		int[] box = stripBox(c);
+		strip = box;
+		Glass.chip(c, theme, box[0], box[1], box[2], box[3], 4, 0f, a);
+		if (!model.answered()) {
+			UiText.draw(c, "Looking for Spotify...", UiText.DETAIL, box[0] + SpotifyCard.PAD, box[1] + 4, scaleAlpha(theme.mutedText(), a));
+			return;
+		}
+		stripHover = SpotifyCard.buttonAt(model, stripStyle(), box[2], box[3], mouseX - box[0], mouseY - box[1]);
+		var art = now.art().texture(host.textures(), model.playback().artUrl());
+		boolean loading = art == null && now.art().loading(model.playback().artUrl());
+		c.push();
+		c.translate(box[0], box[1]);
+		SpotifyCard.draw(c, theme, model, art, loading, stripStyle(), box[2], box[3], System.currentTimeMillis(), true, stripHover);
+		c.pop();
+	}
+
+	@Override
+	public void tick() {
+		// The page works with the Spotify HUD switched off: it asks for the song itself.
+		NowPlaying now = NowPlaying.get();
+		if (nowPlaying && now != null) now.tick(true);
 	}
 
 	/** How far row {@code k} on screen has slid in, 0 to 1. */
@@ -378,7 +435,7 @@ public final class ModuleSettingsView extends View {
 
 	private int rowAt(double mouseX, double mouseY) {
 		if (mouseX < panelX || mouseX >= panelX + panelW) return -1;
-		int rel = (int) Math.floor(mouseY - (panelY + HEADER_H + 2));
+		int rel = (int) Math.floor(mouseY - (panelY + headerH() + 2));
 		if (rel < 0) return -1;
 		int idx = rel / ROW_H;
 		if (idx >= visibleRows) return -1;
@@ -399,6 +456,14 @@ public final class ModuleSettingsView extends View {
 			}
 			dropdownRow = -1;
 			return true;
+		}
+		if (nowPlaying && button == 0) {
+			int[] box = strip;
+			int pressed = SpotifyCard.buttonAt(SpotifyCard.Model.of(NowPlaying.get()), stripStyle(), box[2], box[3], mouseX - box[0], mouseY - box[1]);
+			if (pressed >= 0) {
+				NowPlaying.get().control(SpotifyCard.action(pressed));
+				return true;
+			}
 		}
 		int row = rowAt(mouseX, mouseY);
 		if (row < 0) return false;

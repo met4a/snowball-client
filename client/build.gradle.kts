@@ -117,5 +117,7 @@ tasks {
         // Snowglass screenshots are copied next to the design docs, per Minecraft version and graphics backend.
         val shots = if (glassFail) "$backend-fallback" else backend
         (this as JavaExec).systemProperty("snowball.screenshots", rootProject.file("../docs/ui-revamp/screenshots/$minecraftVersion/$shots").absolutePath)
+        // Screens changed by the 3.0 work (docs/v3) are photographed next to its plan.
+        (this as JavaExec).systemProperty("snowball.v3screenshots", rootProject.file("../docs/v3/screenshots/$minecraftVersion").absolutePath)
     }
 }

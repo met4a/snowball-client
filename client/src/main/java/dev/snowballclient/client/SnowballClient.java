@@ -250,6 +250,7 @@ public final class SnowballClient implements ClientModInitializer {
 		ClientTooltipComponentCallback.EVENT.register(data ->
 				data instanceof ContainerPreview.ContainerPreviewTooltip preview ? new ClientContainerPreviewTooltip(preview) : null);
 		ModuleRegistry.CONTAINER_SEARCH.install();
+		ModuleRegistry.SPOTIFY.install();
 
 		// Records the player's own hits for the Combo and Reach HUDs. Never changes the attack itself.
 		AttackEntityCallback.EVENT.register((player, level, hand, entity, hit) -> {

@@ -30,6 +30,12 @@ public abstract class ChatScreenMixin extends Screen {
 		super(title);
 	}
 
+	/** With chat open the mouse is free: a left click on the Spotify card's buttons plays, pauses or skips. */
+	@Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
+	private void snowballclient$spotifyButtons(MouseButtonEvent event, boolean doubleClick, CallbackInfoReturnable<Boolean> cir) {
+		if (event.button() == 0 && ModuleRegistry.SPOTIFY != null && ModuleRegistry.SPOTIFY.click(event.x(), event.y())) cir.setReturnValue(true);
+	}
+
 	/** Right-click a chat line to copy its text. */
 	@Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
 	private void snowballclient$copyLine(MouseButtonEvent event, boolean doubleClick, CallbackInfoReturnable<Boolean> cir) {

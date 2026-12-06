@@ -47,6 +47,28 @@ public abstract class HudModule extends Module {
 	private int lastY;
 	private int lastWidth;
 	private int lastHeight;
+	/** The content's own size, scale and turn when last drawn; 0 width while it is hidden. */
+	private int drawnWidth;
+	private int drawnHeight;
+	private float drawnScale = 1f;
+	private float drawnAngle;
+
+	/**
+	 * A point on the screen, in GUI units, in this element's own units (before its scale and turn), or
+	 * null when it is not on screen. For elements with something to click while the mouse is free.
+	 */
+	public final double[] localPoint(double guiX, double guiY) {
+		if (drawnWidth <= 0 || drawnHeight <= 0) return null;
+		double cx = lastX + drawnWidth * drawnScale / 2.0;
+		double cy = lastY + drawnHeight * drawnScale / 2.0;
+		double dx = guiX - cx;
+		double dy = guiY - cy;
+		double cos = Math.cos(-drawnAngle);
+		double sin = Math.sin(-drawnAngle);
+		double rx = dx * cos - dy * sin;
+		double ry = dx * sin + dy * cos;
+		return new double[]{rx / drawnScale + drawnWidth / 2.0, ry / drawnScale + drawnHeight / 2.0};
+	}
 
 	/**
 	 * Where this element was last drawn, in GUI units: x, y, width, height, already scaled. The HUD
@@ -74,7 +96,10 @@ public abstract class HudModule extends Module {
 	public final void render(GuiGraphicsExtractor g, Minecraft mc, Theme theme) {
 		int w = contentWidth(mc);
 		int h = contentHeight(mc);
-		if (w <= 0 || h <= 0) return;
+		if (w <= 0 || h <= 0) {
+			drawnWidth = 0;
+			return;
+		}
 		float s = scale.floatValue();
 		float x = INSET + (float) (posX.get() * Math.max(0, g.guiWidth() - w * s - 2 * INSET));
 		float y = INSET + (float) (posY.get() * Math.max(0, g.guiHeight() - h * s - 2 * INSET));
@@ -83,6 +108,10 @@ public abstract class HudModule extends Module {
 		lastWidth = Math.round(w * s);
 		lastHeight = Math.round(h * s);
 		float angle = (float) Math.toRadians(rotation.get());
+		drawnWidth = w;
+		drawnHeight = h;
+		drawnScale = s;
+		drawnAngle = angle;
 		g.pose().pushMatrix();
 		// Turning happens around the middle of the element, so it stays where it was put.
 		g.pose().translate(Math.round(x) + w * s / 2f, Math.round(y) + h * s / 2f);

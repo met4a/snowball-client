@@ -561,6 +561,16 @@ Each has my recommendation first.
 10. **The Sodium/Iris fix (P0.5):** do it first, as its own commit, so you can ship it as a 2.1.1
     on its own if you want? **Yes.** Releasing stays yours.
 
+**Asked after approval (P6, found while testing offline mode):**
+
+11. **Playing with no internet when the saved session has run out.**
+    - A Microsoft account's Minecraft session lasts about a day. Once it has run out, Play has to
+      refresh it with Microsoft (`AuthManager.session`).
+    - With no internet that fails, and the launch stops, so even singleplayer is blocked.
+    - Should the launcher start the game anyway in that one case? It would use the account's saved
+      name and UUID, and say "No internet: singleplayer and LAN work, servers won't".
+    - **Recommended: yes.** It changes sign-in behaviour (rule 8), so I haven't done it.
+
 ---
 
 ## 7. What I will not do

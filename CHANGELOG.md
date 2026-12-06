@@ -11,7 +11,25 @@ installer once.
 
 ## Unreleased
 
+### What's new
+- **A better Spotify card.**
+  - It shows the album next to the artist, the time played and the song's
+    length, and a small mark for playing or paused.
+  - With chat open, previous, play/pause and next are on the card to click.
+    They are also at the top of the Spotify settings page in the Snowball menu,
+    which works even with the Spotify HUD switched off.
+  - When Spotify isn't running, the card says so in one line instead of
+    disappearing. Turn off "When Spotify is closed" to hide it as before.
+  - When Spotify can't be read, the card says why: PowerShell not working on
+    Windows, or macOS needing permission under Privacy & Security, Automation.
+
 ### Fixed
+- **Play/pause could pause the wrong app on Windows.** It pressed the
+  keyboard's media key, which goes to whatever Windows thinks is playing, such
+  as a video in your browser. It now goes to Spotify itself. Each press also
+  no longer starts a new background process.
+- **The Spotify card could stop updating until you restarted the game** if the
+  small background reader on Windows stopped. It now starts again by itself.
 - **Updating Sodium could stop Minecraft 26.2 from starting with Iris.** The
   Mods page offered Sodium's newest test build (0.9.4-beta.1), which refuses to
   run with the newest Iris for 26.2, so the game stopped with "Incompatible

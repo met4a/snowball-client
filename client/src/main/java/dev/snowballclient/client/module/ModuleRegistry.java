@@ -108,6 +108,7 @@ public final class ModuleRegistry {
 	public static HitColor HIT_COLOR;
 	public static CustomSky CUSTOM_SKY;
 	public static LyricsModule LYRICS;
+	public static SpotifyHud SPOTIFY;
 	public static CrystalGlow CRYSTAL_GLOW;
 	public static VisualModules.NoHurtShake NO_HURT_SHAKE;
 	public static VisualModules.LowFire LOW_FIRE;
@@ -194,7 +195,7 @@ public final class ModuleRegistry {
 		m.register(new SessionTimer());
 		NICK_HIDER = m.register(new NickHider());
 		m.register(new DiscordPresenceModule(SharedConstants.getCurrentVersion().name()));
-		m.register(new SpotifyHud());
+		SPOTIFY = m.register(new SpotifyHud());
 		LYRICS = m.register(new LyricsModule());
 		EMOTES = m.register(new EmotesModule());
 

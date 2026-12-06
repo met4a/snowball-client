@@ -55,7 +55,9 @@ ones in PLAN.md §2.
   without a filter, and `0.9.2` with `version_types: ["release"]`.
 - The jars came from Modrinth's CDN, SHA-1 checked, into the session scratchpad. They are not in
   the repo.
-- Milestone builds and game tests: see the P0.5 commit message.
+- Milestone checks, run after the commit: `build buildAndCollect`, `-p legacy build`,
+  `:26.2:runClientGameTest` (8m 1s) and `:1.21.11:runClientGameTest` (7m 53s), all passing, with
+  no network-synchronizer flake. No screens changed, so there are no new screenshots.
 
 ### Not done or not verified
 
@@ -71,36 +73,101 @@ ones in PLAN.md §2.
 - `./gradlew -p legacy build`: passes.
 - `cd launcher; npm test`: 24 files, 196 tests pass. `npm run typecheck`: passes.
 
+## P1: Spotify
+
+### What changed
+
+- **`NowPlaying`** (shared with 1.8.9):
+  - `Status`: NOT_RUNNING, IDLE, PLAYING, PAUSED or UNAVAILABLE, with `problem()` (the reason in
+    words) and `answered()`.
+  - Windows watcher health. A dead watcher is noticed in `tick` and started again after 2 s, then
+    4 s, and so on up to 60 s. Three stops within 10 s without a line set the PowerShell problem
+    (and it keeps trying). A watcher that speaks resets the wait. A failed start backs off too:
+    2.1.0 retried every tick.
+  - Lines are read only from the current watcher (`process == watcher`).
+  - **Commands on Windows go to the watcher's stdin** (P/N/B). The script reads them with a
+    non-blocking `StreamReader.ReadLineAsync` and calls the Spotify session's
+    `TryTogglePlayPauseAsync`, `TrySkipNextAsync` or `TrySkipPreviousAsync`. The media key is the
+    fallback only when there's no Spotify session or no watcher. The loop waits in 100 ms steps, so
+    a command is answered at once.
+  - The script exits when its input closes (EOF). The game closes the input when it stops the
+    watcher, and the pipe closes if the game dies. Its game-PID check is kept as well.
+  - macOS: osascript's stderr is read on failure. `-1743` / "Not authorized to send Apple events"
+    gives the Automation-permission problem; a missing osascript or `dbus-send` is a problem too.
+  - `startFixed(...)`: a reader that always says the same thing, for game tests and the coming
+    benchmark. It starts no process.
+- **`SpotifyCard`** (shared):
+  - `Model` (playback, status, problem, answered).
+  - "artist · album" line, a playing mark (three moving bars) or a pause sign, and a row with the
+    time played, the bar and the length.
+  - With `buttons`: previous / play-pause / next in place of the time played.
+  - A one-line card for closed and unreadable, which wraps to two lines so a reason is never cut
+    off.
+  - `Style` keeps its 3-argument constructor; the old `width`/`height`/`draw` signatures still
+    work.
+- **Spotify HUD** (26.2, 1.21.11):
+  - New setting "When Spotify is closed" (`show_closed`, default on). It needs no migration:
+    missing keys keep their defaults.
+  - Buttons while chat is open, with hover.
+  - Clicks go through a new left-click inject in `ChatScreenMixin` and `HudModule.localPoint`
+    (the inverse of the HUD's move, turn and scale).
+  - Hover position comes from `ScreenEvents.afterExtract` on the chat screen.
+  - `ModuleRegistry.SPOTIFY`.
+- **1.8.9 Spotify HUD:** the same states and setting. No buttons on the HUD, because 1.8.9 has no
+  chat click hook here; they are on the settings page.
+- **Spotify settings page** (`ModuleSettingsView`, shared): a now-playing strip at the top with
+  the buttons. The page ticks the reader itself, so it works with the HUD off.
+- **Game test** `SnowballSpotifyGameTest` (`-Ponly=spotify`): every card state from a fixed
+  reader, chat buttons with a real click through `SpotifyHud.click`, and the settings strip.
+  Screenshots go to `docs/v3/screenshots/<version>/` (new `snowball.v3screenshots` property).
+
+### Verified
+
+- Unit tests: 285 per version (26.2 and 1.21.11), 0 failures, 1 skipped (`SkinLibraryTest`).
+  The existing `MediaSessionTest` (5) and `NowPlayingTest` (10) pass unchanged.
+  - New `SpotifyReaderTest` (9) covers: restart with a growing wait and never two watchers; a
+    working watcher clearing the problem; the idle stop and the game stop; commands to stdin with
+    the media-key fallback only without a watcher; stale lines; status mapping; macOS permission
+    and a missing program; the script's command reading; **Lyrics driving the reader with the
+    Spotify HUD off**.
+  - New `SpotifyCardTest` (4): states, wrapping, the album line, button positions.
+- `-p legacy build`: passes.
+- **The real watcher script** (extracted from the source) in Windows PowerShell 5.1 on this
+  machine: it parses, prints `N:` each second with Spotify closed, ignores an unknown command, and
+  exits 0 when its input closes.
+- **Full game-test suites, 2026-12-06:** 26.2 passes (8m 22s) and 1.21.11 passes (8m 10s): every
+  test, the new Spotify one included, with no network-synchronizer flake.
+  - The first full run failed only in the Spotify test: the Custom Sky test leaves Client HUD (the
+    switch for the whole HUD) off. The Spotify test now turns the HUD on and puts it back
+    afterwards.
+- **Independent review** (a subagent, of the screenshots):
+  - Six of eight shots failed, because the test had put the card on top of Keystrokes. Fixed:
+    Keystrokes is off while the card is photographed, and the card is at X 0, in line with the
+    pills.
+  - Design fixes from it, all done:
+    - The paused mark is the bars standing still, not a pause sign (that looks like a button).
+    - The subtitle is always quiet; it had a blue tint when paused or empty.
+    - The small card is 14 tall like the pills, with the headline in the main colour and the
+      reason on its own quieter line.
+    - The settings strip lines up with the rows and is centred in its room.
+    - The previous icon mirrors next.
+- After the fixes, `-Ponly=spotify` passes on 26.2 and 1.21.11, and both versions' shots match. I
+  looked at every shot in `docs/v3/screenshots/<version>/`. The full suites were not re-run after
+  these drawing-only changes.
+- **Found, not changed:** at their default positions, the Spotify card and Keystrokes overlap: the
+  CPS tiles cover the card (`spotify_default_position_with_keystrokes.png`). Both defaults are from
+  before this work; moving one is a default every new player sees, so it goes to the user.
+
+### Not verified
+
+- **With Spotify actually playing:** a track change, pause and resume, a song without a cover,
+  closing and reopening Spotify, restarting the game, and that play/pause reaches Spotify through
+  its session. Spotify is installed here but wasn't running; this waits for the user's OK to open
+  it on their account.
+- macOS and Linux: unit tests only (no machine).
+- The click through the real mouse path. The game test calls `SpotifyHud.click` with GUI
+  coordinates; the `ChatScreenMixin` inject itself is only exercised by compiling and loading.
+
 ## Next
 
-1. P1 Spotify (`PLAN.md` §3). The first step is the watcher's process factory and its tests, then
-   the stdin command protocol.
-
-## Hand-over (usage limit reached mid-P1 design, 2026-12-06)
-
-- P0.5 is committed. Its full milestone run passed after the commit (2026-12-06): `build buildAndCollect`,
-  `-p legacy build`, `:26.2:runClientGameTest` (8m 1s) and `:1.21.11:runClientGameTest` (7m 53s), all
-  exit 0, no network-synchronizer flake. No screens changed, so no new screenshots.
-- P1 has no code yet. Design decided while reading:
-  - PowerShell 5.1 can read stdin without blocking: `New-Object IO.StreamReader([Console]::OpenStandardInput())`
-    + `ReadLineAsync()`, checked with `IsCompleted` in the loop; EOF (`$null`) means the game closed
-    the pipe, so exit. Tested on this machine.
-  - Commands P/N/B call the Spotify session's `TryTogglePlayPauseAsync`/`TrySkipNextAsync`/
-    `TrySkipPreviousAsync`, falling back to `SendKeys` media keys inside the watcher. Loop sleeps in
-    100 ms steps so commands are answered at once; the session is still polled every second.
-  - Java: a `Spawner` for the watcher (tests), `watcher` volatile, lines read only while
-    `process == watcher`, restart with back-off 2 s doubling to 60 s, 3 deaths inside 10 s with no
-    line heard sets `problem`. A failed start also backs off (today it retries every tick).
-  - `Status` NOT_RUNNING/IDLE/PLAYING/PAUSED/UNAVAILABLE + `problem()`; macOS `-1743` from
-    osascript's stderr means Automation permission; a missing `dbus-send` is UNAVAILABLE.
-  - `SpotifyCard.Style` keeps its 3-argument constructor (the existing test uses it) and gains
-    `showClosed` and `buttons`. Card: title + state icon, "artist · album", then
-    [buttons or elapsed][bar][total].
-  - HUD clicks while chat is open: a new left-click inject in the existing `ChatScreenMixin`, and a
-    HUD-to-local point method on `HudModule` (inverse of its translate/rotate/scale).
-  - Settings strip: `ModuleSettingsView` gets a taller header for module id `spotify`
-    (`HEADER_H` → `headerH()`), drawing `SpotifyCard` with buttons; shared, so 1.8.9 gets it.
-  - New `show_closed` setting needs no migration: missing keys load their defaults
-    (`ModuleManager.loadState`); check that before relying on it.
-- Spotify desktop is installed on this machine but was not running. Ask the user before opening
-  it and playing music on their account for the by-hand checks.
+1. P2: the benchmark harness and launch timing (`PLAN.md` §3, P2).
