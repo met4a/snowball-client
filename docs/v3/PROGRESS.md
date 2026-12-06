@@ -78,9 +78,9 @@ ones in PLAN.md §2.
 
 ## Hand-over (usage limit reached mid-P1 design, 2026-12-06)
 
-- P0.5 is committed. Its full milestone run (`build buildAndCollect`, `-p legacy build`, both
-  `runClientGameTest`s) was started in the background before the commit; its result was not seen
-  in this session. Re-run it first.
+- P0.5 is committed. Its full milestone run passed after the commit (2026-12-06): `build buildAndCollect`,
+  `-p legacy build`, `:26.2:runClientGameTest` (8m 1s) and `:1.21.11:runClientGameTest` (7m 53s), all
+  exit 0, no network-synchronizer flake. No screens changed, so no new screenshots.
 - P1 has no code yet. Design decided while reading:
   - PowerShell 5.1 can read stdin without blocking: `New-Object IO.StreamReader([Console]::OpenStandardInput())`
     + `ReadLineAsync()`, checked with `IsCompleted` in the loop; EOF (`$null`) means the game closed
