@@ -21,6 +21,7 @@ import { getProfile, installProfile, PERFORMANCE_PROFILES, resolveProfile } from
 import { scanJars, type ScanReport } from './security/ModScanner.js';
 import { GameActivityInterpreter } from './process/GameOutput.js';
 import { buildLaunchPlan } from './process/LaunchArguments.js';
+import { LaunchTimer, readTitleLine } from './process/LaunchTimer.js';
 import { ProcessManager, type GameExit, type GameRecordEvent } from './process/ProcessManager.js';
 import { SettingsStore } from './settings/LauncherSettings.js';
 import { SkinLibrary, type SkinDecoder } from './skins/SkinLibrary.js';
@@ -93,6 +94,8 @@ export class Launcher extends EventEmitter {
   /** Readable per-instance timeline, shown as the Activity view. */
   readonly activity = new ActivityLog();
   private readonly interpreters = new Map<string, GameActivityInterpreter>();
+  /** When each running game's process started, until its title screen is reported. */
+  private readonly launchTimes = new Map<string, { spawnedAt: number; launcherMs: number }>();
   private readonly discordAppId: string;
   /** The stages already written to the activity view during the current launch. */
   private readonly saidStages = new Map<string, Set<string>>();
@@ -157,11 +160,14 @@ export class Launcher extends EventEmitter {
     const launcher = new Launcher(paths, settings, downloads, versions, java, instances, mods, modrinth, core, loaders, auth, processes, skins, options);
     processes.on('record', ({ instanceId, record }: GameRecordEvent) => {
       for (const line of launcher.interpreters.get(instanceId)?.interpret(record) ?? []) launcher.activity.add(instanceId, line.level, line.message);
+      const title = readTitleLine(record.message);
+      if (title) launcher.recordGameStart(instanceId, title);
       if (launcher.phases.get(instanceId) === 'launching' && WINDOW_UP.test(record.message)) launcher.setPhase(instanceId, 'running');
     });
     processes.on('exit', (exit: GameExit) => {
       instances.markPlayed(exit.instanceId, exit.durationMs).catch((err) => log.warn('Could not record play time', { error: String(err) }));
       launcher.interpreters.delete(exit.instanceId);
+      launcher.launchTimes.delete(exit.instanceId);
       launcher.saidStages.delete(exit.instanceId);
       launcher.setPhase(exit.instanceId, null);
       void launcher.reportExit(exit);
@@ -351,7 +357,8 @@ export class Launcher extends EventEmitter {
   }
 
   /** Installs/validates everything an instance needs and returns what to launch with. */
-  async prepare(instanceId: string, signal?: AbortSignal): Promise<{ config: InstanceConfig; version: VersionJson; javaPath: string; clientJar: string | null }> {
+  async prepare(instanceId: string, signal?: AbortSignal, timer?: LaunchTimer): Promise<{ config: InstanceConfig; version: VersionJson; javaPath: string; clientJar: string | null }> {
+    const timed = <T>(step: string, work: Promise<T>): Promise<T> => (timer ? timer.time(step, work) : work);
     let config = await this.instances.load(instanceId);
     await this.instances.ensureLayout(instanceId);
     const gameDir = this.instances.gameDir(instanceId);
@@ -365,7 +372,7 @@ export class Launcher extends EventEmitter {
     let filesChecked: Promise<unknown> = Promise.resolve();
     if (config.loader === 'vanilla') {
       stage('Checking Minecraft files');
-      await this.versions.installVanilla(mc, signal, downloadStage);
+      await timed('prepare.files', this.versions.installVanilla(mc, signal, downloadStage));
     } else {
       const loader = this.loaders.get(config.loader);
       if (!loader) throw new Error(`Unsupported mod loader: ${config.loader}`);
@@ -377,19 +384,19 @@ export class Launcher extends EventEmitter {
       const installed = await loader.findInstalled(mc, loaderVersion, { versions: this.versions });
       if (installed) {
         stage('Checking game files');
-        filesChecked = this.versions.resolve(installed).then((v) => this.versions.installFiles(v, signal, downloadStage));
+        filesChecked = timed('prepare.files', this.versions.resolve(installed).then((v) => this.versions.installFiles(v, signal, downloadStage)));
         versionId = installed;
       } else {
         const installerJava = loader.id === 'forge' || loader.id === 'neoforge' ? (await this.java.pickFor(21))?.path : undefined;
-        versionId = await loader.install(mc, loaderVersion, { versions: this.versions, downloads: this.downloads, paths: this.paths, javaPath: installerJava, signal, onProgress: stage });
+        versionId = await timed('prepare.loader-install', loader.install(mc, loaderVersion, { versions: this.versions, downloads: this.downloads, paths: this.paths, javaPath: installerJava, signal, onProgress: stage }));
       }
     }
     const version = await this.versions.resolve(versionId);
-    const javaFound = this.javaFor(config, version, signal, stage, downloadStage);
-    const modsReady = this.prepareMods(instanceId, config, gameDir, signal, stage);
+    const javaFound = timed('prepare.java', this.javaFor(config, version, signal, stage, downloadStage));
+    const modsReady = timed('prepare.mods', this.prepareMods(instanceId, config, gameDir, signal, stage));
     const [javaPath, core] = await Promise.all([javaFound, modsReady, filesChecked]);
 
-    let issues = this.mods.analyze(await this.mods.list(gameDir), mc, config.loader).filter((i) => i.severity === 'error');
+    let issues = (await timed('prepare.mod-check', this.mods.list(gameDir).then((list) => this.mods.analyze(list, mc, config.loader)))).filter((i) => i.severity === 'error');
     if (await this.repairProfileClash(instanceId, issues, signal)) {
       issues = this.mods.analyze(await this.mods.list(gameDir), mc, config.loader).filter((i) => i.severity === 'error');
     }
@@ -576,6 +583,17 @@ export class Launcher extends EventEmitter {
     return { installed: resolved.files.map((f) => f.mod.name), unavailable: resolved.unavailable.map((m) => m.name) };
   }
 
+  /**
+   * The game's half of a launch: from its process starting to its title screen, as the launcher saw
+   * it, with the JVM's uptime and Snowball Client's own start-up as the client reported them.
+   */
+  private recordGameStart(instanceId: string, title: { jvmUptimeMs: number; snowballInitMs: number }): void {
+    const launched = this.launchTimes.get(instanceId);
+    if (!launched) return;
+    this.launchTimes.delete(instanceId);
+    log.info('Launch timing: game', { instanceId, spawnToTitleMs: Date.now() - launched.spawnedAt, launcherMs: launched.launcherMs, ...title });
+  }
+
   /** The launch phase of an instance, or null when it is not starting or running. */
   launchPhase(instanceId: string): LaunchPhase | null {
     return this.phases.get(instanceId) ?? null;
@@ -624,6 +642,7 @@ export class Launcher extends EventEmitter {
     signal?.addEventListener('abort', onOuterAbort, { once: true });
     this.preparing.set(instanceId, cancel);
     this.setPhase(instanceId, 'preparing');
+    const timer = new LaunchTimer();
     try {
       const accounts = this.auth.list();
       const accountId = this.settings.get().accounts.selectedAccountId ?? accounts[0]?.id;
@@ -634,15 +653,15 @@ export class Launcher extends EventEmitter {
       say('info', `Preparing ${(await this.instances.load(instanceId)).name}`);
       // Stop can arrive before preparation has begun; it must not be missed.
       cancel.signal.throwIfAborted();
-      const prep = await this.prepare(instanceId, cancel.signal);
+      const prep = await timer.time('prepare', this.prepare(instanceId, cancel.signal, timer));
       this.progress(instanceId, 'Checking account');
-      const session = await this.auth.session(accountId);
+      const session = await timer.time('session', this.auth.session(accountId));
       cancel.signal.throwIfAborted();
       say('info', `Signed in as ${session.name}`);
       const nativesDir = join(this.instances.instanceDir(instanceId), 'natives');
-      await this.versions.prepareNatives(prep.version, nativesDir);
+      await timer.time('natives', this.versions.prepareNatives(prep.version, nativesDir));
 
-      const plan = buildLaunchPlan({
+      const plan = timer.measure('buildLaunchPlan', () => buildLaunchPlan({
         instance: prep.config,
         gameDir: this.instances.gameDir(instanceId),
         version: prep.version,
@@ -663,13 +682,16 @@ export class Launcher extends EventEmitter {
           // The skin library the Skins page keeps, so the game's Skins panel shows the same skins.
           `-Dsnowball.skinsDir=${this.paths.skins}`,
         ],
-      });
+      }));
       cancel.signal.throwIfAborted();
       this.progress(instanceId, 'Starting Minecraft');
       this.interpreters.set(instanceId, new GameActivityInterpreter({ minecraftVersion: prep.config.minecraftVersion, loader: prep.config.loader }));
       this.preparing.delete(instanceId);
       this.setPhase(instanceId, 'launching');
-      this.processes.launch(instanceId, JavaManager.windowless(prep.javaPath), plan.args, this.instances.gameDir(instanceId));
+      timer.measure('spawn', () => this.processes.launch(instanceId, JavaManager.windowless(prep.javaPath), plan.args, this.instances.gameDir(instanceId)));
+      const launcherPart = timer.summary();
+      this.launchTimes.set(instanceId, { spawnedAt: Date.now(), launcherMs: launcherPart.totalMs });
+      log.info('Launch timing: launcher', { instanceId, minecraftVersion: prep.config.minecraftVersion, loader: prep.config.loader, ...launcherPart });
       this.progress(instanceId, 'Running');
     } catch (err) {
       this.setPhase(instanceId, null);

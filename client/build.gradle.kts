@@ -121,3 +121,37 @@ tasks {
         (this as JavaExec).systemProperty("snowball.v3screenshots", rootProject.file("../docs/v3/screenshots/$minecraftVersion").absolutePath)
     }
 }
+
+// The FPS benchmark (docs/perf/README.md): a development-only mod in its own source set, never in the
+// jar players get (buildAndCollect copies only the main jar). It runs in its own folder,
+// run-bench/<Minecraft version>/, so its world and options never mix with the game tests', or with
+// another version's: a world saved by 26.2 cannot be opened by 1.21.11.
+//   ./gradlew :26.2:runClientBench -Pbench=<name> [-PbenchSetup=glass=full,sky=off] [-PbenchWarmup=60] [-PbenchCapture=120]
+val benchSourceSet: SourceSet = sourceSets.create("bench") {
+    compileClasspath += sourceSets["main"].compileClasspath + sourceSets["main"].output
+    runtimeClasspath += sourceSets["main"].runtimeClasspath + sourceSets["main"].output
+}
+
+loom {
+    mods.maybeCreate("snowballclient-bench").sourceSet(benchSourceSet)
+    runs {
+        create("clientBench") {
+            client()
+            name("Minecraft Client (benchmark)")
+            source(benchSourceSet)
+            // sc.current.version, not minecraftVersion: inside loom { } that name is Loom's own setting.
+            runDirectory = rootProject.file("run-bench/${sc.current.version}")
+            programArgs("--width", "1920", "--height", "1080")
+            vmArgs("-Xmx4G", "-Xms4G")
+        }
+    }
+}
+
+tasks.matching { it.name == "runClientBench" }.configureEach {
+    val exec = this as JavaExec
+    exec.systemProperty("snowball.bench", project.findProperty("bench")?.toString() ?: "default")
+    exec.systemProperty("snowball.bench.out", rootProject.file("../docs/perf/raw/$minecraftVersion").absolutePath)
+    project.findProperty("benchSetup")?.let { exec.systemProperty("snowball.bench.setup", it.toString()) }
+    project.findProperty("benchWarmup")?.let { exec.systemProperty("snowball.bench.warmup", it.toString()) }
+    project.findProperty("benchCapture")?.let { exec.systemProperty("snowball.bench.capture", it.toString()) }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "hud-off",
+  "minecraft": "1.21.11",
+  "setup": "hud=off",
+  "worldCreatedThisRun": false,
+  "warmupSeconds": 60.0,
+  "captureSeconds": 120.0,
+  "frames": 152672,
+  "window": "1920x1063",
+  "maxHeapMb": 4096,
+  "jvm": "OpenJDK 64-Bit Server VM 21.0.12",
+  "jvmArgs": "-XX:StackShadowPages=32 -Xms4G -Xmx4G",
+  "mods": ["fabric-api 0.141.6+1.21.11", "fabricloader 0.19.5", "minecraft 1.21.11", "mixinextras 0.5.5", "snowballclient 2.1.0", "snowballclient-bench 1.0.0"]
+}

@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "snowballclient-bench",
+	"version": "1.0.0",
+	"name": "Snowball Client benchmark (development only)",
+	"description": "Flies a fixed path through a fixed world and records every frame's time. Never shipped.",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.snowballclient.bench.SnowballBench"]
+	},
+	"depends": {
+		"snowballclient": "*"
+	}
+}

@@ -33,6 +33,7 @@ import net.legacyfabric.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.KeyBinding;
 import dev.snowballclient.client.spotify.NowPlaying;
+import dev.snowballclient.client.util.StartupTimer;
 import net.minecraft.client.util.ScreenshotUtils;
 import net.minecraft.client.util.Window;
 import net.minecraft.text.LiteralText;
@@ -122,6 +123,7 @@ public final class SnowballClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
+		StartupTimer.initStarted();
 		instance = this;
 		FabricLoader loader = FabricLoader.getInstance();
 		Path configDir = loader.getConfigDir().resolve(MOD_ID);
@@ -170,6 +172,7 @@ public final class SnowballClient implements ClientModInitializer {
 		// The launcher passes the rank the backend granted this account; the client only reads it.
 		SnowballPlayers.setSelfRank(Rank.byId(System.getProperty("snowball.rank", "snowball")));
 		LOGGER.info("Snowball Client initialised with {} modules", modules.all().size());
+		StartupTimer.initFinished();
 	}
 
 	/** The signed-in account, as 1.8.9 keeps it: the id comes without dashes. */
@@ -183,6 +186,11 @@ public final class SnowballClient implements ClientModInitializer {
 	}
 
 	private void onEndTick(MinecraftClient client) {
+		// 1.8.9 loads before its first screen, so the first title screen is the game being ready.
+		if (!StartupTimer.reported() && (client.currentScreen instanceof net.minecraft.client.gui.screen.TitleScreen
+				|| (client.currentScreen instanceof LegacyScreen screen && screen.view() instanceof dev.snowballclient.client.gui.TitleMenuView))) {
+			LOGGER.info(StartupTimer.titleLine());
+		}
 		while (openMenuKey.wasPressed()) {
 			if (client.currentScreen == null && client.player != null) LegacyScreen.show(new RadialMenuView(this));
 		}

@@ -28,6 +28,9 @@ import dev.snowballclient.client.platform.MinecraftTextures;
 import dev.snowballclient.client.platform.SnowglassRenderer;
 import dev.snowballclient.client.platform.SpatialGame;
 import dev.snowballclient.client.platform.ViewScreen;
+import dev.snowballclient.client.gui.TitleMenuView;
+import dev.snowballclient.client.util.StartupTimer;
+import net.minecraft.client.gui.screens.TitleScreen;
 import dev.snowballclient.client.social.Rank;
 import dev.snowballclient.client.hud.NotificationCenter;
 import dev.snowballclient.client.social.SnowballPlayers;
@@ -180,6 +183,7 @@ public final class SnowballClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
+		StartupTimer.initStarted();
 		instance = this;
 		FabricLoader loader = FabricLoader.getInstance();
 		Path configDir = loader.getConfigDir().resolve(MOD_ID);
@@ -273,6 +277,17 @@ public final class SnowballClient implements ClientModInitializer {
 		// The launcher passes the rank the backend granted this account; the client only reads it.
 		SnowballPlayers.setSelfRank(Rank.byId(System.getProperty("snowball.rank", "snowball")));
 		LOGGER.info("Snowball Client initialised with {} modules", modules.all().size());
+		StartupTimer.initFinished();
+	}
+
+	/** The title screen (vanilla's or Snowball's), once the loading overlay has gone. */
+	private static boolean atTitleScreen(Minecraft mc) {
+		//? if >=26.1 {
+		if (mc.gui.overlay() != null) return false;
+		//?} else {
+		/*if (mc.getOverlay() != null) return false;
+		*///?}
+		return mc.gui.screen() instanceof TitleScreen || (mc.gui.screen() instanceof ViewScreen v && v.view() instanceof TitleMenuView);
 	}
 
 	private static Vec3 closestPoint(AABB box, Vec3 from) {
@@ -280,6 +295,7 @@ public final class SnowballClient implements ClientModInitializer {
 	}
 
 	private void onEndTick(Minecraft mc) {
+		if (!StartupTimer.reported() && atTitleScreen(mc)) LOGGER.info(StartupTimer.titleLine());
 		while (openMenuKey.consumeClick()) {
 			// With menus as windows, the key closes the window the crosshair is on, or opens another.
 			if (mc.gui.screen() == null && mc.player != null && !SpatialGame.closePointedAt()) ViewScreen.show(new RadialMenuView(this));
