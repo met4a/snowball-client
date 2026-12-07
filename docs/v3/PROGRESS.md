@@ -245,13 +245,78 @@ commit's own tree, exported and tested: 212 launcher tests pass and typecheck is
 | Launcher, P2's own tree | 214 tests pass, typecheck clean |
 | Launcher, P3's tree | 218 tests pass, typecheck clean |
 
+## December 7, 2026, second round (asked for after the P2, P3 and P5 commits)
+
+The user asked for: acting on the recommendations for the open questions, a slot-style Armor HUD
+that can also run down the side, "Snowball Utils" from BactroMod turned on by default, a smoother
+snowball on the loading screen, and a fix for the launcher's sidebar.
+
+- **Armor HUD (all three versions):** a Layout setting, List (the default, unchanged), Slots
+  vertical and Slots horizontal. Each slot is framed, with the durability bar under the item, Minecraft's
+  own empty-slot outline where a piece is missing (1.8.9: an empty frame, as 1.8.9 has no sprite
+  drawing in Snowball yet), and a red frame and !!! below "Warn below" (10% by default).
+- **Snowball Utils (1.21.11 and 26.2), on by default:** written for Snowball from BactroMod's
+  feature list (LGPL-3.0); none of its code is used, and the class credits it.
+  - On: Map while rowing, Shield during Riptide, Steady night vision.
+  - At the game's own values until changed: Shield height (100%), Held item size (100%).
+  - Off: F3+F4 without operator. With it on, a non-operator pressing F3+F4 gets a switcher whose
+    change the server refuses, where today they get a clear "no permission" line.
+  - **Left out, as advantages:** BactroMod's removal of water, lava, powder snow, blindness and
+    darkness fog, and of the carved pumpkin overlay. Also left out: its atmospheric and
+    render-distance fog removal (not needed for the fixes), brightness boost (Fullbright exists),
+    fire offset (Low Fire exists), and its settings button.
+  - Not on 1.8.9: none of these exist there (no shields, Riptide or F3+F4 switcher).
+- **Loading screen:** the snowball and its dimples are drawn in screen pixels with soft edges
+  (`GuiDraw.smoothCircle`), instead of rows of whole GUI units.
+- **Launcher sidebar:** 88 px instead of 76, labels at 0.04em letter spacing, so INSTANCES fits
+  inside its highlight.
+- **Q11, offline play (approved now):** `AuthManager.launchSession`. When renewing an expired
+  Microsoft session fails with a network error, the launch goes on as the account's saved name and
+  UUID with no token, and the activity log says singleplayer and LAN work, servers won't. A refused
+  sign-in still stops the launch. The saved sign-in is kept. Skins and anything else that needs a
+  real session still use `session()`.
+- **Q2, Spotify and Keystrokes:** Spotify's default moved from (0, 0.62) to (0, 0.83). Saved
+  positions don't change, as every setting is saved. The Spotify game test now fails if the two
+  overlap at their defaults.
+
+### Verified
+
+- `./gradlew build`: 289 unit tests per version, 0 failures (`GuiDrawTest` new).
+- `./gradlew -p legacy build`: passes.
+- Launcher: 222 tests pass (4 new in `session.test.ts`), typecheck clean.
+- `:26.2:runClientGameTest -Ponly=utils,menu,spotify`: passes. The new `SnowballUtilsGameTest`
+  checks:
+  - **Slot layouts:** the column is a column, the row is a row, and the warning shows only when on
+    (855 red pixels against 9).
+  - **Night vision:** stays at 1.0 in its last seconds, against a low of 0.41 without the setting.
+  - **Map while rowing:** the map hand stays at height 1.0 while rowing, against 0.0 without the
+    setting.
+  - **Shield height, item size and Riptide:** each changes the picture well beyond the noise.
+  - **F3+F4 without operator:** refused by default, opens with the option, and the server kept
+    the player in survival.
+- I looked at every new shot (`docs/v3/screenshots/26.2/armor_hud_*`, `utils_*`), the loading
+  screen and the launcher sidebar.
+- **Full game test runs, both versions:** every test before the new one passed (1.21.11 in 8 m 49 s,
+  26.2 in 8 m 53 s). The new one then failed its Armor HUD part: the Sky test leaves Snowball's HUD
+  switched off, so nothing was drawn. It now switches the HUD on for its pictures and puts it back.
+  After that fix, `-Ponly=sky,utils` passes on both, with Sky first. The full suites weren't run
+  again.
+
+### Not verified
+
+- **1.8.9's slot layouts in game:** there are no automated 1.8.9 game tests.
+- **The loading screen at full opacity:** the test's shot is taken during a reload's fade-in, at
+  about 40% opacity.
+- **The offline launch with a real Microsoft account and the network actually off.** It's tested
+  with a stubbed network.
+
 ## Open questions for the user
 
-1. **Q11, offline play:** an expired cached session blocks offline play. A fix touches sign-in.
-2. **Spotify and Keystrokes overlap** at their default positions.
-3. **The Snowball scene is on by default** for every player.
+1. ~~**Q11, offline play**~~ Done in the second round.
+2. ~~**Spotify and Keystrokes overlap**~~ Done in the second round.
+3. **The Snowball scene is on by default** for every player. Recommended and kept: on.
 4. **Candidate mods:** benchmark ModernFix, MoreCulling, EBE, Dynamic FPS, C2ME and Async
    Particles? That's about 10 minutes per mod per version, with the PC left alone, and they'd
    download from Modrinth.
 5. **Re-run 1.21.11's five two-run configurations** for a third clean run each? About 17 minutes.
-6. **Does P0.5 ship as 2.1.1?**
+6. **Does P0.5 ship as 2.1.1?** Recommended: yes. Releasing is the user's; nothing is tagged.

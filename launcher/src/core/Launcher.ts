@@ -655,9 +655,10 @@ export class Launcher extends EventEmitter {
       cancel.signal.throwIfAborted();
       const prep = await timer.time('prepare', this.prepare(instanceId, cancel.signal, timer));
       this.progress(instanceId, 'Checking account');
-      const session = await timer.time('session', this.auth.session(accountId));
+      const { session, noInternet } = await timer.time('session', this.auth.launchSession(accountId));
       cancel.signal.throwIfAborted();
-      say('info', `Signed in as ${session.name}`);
+      if (noInternet) say('warn', `No internet, so your Microsoft session could not be renewed. Starting as ${session.name}: singleplayer and LAN work, servers won't.`);
+      else say('info', `Signed in as ${session.name}`);
       const nativesDir = join(this.instances.instanceDir(instanceId), 'natives');
       await timer.time('natives', this.versions.prepareNatives(prep.version, nativesDir));
 

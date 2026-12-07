@@ -48,13 +48,13 @@ public final class LoadingArt {
 		int ballY = centreY + Math.round(bob * ballRadius * 0.06f);
 
 		GuiDraw.glow(c, centreX, ballY, ballRadius * 3, Theme.withAlpha(accent, 0.34f * alpha), 16);
-		GuiDraw.circle(c, centreX, ballY, ballRadius, Theme.withAlpha(BALL, alpha));
-		// Dimples, like the snowball in the logo, and one highlight towards the light.
-		int dimple = Math.max(2, ballRadius / 7);
-		GuiDraw.circle(c, centreX - ballRadius / 3, ballY + ballRadius / 4, dimple, Theme.withAlpha(BALL_SHADE, 0.85f * alpha));
-		GuiDraw.circle(c, centreX + ballRadius / 3, ballY - ballRadius / 5, dimple, Theme.withAlpha(BALL_SHADE, 0.85f * alpha));
-		GuiDraw.circle(c, centreX + ballRadius / 8, ballY + ballRadius / 2, dimple, Theme.withAlpha(BALL_SHADE, 0.7f * alpha));
-		GuiDraw.circle(c, centreX - ballRadius / 2, ballY - ballRadius / 3, Math.max(2, dimple - 1), Theme.withAlpha(0xFFFFFFFF, alpha));
+		// The ball is drawn in screen pixels with soft edges. In whole GUI units, at a GUI scale of 3 or
+		// 4, its outline showed as steps 3 or 4 pixels tall.
+		float pixels = (float) Math.max(1.0, c.guiScale());
+		c.push();
+		c.scale(1f / pixels, 1f / pixels);
+		ball(c, pixels, centreX, ballY, ballRadius, alpha);
+		c.pop();
 
 		int barX = centreX - BAR_W / 2;
 		int barY = ballY + ballRadius + 34;
@@ -69,5 +69,21 @@ public final class LoadingArt {
 		UiText.setDensity(c.guiScale());
 		UiText.drawCentered(c, "SNOWBALL CLIENT", UiText.TITLE_SMALL, centreX, barY - 24, Theme.withAlpha(theme.text(), alpha));
 		UiText.drawCentered(c, Math.round(progress * 100) + "%", UiText.DETAIL, centreX, barY + BAR_H + 8, Theme.withAlpha(theme.mutedText(), 0.9f * alpha));
+	}
+
+	/**
+	 * The snowball, with dimples like the logo's and one highlight towards the light, in screen pixels:
+	 * {@code pixels} screen pixels to a GUI unit. Positions and sizes are given in GUI units.
+	 */
+	private static void ball(Canvas c, float pixels, int centreX, int centreY, int radius, float alpha) {
+		double x = centreX * pixels;
+		double y = centreY * pixels;
+		double r = radius * pixels;
+		GuiDraw.smoothCircle(c, x, y, r, Theme.withAlpha(BALL, alpha));
+		double dimple = Math.max(2, radius / 7.0) * pixels;
+		GuiDraw.smoothCircle(c, x - r / 3, y + r / 4, dimple, Theme.withAlpha(BALL_SHADE, 0.85f * alpha));
+		GuiDraw.smoothCircle(c, x + r / 3, y - r / 5, dimple, Theme.withAlpha(BALL_SHADE, 0.85f * alpha));
+		GuiDraw.smoothCircle(c, x + r / 8, y + r / 2, dimple, Theme.withAlpha(BALL_SHADE, 0.7f * alpha));
+		GuiDraw.smoothCircle(c, x - r / 2, y - r / 3, Math.max(2 * pixels, dimple - pixels), Theme.withAlpha(0xFFFFFFFF, alpha));
 	}
 }

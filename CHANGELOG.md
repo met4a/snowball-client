@@ -37,8 +37,38 @@ installer once.
     page.
 - **"Install optimisation mods"** is in Settings. Turn it on to let performance
   profiles download their mods from Modrinth.
+- **Snowball Utils**, on from the start, under QOL. Small fixes for your own
+  view, after ideas from the BactroMod mod:
+  - **Map while rowing:** a map in your hand stays up while you row a boat.
+  - **Shield during Riptide:** a shield in your other hand stays where it is
+    during a Riptide spin, instead of spinning across your view.
+  - **Steady night vision:** no flicker in its last ten seconds.
+  - **Shield height** and **Held item size**, for your own view. They start at
+    the game's own height and size.
+  - **F3+F4 without operator**, off unless you turn it on: opens the game mode
+    switcher on servers that let you change game mode without being an
+    operator. The server still decides.
+
+  It leaves out what would show you more than other players see, such as
+  clearing the fog of water, lava, blindness or darkness, or the carved pumpkin
+  overlay.
+- **The Armor HUD can be slots**, down the side or across: each piece in a
+  framed slot with its durability bar under it, an outline where a piece is
+  missing, and a red !!! by anything nearly broken (below 10% by default). The
+  list stays the default. On 1.8.9 an empty slot is an empty frame.
 
 ### Fixed
+- **No internet no longer stops you playing** when your Microsoft session has
+  run out (after about a day). The launcher starts the game anyway as your
+  account, and says so: singleplayer and LAN work, servers won't. You stay
+  signed in, and the next launch with internet renews the session as usual.
+- **The snowball on the loading screen is smooth.** Its edges were steps a few
+  pixels tall at large GUI scales.
+- **The Spotify card no longer starts under Keystrokes.** For new players it
+  starts lower on the left. If yours already sits under Keystrokes, drag it in
+  the HUD editor; your saved places don't move by themselves.
+- **"INSTANCES" fits in the launcher's sidebar.** The sidebar is a little
+  wider, so the longest label no longer runs past its highlight.
 - **Play/pause could pause the wrong app on Windows.** It pressed the
   keyboard's media key, which goes to whatever Windows thinks is playing, such
   as a video in your browser. It now goes to Spotify itself. Each press also

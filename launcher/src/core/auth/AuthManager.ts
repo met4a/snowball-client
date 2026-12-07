@@ -69,6 +69,18 @@ const MC_PROFILE = 'https://api.minecraftservices.com/minecraft/profile';
 const SCOPE = 'XboxLive.signin offline_access';
 const NAME_PATTERN = /^[A-Za-z0-9_]{3,16}$/;
 
+/**
+ * Whether a sign-in request failed before any answer came back: no connection, no DNS, a reset or a
+ * time-out. fetch() reports these as TypeError("fetch failed") with the system error as its cause.
+ */
+export function isNetworkFailure(err: unknown): boolean {
+  if (!(err instanceof Error) || err instanceof AuthError) return false;
+  const cause = (err as { cause?: { code?: string; message?: string } }).cause;
+  const text = `${err.message} ${cause?.code ?? ''} ${cause?.message ?? ''}`;
+  return (err instanceof TypeError && /fetch failed/i.test(err.message))
+    || /ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ECONNRESET|ETIMEDOUT|ENETUNREACH|EHOSTUNREACH|UND_ERR_CONNECT_TIMEOUT/.test(text);
+}
+
 export class AuthError extends Error {
   constructor(message: string) {
     super(message);
@@ -294,6 +306,23 @@ export class AuthManager {
   }
 
   /** Returns a launch-ready session, refreshing the Microsoft token if needed. */
+  /**
+   * The session to start the game with. It is {@link session}, except in one case: a Microsoft
+   * account whose saved session has run out, with no internet to renew it. The game then starts
+   * anyway, as the account's saved name and UUID with no token, so singleplayer and LAN still work;
+   * servers that check accounts won't let it in. The account and its saved sign-in are untouched,
+   * and any other sign-in problem still stops the launch.
+   */
+  async launchSession(accountId: string): Promise<{ session: SessionAccount; noInternet: boolean }> {
+    try {
+      return { session: await this.session(accountId), noInternet: false };
+    } catch (err) {
+      const account = this.accounts.find((a) => a.id === accountId);
+      if (!account || account.type !== 'msa' || !isNetworkFailure(err)) throw err;
+      return { session: { id: account.id, type: 'offline', name: account.name, uuid: account.uuid, accessToken: '0' }, noInternet: true };
+    }
+  }
+
   async session(accountId: string): Promise<SessionAccount> {
     const account = this.accounts.find((a) => a.id === accountId);
     if (!account) throw new AuthError('Account not found.');

@@ -201,7 +201,11 @@ describe('launching the game', () => {
     const launcher = await Launcher.create({ root, cipher, clientBuildDirs: [], launcherVersion: 'test', consoleLogs: false });
     expect(existsSync(join(root, 'skins'))).toBe(true);
     Object.defineProperty(launcher, 'auth', {
-      value: { list: () => [{ id: 'a' }], session: async () => ({ name: 'Alex', uuid: '0'.repeat(32), accessToken: '0', type: 'offline' }) },
+      value: {
+        list: () => [{ id: 'a' }],
+        session: async () => ({ name: 'Alex', uuid: '0'.repeat(32), accessToken: '0', type: 'offline' }),
+        launchSession: async () => ({ session: { name: 'Alex', uuid: '0'.repeat(32), accessToken: '0', type: 'offline' }, noInternet: false }),
+      },
     });
     const config = await launcher.instances.create({ name: 'Test', minecraftVersion: '1.21.11', loader: 'vanilla' });
     const version: VersionJson = { id: '1.21.11', mainClass: 'net.minecraft.client.main.Main', libraries: [], arguments: { jvm: ['-cp', '${classpath}'], game: [] } };

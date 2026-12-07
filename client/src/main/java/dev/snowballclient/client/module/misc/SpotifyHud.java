@@ -37,7 +37,9 @@ public final class SpotifyHud extends HudModule {
 	private int cardHeight;
 
 	public SpotifyHud() {
-		super("spotify", "Spotify", "The song Spotify is playing", ModuleCategory.MISC, 0.0, 0.62);
+		// Below Keystrokes (left, middle) and above the Toggle Sprint label (left, bottom). At 0.62 the
+		// card sat under the CPS tiles.
+		super("spotify", "Spotify", "The song Spotify is playing", ModuleCategory.MISC, 0.0, 0.83);
 	}
 
 	/** Follows the mouse over the chat screen, for the buttons' hover. Called once at start-up. */
