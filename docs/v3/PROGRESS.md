@@ -1,7 +1,24 @@
 # Snowball 3.0 progress
 
 Read this first in any new session, then `PLAN.md`. Branch: `claude/v3-audit-5b5569` (a git
-worktree under `.claude/worktrees/v3-audit-5b5569`, not pushed).
+worktree under `.claude/worktrees/v3-audit-5b5569`), merged into `main` and released as 2.2.0.
+
+## Released: Snowball Client 2.2.0 (2026-12-07)
+
+**Released with the user's go-ahead:** asked "launch the update", they chose "Release as 2.2.0".
+- **Version:** `a522251` bumps the client and launcher to 2.2.0 and turns "Unreleased" into 2.2.0 in
+  `CHANGELOG.md`. `main` was fast-forwarded to it and tagged `2.2.0`.
+- **Windows:** built on this PC with `npm run dist`: typecheck, 222 launcher tests, and every game
+  test on 1.21.11 and 26.2. The installer carries the 2.2.0 jars for 1.8.9, 1.21.11 and 26.2.
+- **macOS:** the tag's workflow built the app ("package" passed). Its smoke launch failed on
+  1.21.11 because `scripts/smoke-launch.mjs` had no `launchSession` (the script is not shipped).
+  Fixed in `0c9b7fb`, checked on Windows, then rerun: 1.21.11 starts on both Macs. 1.8.9 on Apple
+  Silicon ("Could not create pixel format") and 26.2 on Intel fail as they did for 2.1.0.
+- **Published** as the latest release on met4a/snowball-website, with `latest.yml`,
+  `latest-mac.yml`, both checksum files and every installer. The `latest.yml` the updater reads
+  says 2.2.0, so installed launchers update themselves.
+- **Website not updated:** its download buttons still name the 2.1.0 files. New players get 2.1.0
+  and then update to 2.2.0 on first start.
 
 ## Approved 2026-12-06
 
