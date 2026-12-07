@@ -9,7 +9,7 @@ installer once.
 
 ---
 
-## Unreleased
+## 2.2.0
 
 ### What's new
 - **A better Spotify card.**
