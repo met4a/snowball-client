@@ -31,6 +31,11 @@ Object.defineProperty(launcher, 'auth', {
   value: {
     list: () => [{ id: 'smoke', type: 'offline', name }],
     session: async () => ({ name, uuid: '0'.repeat(31) + '1', accessToken: '0', type: 'offline' }),
+    // What Launcher.launch asks for since 2.2.0 (an offline account never needs the network).
+    launchSession: async () => ({
+      session: { id: 'smoke', name, uuid: '0'.repeat(31) + '1', accessToken: '0', type: 'offline' },
+      noInternet: false,
+    }),
   },
 });
 
