@@ -17,8 +17,8 @@ worktree under `.claude/worktrees/v3-audit-5b5569`), merged into `main` and rele
 - **Published** as the latest release on met4a/snowball-website, with `latest.yml`,
   `latest-mac.yml`, both checksum files and every installer. The `latest.yml` the updater reads
   says 2.2.0, so installed launchers update themselves.
-- **Website not updated:** its download buttons still name the 2.1.0 files. New players get 2.1.0
-  and then update to 2.2.0 on first start.
+- **Website:** the downloads, checksums and macOS beta point at 2.2.0 (`57c4530` here, `a51b20f`
+  on snowball-website, live on snowball.krakensmp.xyz), asked for after the release.
 
 ## Approved 2026-12-06
 
