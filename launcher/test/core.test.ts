@@ -369,4 +369,17 @@ describe('performance profiles', () => {
     expect(result.files.find((f) => f.mod.slug === 'iris')?.fileName).toBe('iris-1.12.0-beta.2.jar');
     expect(result.unavailable).toEqual([]);
   });
+
+  it('installs the exact version another mod of the profile was built for', async () => {
+    // Modrinth on 2026-12-20: Sodium 0.9.4 for 26.2 refuses Iris 1.11.4, which names Sodium 0.9.2.
+    const sodium = [modrinthVersion('sodium', 'mc26.2-0.9.4', 'release', '2026-12-08'), modrinthVersion('sodium', 'mc26.2-0.9.2', 'release', '2026-09-11')];
+    const iris = { ...modrinthVersion('iris', '1.11.4', 'release', '2026-09-20'), dependencies: [{ project_id: 'sodium', version_id: 'sodium-mc26.2-0.9.2', dependency_type: 'required' }] };
+    const fetchJson = async <T>(url: string): Promise<T> => {
+      const slug = /project\/([^/]+)\//.exec(url)![1];
+      return (slug === 'sodium' ? sodium : slug === 'iris' ? [iris] : [modrinthVersion(slug, '1.0', 'release', '2026-09-11')]) as T;
+    };
+    const sodiumIn = async (id: 'visual-quality' | 'fps-boost') => (await resolveProfile(getProfile(id)!, '26.2', 'fabric', { fetchJson } as never)).files.find((f) => f.mod.slug === 'sodium')?.fileName;
+    expect(await sodiumIn('visual-quality')).toBe('sodium-mc26.2-0.9.2.jar');
+    expect(await sodiumIn('fps-boost')).toBe('sodium-mc26.2-0.9.4.jar');
+  });
 });

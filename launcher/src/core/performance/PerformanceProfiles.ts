@@ -75,11 +75,14 @@ const MODRINTH_API = 'https://api.modrinth.com/v2';
  * Minecraft version and loader, or the newest beta when a mod has no release. Betas came first
  * until 2.1.0, and a beta can refuse a mod its release accepts: Sodium 0.9.4-beta.1 for 26.2
  * declares that it breaks Iris 1.11.4, the newest Iris for 26.2, so Visual Quality failed to start.
+ * The release 0.9.4 declares the same, so when a mod names the exact version of another mod in the
+ * profile that it was built for, as Iris does with Sodium, that version is installed instead.
  */
 export async function resolveProfile(profile: PerformanceProfile, minecraftVersion: string, loader: 'fabric' | 'quilt', downloads: Pick<DownloadManager, 'fetchJson'>): Promise<{ files: ResolvedFile[]; unavailable: OptimizationMod[] }> {
   const files: ResolvedFile[] = [];
   const unavailable: OptimizationMod[] = [];
   const loaders = loader === 'quilt' ? ['quilt', 'fabric'] : ['fabric'];
+  const found: { mod: OptimizationMod; versions: ModrinthVersion[]; version: ModrinthVersion | null }[] = [];
   for (const mod of profile.mods) {
     const url = `${MODRINTH_API}/project/${encodeURIComponent(mod.slug)}/version?game_versions=${encodeURIComponent(JSON.stringify([minecraftVersion]))}&loaders=${encodeURIComponent(JSON.stringify(loaders))}`;
     let versions: ModrinthVersion[];
@@ -90,7 +93,19 @@ export async function resolveProfile(profile: PerformanceProfile, minecraftVersi
       unavailable.push(mod);
       continue;
     }
-    const version = pickVersion(Array.isArray(versions) ? versions : [], minecraftVersion, loaders);
+    if (!Array.isArray(versions)) versions = [];
+    found.push({ mod, versions, version: pickVersion(versions, minecraftVersion, loaders) });
+  }
+  for (const { version } of found) {
+    for (const needed of version?.dependencies ?? []) {
+      if (needed.dependency_type !== 'required' || !needed.version_id) continue;
+      for (const other of found) {
+        const exact = other.versions.find((v) => v.id === needed.version_id);
+        if (exact) other.version = pickVersion([exact], minecraftVersion, loaders) ?? other.version;
+      }
+    }
+  }
+  for (const { mod, version } of found) {
     const file = version?.files?.find((f) => f.primary) ?? version?.files?.[0];
     if (!file || !/^https:\/\/cdn\.modrinth\.com\//.test(file.url) || !/\.jar$/i.test(file.filename)) {
       unavailable.push(mod);
