@@ -3,6 +3,7 @@ package dev.snowballclient.client.platform;
 import dev.snowballclient.client.SnowballClient;
 import dev.snowballclient.client.ui.Host;
 import dev.snowballclient.client.ui.PlayerSpot;
+import dev.snowballclient.client.ui.Target;
 import dev.snowballclient.client.ui.Textures;
 import dev.snowballclient.client.ui.View;
 import net.minecraft.client.Minecraft;
@@ -72,6 +73,7 @@ public final class ViewScreen extends Screen implements Host {
 	@Override
 	protected void init() {
 		view.attach(this, width, height);
+		for (Target target : view.targets()) addWidget(new TargetWidget(target));
 		//? if >=26.1 {
 		if (view.showsPanorama()) minecraft.gameRenderer.panorama().startSpin();
 		//?}

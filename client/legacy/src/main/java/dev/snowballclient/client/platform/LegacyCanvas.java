@@ -110,6 +110,8 @@ public final class LegacyCanvas implements Canvas {
 	private void quad(UiTexture texture, int x, int y, int width, int height, double u0, double v0, double u1, double v1, int argb) {
 		if ((argb >>> 24) == 0) return;
 		GlStateManager.enableBlend();
+		// Minecraft leaves out every pixel that is more than 90% clear, which cuts the soft edge off shadows and glows.
+		GlStateManager.disableAlphaTest();
 		GlStateManager.enableTexture();
 		GlStateManager.blendFuncSeparate(770, 771, 1, 0);
 		GlStateManager.color(((argb >> 16) & 0xFF) / 255f, ((argb >> 8) & 0xFF) / 255f, (argb & 0xFF) / 255f, (argb >>> 24) / 255f);
@@ -122,6 +124,7 @@ public final class LegacyCanvas implements Canvas {
 		buffer.vertex(x + width, y, 0).texture(u1, v0).next();
 		buffer.vertex(x, y, 0).texture(u0, v0).next();
 		tessellator.draw();
+		GlStateManager.enableAlphaTest();
 		GlStateManager.color(1f, 1f, 1f, 1f);
 	}
 }

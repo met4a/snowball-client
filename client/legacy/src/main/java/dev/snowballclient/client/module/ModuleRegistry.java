@@ -8,6 +8,7 @@ import dev.snowballclient.client.module.client.ClientHud;
 import dev.snowballclient.client.module.client.ClientHudModules;
 import dev.snowballclient.client.module.client.HudLayout;
 import dev.snowballclient.client.module.client.Presets;
+import dev.snowballclient.client.module.client.Cosmetics;
 import dev.snowballclient.client.module.client.InterfaceSettings;
 import dev.snowballclient.client.module.client.Menu3D;
 import dev.snowballclient.client.module.client.PvpHudModules;
@@ -54,6 +55,8 @@ public final class ModuleRegistry {
 
 	public static ClientHud CLIENT_HUD;
 	public static InterfaceSettings INTERFACE;
+	/** Capes and cosmetics are not on this version: never set, so the main menu leaves its button out. */
+	public static Cosmetics COSMETICS;
 	public static Menu3D MENU_3D;
 	public static FpsBoost FPS_BOOST;
 	public static SmartCulling CULLING;

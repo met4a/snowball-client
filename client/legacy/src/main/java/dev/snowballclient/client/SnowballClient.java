@@ -7,6 +7,8 @@ import dev.snowballclient.client.gui.radial.RadialLayout;
 import dev.snowballclient.client.gui.radial.RadialMetrics;
 import dev.snowballclient.client.gui.radial.WheelTextures;
 import dev.snowballclient.client.gui.theme.Theme;
+import dev.snowballclient.client.gui.title.RecentServers;
+import dev.snowballclient.client.gui.title.TitleArt;
 import dev.snowballclient.client.hud.HudRenderer;
 import dev.snowballclient.client.keybind.KeybindTracker;
 import dev.snowballclient.client.module.ModuleManager;
@@ -20,6 +22,7 @@ import dev.snowballclient.client.perf.ModRequests;
 import dev.snowballclient.client.perf.ModScanner;
 import dev.snowballclient.client.platform.LegacyCanvas;
 import dev.snowballclient.client.platform.LegacyKeys;
+import dev.snowballclient.client.platform.LegacyMenuCheck;
 import dev.snowballclient.client.platform.LegacyScreen;
 import dev.snowballclient.client.platform.LegacyTextures;
 import dev.snowballclient.client.util.OptionsSaver;
@@ -31,6 +34,7 @@ import net.legacyfabric.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.legacyfabric.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.legacyfabric.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.network.ServerInfo;
 import net.minecraft.client.option.KeyBinding;
 import dev.snowballclient.client.spotify.NowPlaying;
 import dev.snowballclient.client.util.StartupTimer;
@@ -60,6 +64,7 @@ public final class SnowballClient implements ClientModInitializer {
 	private final LegacyCanvas hudCanvas = new LegacyCanvas();
 	private ConfigManager config;
 	private ModRequests modRequests;
+	private RecentServers recentServers;
 	private KeybindTracker keybinds;
 	private KeyBinding openMenuKey;
 	private KeyBinding spotifyPlayPause;
@@ -71,6 +76,7 @@ public final class SnowballClient implements ClientModInitializer {
 	/** -Dsnowball.autocheck=<ticks>: read once, because this is checked on every client tick. */
 	private final int checkAt = Integer.getInteger("snowball.autocheck", -1);
 	private int checkTicks;
+	private LegacyMenuCheck menuCheck;
 	private boolean wasInWorld;
 	private String savedClientSettings = "";
 
@@ -96,6 +102,10 @@ public final class SnowballClient implements ClientModInitializer {
 
 	public ModRequests modRequests() {
 		return modRequests;
+	}
+
+	public RecentServers recentServers() {
+		return recentServers;
 	}
 
 	public WheelTextures wheelTextures() {
@@ -130,6 +140,8 @@ public final class SnowballClient implements ClientModInitializer {
 		config = new ConfigManager(configDir);
 		modRequests = new ModRequests(configDir.resolve("mod-requests.json"));
 		modRequests.load();
+		recentServers = new RecentServers(configDir.resolve("recent-servers.json"));
+		recentServers.load();
 
 		ModuleRegistry.registerAll(modules, waypoints, theme, config.clientSettings(), modRequests,
 				loader::isModLoaded, ModScanner.disabledMods(loader.getGameDir().resolve("mods")));
@@ -215,7 +227,12 @@ public final class SnowballClient implements ClientModInitializer {
 		}
 
 		boolean inWorld = client.world != null && client.player != null;
-		if (inWorld && !wasInWorld) showMenuHint(client);
+		if (inWorld && !wasInWorld) {
+			showMenuHint(client);
+			TitleArt.release();
+			ServerInfo server = client.getCurrentServerEntry();
+			if (!client.isIntegratedServerRunning() && server != null && !server.isLocal()) recentServers.joined(server.name, server.address);
+		}
 		if (!inWorld && wasInWorld) saveIfDirty();
 		wasInWorld = inWorld;
 
@@ -231,8 +248,15 @@ public final class SnowballClient implements ClientModInitializer {
 	 */
 	private void runAutomatedCheck(MinecraftClient client) {
 		if (checkAt < 0) return;
+		if (menuCheck != null) {
+			if (menuCheck.tick()) menuCheck = null;
+			return;
+		}
 		checkTicks++;
-		if (checkTicks == checkAt) screenshot(client, "check_main_menu");
+		if (checkTicks == checkAt) {
+			screenshot(client, "check_main_menu");
+			menuCheck = new LegacyMenuCheck(client, name -> screenshot(client, name));
+		}
 		else if (checkTicks == checkAt + 20) LegacyScreen.show(new RadialMenuView(this));
 		else if (checkTicks == checkAt + 60) screenshot(client, "check_snowball_menu");
 		// Anti-Crash: a deliberate error, as a broken mod would throw; the crash screen takes over.

@@ -32,6 +32,10 @@ public final class Theme {
 	/** The panel colour before Snowglass, migrated to the brand surface colour when it was never changed. */
 	static final int OLD_DEFAULT_SURFACE = 0xFF07090C;
 
+	/** Lit snow and the night behind it: the two colours of the main menu's scenery, whatever the accent. */
+	public static final int SNOW = 0xFFF4FAFF;
+	public static final int NIGHT = 0xFF060D16;
+
 	public float backgroundOpacity = 0.55f;
 	/**
 	 * How solid flat-drawn panels are, worked out from {@link #glassLevel}; kept for the surfaces that

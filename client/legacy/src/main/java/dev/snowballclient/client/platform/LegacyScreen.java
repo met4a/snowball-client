@@ -3,7 +3,9 @@ package dev.snowballclient.client.platform;
 import dev.snowballclient.client.SnowballClient;
 import dev.snowballclient.client.mixin.TitleScreenAccessor;
 import dev.snowballclient.client.ui.Host;
+import dev.snowballclient.client.ui.Keys;
 import dev.snowballclient.client.ui.PlayerSpot;
+import dev.snowballclient.client.ui.Target;
 import dev.snowballclient.client.ui.Textures;
 import dev.snowballclient.client.ui.View;
 import net.minecraft.client.MinecraftClient;
@@ -16,6 +18,7 @@ import org.lwjgl.input.Mouse;
 import java.awt.Desktop;
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.List;
 
 /** Shows a {@link View} as a Minecraft 1.8.9 screen and gives it this version's {@link Host} services. */
 public final class LegacyScreen extends Screen implements Host {
@@ -98,9 +101,42 @@ public final class LegacyScreen extends Screen implements Host {
 	@Override
 	protected void keyPressed(char chr, int keyCode) {
 		int key = LegacyKeys.toGlfw(keyCode);
-		if (key != -1 && view.keyPressed(key)) return;
+		if (key != -1 && (moveFocus(key) || view.keyPressed(key))) return;
 		if (chr >= 32 && chr != 127 && view.charTyped(String.valueOf(chr))) return;
 		if (keyCode == Keyboard.KEY_ESCAPE) view.onClose();
+	}
+
+	/**
+	 * Minecraft 1.8.9 has no keyboard focus. On views that say what can be focused, Tab and the arrows
+	 * go through it, Enter and Space press it, and it may use the other keys itself.
+	 */
+	private boolean moveFocus(int key) {
+		List<? extends Target> targets = view.targets();
+		int at = -1;
+		for (int i = 0; i < targets.size(); i++) if (targets.get(i).focused()) at = i;
+		if (at >= 0) {
+			if (targets.get(at).key(key)) return true;
+			if (key == Keys.ENTER || key == Keys.KP_ENTER || key == Keys.SPACE) {
+				targets.get(at).press();
+				return true;
+			}
+		}
+		int step = switch (key) {
+			case Keys.TAB -> Screen.hasShiftDown() ? -1 : 1;
+			case Keys.DOWN, Keys.RIGHT -> 1;
+			case Keys.UP, Keys.LEFT -> -1;
+			default -> 0;
+		};
+		if (step == 0) return false;
+		int next = at < 0 && step < 0 ? 0 : at;
+		for (int i = 0; i < targets.size(); i++) {
+			next = Math.floorMod(next + step, targets.size());
+			if (!targets.get(next).visible()) continue;
+			if (at >= 0) targets.get(at).focus(false);
+			targets.get(next).focus(true);
+			return true;
+		}
+		return false;
 	}
 
 	@Override

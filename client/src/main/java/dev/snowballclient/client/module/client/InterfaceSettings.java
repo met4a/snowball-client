@@ -23,6 +23,7 @@ public final class InterfaceSettings extends Module {
 	public final BooleanSetting reduceMotion;
 	public final BooleanSetting pauseGame;
 	public final BooleanSetting customMainMenu;
+	public final BooleanSetting menuServers;
 	public final BooleanSetting customLoadingScreen;
 	public final ChoiceSetting tabRanks;
 	public final BooleanSetting nameTagBadges;
@@ -81,6 +82,7 @@ public final class InterfaceSettings extends Module {
 		animationSpeed = setting(new NumberSetting("animation_speed", "Animation speed", "0 turns animations off", theme.animationSpeed, 0, 3, 0.25));
 		pauseGame = setting(new BooleanSetting("pause_game", "Pause singleplayer in menu", "", clientSettings.pauseGameInMenu));
 		customMainMenu = setting(new BooleanSetting("custom_main_menu", "Snowball main menu", "Use Snowball's main menu instead of Minecraft's title screen", true));
+		menuServers = setting(new BooleanSetting("menu_servers", "Servers on the main menu", "One click back to the servers you joined last", true));
 		customLoadingScreen = setting(new BooleanSetting("custom_loading_screen", "Snowball loading screen", "Show the Snowball loading screen while the game loads its resources", true));
 		tabRanks = setting(new ChoiceSetting("tab_ranks", "Ranks in the player list", "Show a Snowball player's badge next to their name", "badge", java.util.List.of("badge", "off")));
 

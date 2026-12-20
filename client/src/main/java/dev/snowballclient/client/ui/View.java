@@ -164,6 +164,11 @@ public abstract class View {
 		return false;
 	}
 
+	/** What in this view the keyboard, a controller and the narrator can reach; asked for after {@link #init()}. */
+	public java.util.List<? extends Target> targets() {
+		return java.util.List.of();
+	}
+
 	/** Escape pressed: goes back to where the view was opened from unless overridden. */
 	public void onClose() {
 		host.back();

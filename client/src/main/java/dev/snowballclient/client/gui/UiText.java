@@ -17,7 +17,9 @@ public final class UiText {
 	public enum Kind {
 		TITLE(1, 1f, 0.6f), TITLE_SMALL(0, 1f, 0.6f), UI(0, 1f, 0.6f), UI_SMALL(0, 1f, 0.6f),
 		/** Secondary text such as descriptions: a step smaller than UI text on most screens. */
-		DETAIL(0, 0.8f, 0.4f);
+		DETAIL(0, 0.8f, 0.4f),
+		/** The main menu's first choices: half as large again as UI text. */
+		DISPLAY(0, 1.5f, 0.5f);
 
 		private final int extraPixels;
 		private final float factor;
@@ -35,6 +37,7 @@ public final class UiText {
 	public static final Kind UI = Kind.UI;
 	public static final Kind UI_SMALL = Kind.UI_SMALL;
 	public static final Kind DETAIL = Kind.DETAIL;
+	public static final Kind DISPLAY = Kind.DISPLAY;
 
 	/** Smooth text size, in screen pixels, per pixel of Minecraft's font at the same place. */
 	private static final float SMOOTH_SIZE = 9.2f;
@@ -150,7 +153,7 @@ public final class UiText {
 	/** The weight of the smooth font used for this kind of text. */
 	public static SmoothText.Weight weight(Kind kind) {
 		return switch (kind) {
-			case TITLE, TITLE_SMALL -> SmoothText.Weight.SEMIBOLD;
+			case TITLE, TITLE_SMALL, DISPLAY -> SmoothText.Weight.SEMIBOLD;
 			case UI -> SmoothText.Weight.MEDIUM;
 			case UI_SMALL, DETAIL -> SmoothText.Weight.REGULAR;
 		};

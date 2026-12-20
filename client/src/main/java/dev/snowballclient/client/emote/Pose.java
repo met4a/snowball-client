@@ -32,6 +32,14 @@ public final class Pose {
 		weight = 0f;
 	}
 
+	/** Takes over everything from another pose. */
+	public void copy(Pose from) {
+		System.arraycopy(from.rot, 0, rot, 0, rot.length);
+		System.arraycopy(from.offset, 0, offset, 0, offset.length);
+		spin = from.spin;
+		weight = from.weight;
+	}
+
 	public Pose set(int part, float x, float y, float z) {
 		rot[part * 3] = x;
 		rot[part * 3 + 1] = y;

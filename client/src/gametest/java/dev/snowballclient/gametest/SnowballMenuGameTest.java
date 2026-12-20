@@ -12,6 +12,7 @@ import dev.snowballclient.client.module.ModuleRegistry;
 import dev.snowballclient.client.platform.ViewScreen;
 import dev.snowballclient.client.social.Rank;
 import dev.snowballclient.client.social.SnowballPlayers;
+import dev.snowballclient.client.ui.Target;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
@@ -26,6 +27,9 @@ import org.slf4j.LoggerFactory;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 
 import static dev.snowballclient.gametest.ClientSteps.*;
@@ -285,17 +289,93 @@ public final class SnowballMenuGameTest implements FabricClientGameTest {
 
 	private static void mainMenu(ClientGameTestContext context) {
 		context.waitFor(mc -> title(mc) != null, 400);
-		for (int[] size : new int[][]{{1280, 720}, {1920, 1080}}) {
+		for (int[] size : new int[][]{{854, 480}, {1280, 720}, {1920, 1080}}) {
 			context.getInput().resizeWindow(size[0], size[1]);
-			context.waitTicks(20);
+			context.waitTicks(40);
 			context.takeScreenshot("title_" + size[0] + "x" + size[1]);
 		}
+		turnPlayer(context);
+		keyboard(context);
+		openEverything(context);
 		clickGui(context, onClient(context, mc -> title(mc).buttonCenter("Options")));
 		context.waitFor(mc -> mc.gui.screen() instanceof OptionsScreen, 100);
 		context.takeScreenshot("title_options");
 		context.getInput().pressKey(KEY_ESCAPE);
 		context.waitFor(mc -> title(mc) != null, 100);
 		LOG.info("Main menu opened Minecraft's options and came back");
+	}
+
+	/** Dragging turns the player to their back, scrolling zooms, and a double click puts both right again. */
+	private static void turnPlayer(ClientGameTestContext context) {
+		double[] at = onClient(context, mc -> title(mc).buttonCenter("Your player"));
+		double scale = onClient(context, mc -> (double) mc.getWindow().getGuiScale());
+		context.getInput().setCursorPos(at[0] * scale, at[1] * scale);
+		context.waitTicks(2);
+		context.getInput().holdMouse(0);
+		for (int i = 1; i <= 10; i++) {
+			context.getInput().setCursorPos((at[0] + i * 17) * scale, (at[1] + i * 2) * scale);
+			context.waitTick();
+		}
+		context.waitTicks(10);
+		context.getInput().releaseMouse(0);
+		context.getInput().scroll(2);
+		context.waitTicks(30);
+		context.takeScreenshot("title_player_back");
+		context.getInput().setCursorPos(at[0] * scale, at[1] * scale);
+		context.getInput().pressMouse(0);
+		context.waitTicks(1);
+		context.getInput().pressMouse(0);
+		context.waitTicks(40);
+		context.takeScreenshot("title_player_reset");
+	}
+
+	/** Tab reaches every control, each one shows that it has the focus, and Enter uses it. */
+	private static void keyboard(ClientGameTestContext context) {
+		int controls = onClient(context, mc -> (int) title(mc).targets().stream().filter(Target::visible).count());
+		Set<String> reached = new LinkedHashSet<>();
+		for (int i = 0; i < controls; i++) {
+			context.getInput().pressKey(KEY_TAB);
+			context.waitTicks(2);
+			String focused = onClient(context, SnowballMenuGameTest::focused);
+			if (focused == null) throw new AssertionError("Tab number " + (i + 1) + " on the main menu focused nothing");
+			reached.add(focused);
+			if (focused.equals("Options")) context.takeScreenshot("title_focus");
+		}
+		if (reached.size() != controls) throw new AssertionError("Tab reached " + reached + " of " + controls + " controls on the main menu");
+		for (int i = 0; i < controls && !"Options".equals(onClient(context, SnowballMenuGameTest::focused)); i++) {
+			context.getInput().pressKey(KEY_TAB);
+			context.waitTicks(2);
+		}
+		context.getInput().pressKey(KEY_ENTER);
+		context.waitFor(mc -> mc.gui.screen() instanceof OptionsScreen, 100);
+		backToTitle(context, "Options");
+		LOG.info("Main menu reached with the keyboard: {}", reached);
+	}
+
+	private static String focused(Minecraft mc) {
+		return title(mc).targets().stream().filter(Target::focused).map(Target::label).findFirst().orElse(null);
+	}
+
+	/** Every entry but Quit opens a screen, and Escape comes back to the main menu. */
+	private static void openEverything(ClientGameTestContext context) {
+		List<String> names = onClient(context, mc -> title(mc).targets().stream().filter(Target::visible).map(Target::label)
+				.filter(name -> !name.equals("Quit Game") && !name.startsWith("Your ")).toList());
+		for (String name : names) {
+			clickGui(context, onClient(context, mc -> title(mc).buttonCenter(name)));
+			context.waitFor(mc -> title(mc) == null, 200);
+			context.waitTicks(20);
+			String opened = onClient(context, mc -> mc.gui.screen() == null ? "nothing" : mc.gui.screen().getClass().getSimpleName() + " (" + mc.gui.screen().getTitle().getString() + ")");
+			LOG.info("Main menu: {} opened {}", name, opened);
+			backToTitle(context, name);
+		}
+	}
+
+	private static void backToTitle(ClientGameTestContext context, String from) {
+		for (int i = 0; i < 5 && onClient(context, mc -> title(mc) == null); i++) {
+			context.getInput().pressKey(KEY_ESCAPE);
+			context.waitTicks(15);
+		}
+		if (onClient(context, mc -> title(mc) == null)) throw new AssertionError("Escape does not lead back to the main menu from " + from);
 	}
 
 	private static String readFile(String name) {

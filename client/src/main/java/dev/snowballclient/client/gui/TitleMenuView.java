@@ -1,68 +1,87 @@
 package dev.snowballclient.client.gui;
 
 import dev.snowballclient.client.SnowballClient;
+import dev.snowballclient.client.emote.Emote;
 import dev.snowballclient.client.gui.anim.FrameClock;
 import dev.snowballclient.client.gui.anim.Smoothed;
+import dev.snowballclient.client.gui.anim.Spring;
 import dev.snowballclient.client.gui.icons.Icons;
 import dev.snowballclient.client.gui.icons.LineIcon;
 import dev.snowballclient.client.gui.smooth.SmoothShapes;
 import dev.snowballclient.client.gui.snowglass.GlassPanel;
 import dev.snowballclient.client.gui.snowglass.MaterialLevel;
 import dev.snowballclient.client.gui.theme.Theme;
+import dev.snowballclient.client.gui.title.RecentServers;
+import dev.snowballclient.client.gui.title.Snowfall;
+import dev.snowballclient.client.gui.title.TitleArt;
+import dev.snowballclient.client.gui.title.Turntable;
 import dev.snowballclient.client.hud.GuiDraw;
 import dev.snowballclient.client.module.ModuleRegistry;
 import dev.snowballclient.client.ui.Canvas;
 import dev.snowballclient.client.ui.Keys;
+import dev.snowballclient.client.ui.PlayerScene;
+import dev.snowballclient.client.ui.Target;
 import dev.snowballclient.client.ui.TitleActions;
 import dev.snowballclient.client.ui.UiTexture;
 import dev.snowballclient.client.ui.View;
 
-import java.awt.BasicStroke;
-import java.awt.Color;
-import java.awt.GradientPaint;
-import java.awt.RadialGradientPaint;
-import java.awt.geom.Ellipse2D;
-import java.awt.geom.RoundRectangle2D;
 import java.util.ArrayList;
 import java.util.List;
 
 import static dev.snowballclient.client.gui.ToggleWidget.scaleAlpha;
 
 /**
- * Snowball's main menu, shown instead of Minecraft's title screen. Every button opens the game's own
- * screen, so nothing the player could do before is lost; the extras are the Snowball menu and your
- * account. Smooth and rounded: text in the menu font, shapes with anti-aliased edges at any GUI
- * scale. Turn it off under Menu &amp; Accessibility to get the vanilla title screen back.
+ * Snowball's main menu, shown instead of Minecraft's title screen: you, in your own skin, standing on
+ * top of a giant snowball at night while it snows. Drag to spin the player (which stirs the snow),
+ * scroll to zoom, double-click to go back. The list on the left is marked by a small snowball that
+ * rolls to whatever you point at. Every entry opens the game's own screen, so nothing the player could
+ * do before is lost. Turn it off under Menu &amp; Accessibility to get the vanilla title screen back.
  */
 public final class TitleMenuView extends View {
-	private static final int BUTTON_W = 170;
-	private static final int ICON_BUTTON = 22;
-	/** The pencil on the account chip, which opens the skin changer. */
-	private static final int CHIP_PEN = 8;
-	private static final int GAP = 6;
-	private static final int EDGE = 12;
-	private static final int RADIUS = 6;
-	private static final int QUIT_H = 18;
+	private static final int RED = 0xFFFF7A70;
 	private static final String DISCLAIMER = "Not affiliated with Mojang or Microsoft";
-	private static final int SHADE_BANDS = 16;
-	/** Logo size, room under it, button height, gap between buttons, room above Quit: roomiest first. */
-	private static final int[][] LAYOUTS = {{44, 24, 26, 8, 14}, {34, 16, 23, 6, 10}, {24, 10, 20, 5, 6}};
-	private static final int RED = 0xFFE5534B;
+
+	private static final int MARK = 20;
+	private static final int ROLLER = 11;
+	/** Room left of the list for the rolling snowball. */
+	private static final int GUTTER = 18;
+	private static final int LIST_W = 134;
+	private static final int CARD_W = 120;
+	private static final int CARD_HEAD = 18;
+	private static final int SERVER_H = 25;
+	private static final int MAX_SERVERS = 3;
+	private static final int ICON = 20;
+	private static final int PLATE_H = 17;
+	/** The least room the player needs between the list and the server card. */
+	private static final int PLAYER_ROOM = 112;
+	/** The player's height with a raised arm, in blocks. */
+	private static final float STATURE = 2.15f;
+	/** Zooming moves towards this height on the player, in blocks above the feet. */
+	private static final float EYE = 1.35f;
+	private static final long DOUBLE_CLICK_NS = 300_000_000L;
+	private static final float WAVE_AFTER = 0.9f;
+
+	/** The player waves once, the first time they are seen. */
+	private static boolean greeted;
 
 	private enum Kind {
-		/** Singleplayer, Multiplayer: the wide dark buttons. */
-		BUTTON,
-		/** The Snowball menu: the wide button in the menu colour. */
-		ACCENT,
-		/** Quitting the game, under the column. */
-		QUIT,
-		/** The square buttons in the top right. */
+		/** Singleplayer, Multiplayer: the first choices, in large type. */
+		PRIMARY,
+		/** The rest of the list. */
+		ROW,
+		/** A square button with a tooltip. */
 		ICON,
-		/** Your account, before them. */
-		CHIP
+		/** A server on the card. */
+		SERVER,
+		/** The name under the player, which opens the skin changer. */
+		PLATE,
+		/** The line at the bottom right, which opens the credits. */
+		CREDITS,
+		/** The player. */
+		PLAYER
 	}
 
-	private static final class Item {
+	private final class Item implements Target {
 		private final Kind kind;
 		private final String label;
 		private final LineIcon icon;
@@ -70,6 +89,16 @@ public final class TitleMenuView extends View {
 		private final Runnable action;
 		private final Smoothed hover = new Smoothed(0f);
 		private String blocked;
+		private int tone;
+		/** The label and the line under it, shortened to fit once the font is known. */
+		private String shown;
+		private String detail;
+		private String shownDetail;
+		/** When it comes in, counted from the first. */
+		private int order;
+		private boolean hidden;
+		private boolean hovered;
+		private boolean focused;
 		private int x;
 		private int y;
 		private int w;
@@ -83,8 +112,76 @@ public final class TitleMenuView extends View {
 			this.action = action;
 		}
 
+		private void place(int x, int y, int w, int h) {
+			this.x = x;
+			this.y = y;
+			this.w = w;
+			this.h = h;
+		}
+
 		private boolean contains(double mx, double my) {
-			return mx >= x && mx < x + w && my >= y && my < y + h;
+			return !hidden && mx >= x && mx < x + w && my >= y && my < y + h;
+		}
+
+		@Override
+		public int x() {
+			return x;
+		}
+
+		@Override
+		public int y() {
+			return y;
+		}
+
+		@Override
+		public int width() {
+			return w;
+		}
+
+		@Override
+		public int height() {
+			return h;
+		}
+
+		@Override
+		public String label() {
+			return label != null ? label : tooltip;
+		}
+
+		@Override
+		public String hint() {
+			if (blocked != null) return blocked;
+			return label != null ? tooltip : null;
+		}
+
+		@Override
+		public boolean visible() {
+			return !hidden;
+		}
+
+		@Override
+		public boolean hovered() {
+			return hovered;
+		}
+
+		@Override
+		public boolean focused() {
+			return focused;
+		}
+
+		@Override
+		public void focus(boolean value) {
+			focused = value;
+		}
+
+		@Override
+		public void press() {
+			if (blocked == null) action.run();
+		}
+
+		@Override
+		public boolean key(int key) {
+			return kind == Kind.PLAYER && playerKey(key);
 		}
 	}
 
@@ -93,17 +190,58 @@ public final class TitleMenuView extends View {
 	private final TitleActions actions;
 	private final FrameClock clock = new FrameClock();
 	private final Smoothed fade = new Smoothed(0f);
+	private final Turntable table = new Turntable();
+	private final Snowfall snow = new Snowfall(System.nanoTime());
+	private final Snowfall.Pen flakes = this::drawFlake;
+	private final PlayerScene scene = new PlayerScene();
+	private final Smoothed headYaw = new Smoothed(0f);
+	private final Smoothed headPitch = new Smoothed(0f);
+	private final Spring rollTo = new Spring(0.34f, 0.8f, 0f);
 	private final List<Item> items = new ArrayList<>();
+	/** The entries the snowball rolls between. */
+	private final List<Item> list = new ArrayList<>();
 
-	private UiTexture logo;
-	private Item chip;
-	private int hovered = -1;
-	private int focused = -1;
-	private int logoSize;
-	private int logoY;
+	private Item player;
+	private Item plate;
+	/** Null where this version of the game has no cosmetics. */
+	private Item cosmetics;
+	private Item retry;
+	private Item credits;
+	private Item realms;
+	private Item friends;
+	private Item marked;
+	private String cardTitle;
+	private int cardX;
+	private int cardY;
+	private int cardH;
+	private int margin;
+	private int centre;
+	private int ground;
+	private float unit;
+	private double measuredDensity;
+	private boolean measuredSmooth;
+	private String version = "";
+	/** How far the snowball has rolled, in GUI units, and where it was last frame. */
+	private float rolled;
+	private float rollerAt = Float.NaN;
 	private float time;
-	/** Seconds since the menu appeared, at the menu's animation speed: the buttons rise in one after another. */
+	/** Seconds since the menu appeared, at the menu's animation speed: the entries come in one after another. */
 	private float age;
+	private float waveStart = -1f;
+	private double dragX;
+	private double dragY;
+	private double pressX;
+	private double pressY;
+	private boolean pressed;
+	private boolean moved;
+	private long lastClick;
+	private int lookX;
+	private int lookY;
+	private float stillFor;
+	/** The canvas and opacity of the frame being drawn, for the snowflakes. */
+	private Canvas canvas;
+	private double density;
+	private float alpha;
 
 	public TitleMenuView(SnowballClient client, TitleActions actions) {
 		super("Snowball Client");
@@ -125,60 +263,189 @@ public final class TitleMenuView extends View {
 	}
 
 	@Override
-	protected void init() {
-		logo = host.textures().bundled("textures/gui/logo.png", 256, 256);
-		items.clear();
-
-		// Top right: your account, then the square buttons, like the corner of a launcher.
-		List<Item> corner = new ArrayList<>();
-		corner.add(new Item(Kind.ICON, null, LineIcon.PALETTE, "Menu appearance", this::openInterfaceSettings));
-		corner.add(new Item(Kind.ICON, null, LineIcon.GEAR, "Options", actions::options));
-		corner.add(new Item(Kind.ICON, null, LineIcon.WORLD, "Language", actions::language));
-		if (actions.hasAccessibility()) corner.add(new Item(Kind.ICON, null, LineIcon.ACCESSIBILITY, "Accessibility", actions::accessibility));
-		if (actions.hasRealms()) corner.add(new Item(Kind.ICON, null, LineIcon.CLOUD, "Minecraft Realms", actions::realms));
-		int x = width - EDGE - corner.size() * ICON_BUTTON - (corner.size() - 1) * GAP;
-		chip = new Item(Kind.CHIP, actions.playerName(), null, "Signed in as " + actions.playerName() + ". Click to change your skin.", this::openSkins);
-		// The chip's width needs the font, so it is placed (right-aligned to the buttons) when drawn.
-		place(chip, x - GAP, EDGE, 0, ICON_BUTTON);
-		for (Item item : corner) {
-			place(item, x, EDGE, ICON_BUTTON, ICON_BUTTON);
-			x += ICON_BUTTON + GAP;
-		}
-
-		// The column in the middle: the logo with the name, the game's buttons, the Snowball menu, Quit.
-		int top = EDGE + ICON_BUTTON + 10;
-		int bottom = height - 22;
-		int[] layout = LAYOUTS[LAYOUTS.length - 1];
-		for (int[] candidate : LAYOUTS) {
-			if (columnHeight(candidate) <= bottom - top) {
-				layout = candidate;
-				break;
-			}
-		}
-		logoSize = layout[0];
-		int buttonH = layout[2];
-		int buttonGap = layout[3];
-		int column = columnHeight(layout);
-		// A little above the middle, where the eye goes first.
-		logoY = Math.max(top, top + (bottom - top - column) / 2 - 8);
-		int bx = width / 2 - BUTTON_W / 2;
-		int by = logoY + logoSize + layout[1];
-		Item single = new Item(Kind.BUTTON, "Singleplayer", LineIcon.PLAYER, null, actions::singleplayer);
-		place(single, bx, by, BUTTON_W, buttonH);
-		by += buttonH + buttonGap;
-		Item multi = new Item(Kind.BUTTON, "Multiplayer", LineIcon.PLAYERS, null, actions::multiplayer);
-		multi.blocked = actions.multiplayerBlockedReason();
-		place(multi, bx, by, BUTTON_W, buttonH);
-		by += buttonH + buttonGap + 4;
-		place(new Item(Kind.ACCENT, "SNOWBALL MENU", null, null, this::openSnowballMenu), bx, by, BUTTON_W, buttonH);
-		by += buttonH + layout[4];
-		int quitW = 90;
-		place(new Item(Kind.QUIT, "Quit Game", null, null, actions::quit), width / 2 - quitW / 2, by, quitW, QUIT_H);
-		focused = -1;
+	public List<? extends Target> targets() {
+		return items;
 	}
 
-	private static int columnHeight(int[] layout) {
-		return layout[0] + layout[1] + layout[2] * 3 + layout[3] * 2 + 4 + layout[4] + QUIT_H;
+	@Override
+	public void tick() {
+		actions.tick();
+	}
+
+	// ---- Layout ----
+
+	@Override
+	protected void init() {
+		String wasMarked = marked == null ? null : marked.label;
+		items.clear();
+		list.clear();
+		margin = Math.max(12, width / 32);
+		ground = Math.round(height * 0.8f);
+		String blocked = actions.multiplayerBlockedReason();
+
+		layoutList(blocked);
+		layoutCorner();
+		int right = layoutServers(blocked);
+		// Between the list and the card; with no card, in the middle of the space that leaves.
+		centre = (margin + LIST_W + right) / 2;
+		unit = (ground - margin - ICON - 4) / STATURE;
+		layoutPlayer();
+		if (actions.credits() != null) credits = add(new Item(Kind.CREDITS, DISCLAIMER, null, "Credits and attribution", actions.credits()));
+
+		marked = list.get(0);
+		for (Item item : list) if (item.label.equals(wasMarked)) marked = item;
+		rollTo.snap(marked.y + marked.h / 2f);
+		rollerAt = Float.NaN;
+		measuredDensity = 0;
+	}
+
+	private Item add(Item item) {
+		item.order = items.size();
+		items.add(item);
+		return item;
+	}
+
+	private void layoutList(String blocked) {
+		realms = null;
+		if (actions.demo()) {
+			list.add(new Item(Kind.PRIMARY, "Play Demo World", null, null, actions::playDemo));
+			Item reset = new Item(Kind.ROW, "Reset Demo World", null, null, actions::resetDemo);
+			if (!actions.demoStarted()) reset.blocked = "There is no demo world to reset yet.";
+			list.add(reset);
+		} else {
+			list.add(new Item(Kind.PRIMARY, "Singleplayer", null, null, actions::singleplayer));
+			Item multiplayer = new Item(Kind.PRIMARY, "Multiplayer", null, null, actions::multiplayer);
+			multiplayer.blocked = blocked;
+			list.add(multiplayer);
+			if (actions.hasRealms()) {
+				realms = new Item(Kind.ROW, "Realms", null, null, actions::realms);
+				realms.blocked = blocked;
+				list.add(realms);
+			}
+		}
+		Item snowball = new Item(Kind.ROW, "Snowball Menu", null, "Modules, HUD and everything else Snowball adds", this::openSnowballMenu);
+		snowball.tone = theme.accent();
+		list.add(snowball);
+		Runnable mods = actions.mods();
+		if (mods != null) list.add(new Item(Kind.ROW, "Mods", null, actions.modCount() + " mods are loaded", mods));
+		list.add(new Item(Kind.ROW, "Options", null, null, actions::options));
+		Item quit = new Item(Kind.ROW, "Quit Game", null, null, actions::quit);
+		quit.tone = RED;
+		list.add(quit);
+
+		int primaries = 0;
+		for (Item item : list) if (item.kind == Kind.PRIMARY) primaries++;
+		int rows = list.size() - primaries;
+		int top = margin + MARK + 10;
+		int bottom = height - 26;
+		int large = 25;
+		int small = 18;
+		int gap = 6;
+		while (primaries * large + gap + rows * small > bottom - top && small > 12) {
+			small--;
+			large--;
+		}
+		int tall = primaries * large + gap + rows * small;
+		int y = top + Math.max(0, Math.round((bottom - top - tall) * 0.6f));
+		for (Item item : list) {
+			boolean primary = item.kind == Kind.PRIMARY;
+			item.place(margin, y, LIST_W, primary ? large : small);
+			y += item.h;
+			if (primary && --primaries == 0) y += gap;
+			add(item);
+		}
+	}
+
+	/** Top right: the game's and the menu's small settings. */
+	private void layoutCorner() {
+		List<Item> corner = new ArrayList<>();
+		Runnable open = actions.friends();
+		friends = open == null ? null : new Item(Kind.ICON, null, LineIcon.PLAYERS, "Friends", open);
+		if (friends != null) corner.add(friends);
+		corner.add(new Item(Kind.ICON, null, LineIcon.PALETTE, "Menu appearance", this::openInterfaceSettings));
+		corner.add(new Item(Kind.ICON, null, LineIcon.WORLD, "Language", actions::language));
+		if (actions.hasAccessibility()) corner.add(new Item(Kind.ICON, null, LineIcon.ACCESSIBILITY, "Accessibility", actions::accessibility));
+		int x = width - margin - corner.size() * ICON - (corner.size() - 1) * 4;
+		for (Item item : corner) {
+			item.place(x, margin, ICON, ICON);
+			add(item);
+			x += ICON + 4;
+		}
+	}
+
+	/** The card of servers on the right, if there are any and there is room; returns where the player's space ends. */
+	private int layoutServers(String blocked) {
+		cardTitle = null;
+		int left = width - margin - CARD_W;
+		boolean wanted = ModuleRegistry.INTERFACE == null || ModuleRegistry.INTERFACE.menuServers.isOn();
+		if (!wanted || actions.demo() || left - (margin + LIST_W) < PLAYER_ROOM) return width - margin;
+		List<RecentServers.Server> servers = actions.servers();
+		int count = Math.min(MAX_SERVERS, servers.size());
+		if (count == 0) return width - margin;
+		cardTitle = actions.serversAreRecent() ? "Jump back in" : "Your servers";
+		cardX = left;
+		cardH = CARD_HEAD + count * SERVER_H + 5;
+		// Clear of the hill, which the glass would not show through.
+		cardY = Math.max(margin + ICON + 8, ground - 12 - cardH);
+		for (int i = 0; i < count; i++) {
+			RecentServers.Server server = servers.get(i);
+			String name = server.name().isEmpty() ? server.address() : server.name();
+			if (!actions.showsAddresses() && server.name().isEmpty()) name = "Hidden address";
+			Item item = new Item(Kind.SERVER, name, null, "Join " + name, () -> actions.join(server));
+			item.blocked = blocked;
+			item.detail = actions.showsAddresses() && !server.name().isEmpty() ? server.address() : null;
+			item.place(cardX + 4, cardY + CARD_HEAD + i * SERVER_H, CARD_W - 8, SERVER_H);
+			add(item);
+		}
+		return left;
+	}
+
+	/** The player and, under them, their name with what changes their looks. */
+	private void layoutPlayer() {
+		// Wide enough for the longest reach at full zoom, so the area only changes with the window.
+		int half = Math.min(Math.round(unit * 1.8f), Math.min(centre, width - centre));
+		scene.x = centre - half;
+		scene.width = half * 2;
+		scene.y = 0;
+		scene.height = height;
+		player = add(new Item(Kind.PLAYER, "Your player", null, "Left and Right turn the player, Page Up and Page Down zoom, Home resets", this::wave));
+		int reach = Math.round(unit * 0.62f);
+		player.place(centre - reach, Math.round(ground - unit * 2f), reach * 2, Math.round(unit * 2f));
+
+		String name = actions.playerName();
+		plate = add(new Item(Kind.PLATE, name, LineIcon.EDIT, "Signed in as " + name + ". Click to change your skin.", this::openSkins));
+		cosmetics = ModuleRegistry.COSMETICS == null ? null : add(new Item(Kind.ICON, null, LineIcon.STAR, "Capes and cosmetics", this::openCosmetics));
+		retry = add(new Item(Kind.ICON, null, LineIcon.REFRESH, "Your skin could not be loaded. Click to try again.", actions::retrySkin));
+		retry.hidden = true;
+	}
+
+	/** Places and shortens what depends on how wide text is. Done again only when the font or its size changes. */
+	private void measure(Canvas c) {
+		boolean smooth = UiText.smooth(c);
+		if (measuredDensity == UiText.density() && measuredSmooth == smooth) return;
+		measuredDensity = UiText.density();
+		measuredSmooth = smooth;
+		for (Item item : items) {
+			if (item.kind != Kind.SERVER) continue;
+			item.shown = UiText.fit(c, item.label, UiText.UI_SMALL, item.w - 16);
+			if (item.detail != null) item.shownDetail = UiText.fit(c, item.detail, UiText.DETAIL, item.w - 16);
+		}
+		plate.shown = UiText.fit(c, plate.label, UiText.UI_SMALL, 90);
+		int plateW = 8 + UiText.width(c, plate.shown, UiText.UI_SMALL) + 6 + 8 + 8;
+		int x = centre - (plateW + (cosmetics == null ? 0 : 4 + PLATE_H)) / 2;
+		int y = ground + Math.round((height - ground) * 0.28f);
+		plate.place(x, y, plateW, PLATE_H);
+		if (cosmetics != null) cosmetics.place(x + plateW + 4, y, PLATE_H, PLATE_H);
+		retry.place(x - 4 - PLATE_H, y, PLATE_H, PLATE_H);
+
+		version = "Snowball Client " + client.version() + "  ·  Minecraft " + actions.minecraftVersion() + (actions.demo() ? " Demo" : "") + (actions.modded() ? " (modded)" : "");
+		if (credits == null) return;
+		// Both footer lines share one row, so on a narrow window the disclaimer gives way first.
+		boolean both = margin * 2 + UiText.width(c, version, UiText.DETAIL) + 10 + UiText.width(c, DISCLAIMER, UiText.DETAIL) <= width;
+		credits.shown = both ? DISCLAIMER : "Credits";
+		int creditsW = UiText.width(c, credits.shown, UiText.DETAIL);
+		int line = Math.round(UiText.lineHeight(c, UiText.DETAIL));
+		credits.place(width - margin - creditsW, height - 8 - line, creditsW, line + 4);
 	}
 
 	/** GUI-space centre of the button with this label or tooltip; used by the automated in-game test. */
@@ -189,13 +456,7 @@ public final class TitleMenuView extends View {
 		throw new IllegalArgumentException("No main menu button called " + name);
 	}
 
-	private void place(Item item, int x, int y, int w, int h) {
-		item.x = x;
-		item.y = y;
-		item.w = w;
-		item.h = h;
-		items.add(item);
-	}
+	// ---- What the entries do ----
 
 	private void openSnowballMenu() {
 		host.open(new RadialMenuView(client));
@@ -205,20 +466,37 @@ public final class TitleMenuView extends View {
 		host.open(new SkinsView(client));
 	}
 
+	private void openCosmetics() {
+		host.open(new CosmeticsView(client, ModuleRegistry.COSMETICS));
+	}
+
 	private void openInterfaceSettings() {
 		if (ModuleRegistry.INTERFACE != null) host.open(new ModuleSettingsView(ModuleRegistry.INTERFACE, client));
 	}
 
+	private void wave() {
+		if (waveStart < 0f) waveStart = time;
+	}
+
+	private boolean playerKey(int key) {
+		switch (key) {
+			case Keys.LEFT -> table.turn(-30f);
+			case Keys.RIGHT -> table.turn(30f);
+			case Keys.PAGE_UP -> table.zoomBy(1);
+			case Keys.PAGE_DOWN -> table.zoomBy(-1);
+			case Keys.HOME -> table.reset();
+			default -> {
+				return false;
+			}
+		}
+		return true;
+	}
+
+	// ---- Drawing ----
+
 	@Override
 	public void renderBackground(Canvas c, int mouseX, int mouseY, float partialTick) {
 		actions.drawBackdrop(c, partialTick);
-		// The world dimmed all over so the menu stands out, and more at the very top and bottom.
-		int band = Math.max(1, height / SHADE_BANDS);
-		for (int i = 0; i < SHADE_BANDS; i++) {
-			float t = i / (float) (SHADE_BANDS - 1);
-			float strength = 0.34f + 0.22f * (float) Math.pow(1f - t, 2.2f) + 0.30f * (float) Math.pow(t, 2.4f);
-			c.fill(0, i * band, width, i == SHADE_BANDS - 1 ? height : (i + 1) * band, Theme.withAlpha(0xFF010204, strength * fade.get()));
-		}
 	}
 
 	@Override
@@ -230,110 +508,285 @@ public final class TitleMenuView extends View {
 		float dt = clock.tick();
 		time += dt;
 		age = theme.motion() <= 0f ? 10f : age + dt * theme.motion();
-		float alpha = fade.update(dt, theme.motion() * 10f);
-		UiText.setDensity(c.guiScale());
+		alpha = fade.update(dt, theme.motion() * 10f);
+		canvas = c;
+		density = c.guiScale();
+		UiText.setDensity(density);
+		TitleArt.prepare(host.textures(), density, width, height, centre, ground, unit, MARK, ROLLER, theme.accent());
+		measure(c);
 
-		// Your account sits just left of the square buttons and grows with your name.
-		int chipW = 8 + 14 + 7 + UiText.width(c, chip.label, UiText.UI_SMALL) + 8 + CHIP_PEN + 8;
-		chip.x = chip.x + chip.w - chipW;
-		chip.w = chipW;
-
-		hovered = -1;
-		for (int i = 0; i < items.size(); i++) {
-			if (items.get(i).contains(mouseX, mouseY)) hovered = i;
-		}
-
-		drawLogo(c, alpha * appear(0));
-
+		TitleActions.SkinState skin = actions.skinState();
+		retry.hidden = skin != TitleActions.SkinState.FAILED;
+		Item told = null;
 		for (int i = 0; i < items.size(); i++) {
 			Item item = items.get(i);
-			item.hover.setTarget(i == hovered || i == focused ? 1f : 0f);
+			item.hovered = !table.held() && item.contains(mouseX, mouseY);
+			if (item.kind != Kind.PLAYER && (item.hovered || (item.focused && !item.hidden && told == null))) told = item;
+			item.hover.setTarget(item.hovered || item.focused ? 1f : 0f);
 			item.hover.update(dt, theme.motion() * 16f);
-			float t = appear(i + 1);
-			if (t <= 0f) continue;
-			float k = 1f - t;
-			c.push();
-			c.translate(0f, k * k * k * 8f);
-			float shown = alpha * t;
-			switch (item.kind) {
-				case BUTTON -> drawButton(c, item, shown);
-				case ACCENT -> drawAccent(c, item, shown);
-				case QUIT -> drawQuit(c, item, shown);
-				case ICON -> drawIconButton(c, item, shown);
-				case CHIP -> drawChip(c, item, shown);
-			}
-			c.pop();
 		}
 
-		// Both footer lines share one row, so on a narrow window the version line gives way first.
-		String version = "Snowball Client " + client.version() + "  ·  Minecraft " + actions.minecraftVersion();
-		int disclaimerW = UiText.width(c, DISCLAIMER, UiText.UI_SMALL);
-		if (!footerFits(c, version, disclaimerW)) version = "Snowball Client " + client.version();
-		boolean showDisclaimer = footerFits(c, version, disclaimerW);
-		UiText.draw(c, version, UiText.UI_SMALL, EDGE, height - 16, scaleAlpha(theme.mutedText(), alpha));
-		int disclaimerX = width - EDGE - disclaimerW;
-		boolean overDisclaimer = showDisclaimer && mouseY >= height - 18 && mouseX >= disclaimerX;
-		if (showDisclaimer) UiText.draw(c, DISCLAIMER, UiText.UI_SMALL, disclaimerX, height - 16, scaleAlpha(overDisclaimer ? theme.text() : theme.mutedText(), alpha));
-
-		if (hovered >= 0) drawTooltip(c, items.get(hovered), alpha);
+		drawScene(c, dt, mouseX, mouseY, skin);
+		drawWordmark(c);
+		drawList(c, dt);
+		drawServers(c);
+		for (int i = 0; i < items.size(); i++) {
+			Item item = items.get(i);
+			if (item.kind == Kind.ICON && !item.hidden) drawIconButton(c, item, shown(item));
+		}
+		drawPlate(c, skin);
+		if (player.focused) focusRing(c, player, 8, alpha);
+		drawFooter(c);
+		if (told != null) drawTooltip(c, told);
+		canvas = null;
 	}
 
 	/** How far the n-th piece of the menu has come in: 0 before it starts, 1 once it is in place. */
 	private float appear(int n) {
-		return Math.max(0f, Math.min(1f, (age - 0.08f - n * 0.04f) / 0.3f));
+		return Math.max(0f, Math.min(1f, (age - 0.08f - n * 0.035f) / 0.3f));
 	}
 
-	/** The snowball and the name beside it, centred over the buttons. */
-	private void drawLogo(Canvas c, float alpha) {
-		if (alpha <= 0f) return;
-		String name = "SNOWBALL";
-		String rest = " CLIENT";
-		int nameW = UiText.width(c, name, UiText.TITLE);
-		int restW = UiText.width(c, rest, UiText.TITLE);
-		int gap = Math.max(6, logoSize / 4);
-		int groupW = logoSize + gap + nameW + restW;
-		int x = width / 2 - groupW / 2;
-		float bob = 1f + 0.02f * (float) Math.sin(time * 1.6f);
+	private float shown(Item item) {
+		return alpha * appear(item.order);
+	}
+
+	private static int white(float a) {
+		return Theme.withAlpha(0xFFFFFFFF, a);
+	}
+
+	private static void drawWhole(Canvas c, UiTexture texture, float x, float y, int argb) {
+		c.drawTexture(texture, Math.round(x), Math.round(y), texture.width(), texture.height(), argb);
+	}
+
+	private void drawScene(Canvas c, float dt, int mouseX, int mouseY, TitleActions.SkinState skin) {
+		boolean motion = theme.motion() > 0f;
+		table.update(dt, motion);
+		snow.update(dt, table.spin());
+		float zoom = table.zoom();
+		float feet = ground + EYE * unit * (zoom - 1f);
+		float pixel = (float) (1 / density);
+
 		c.push();
-		c.translate(x + logoSize / 2f, logoY + logoSize / 2f);
-		c.scale(bob, bob);
-		if (SmoothShapes.usable(c)) {
-			int accent = theme.accent();
-			SmoothShapes.painted(c, UiText.density(), "title_logo_" + Integer.toHexString(accent), -logoSize / 2f, -logoSize / 2f, logoSize, logoSize,
-					Theme.withAlpha(0xFFFFFFFF, alpha), (g, w, h) -> paintSnowball(g, w, accent));
-		} else {
-			GuiDraw.glow(c, 0, 0, logoSize, Theme.withAlpha(theme.accent(), 0.30f * alpha), 9);
-			c.drawTexture(logo, -logoSize / 2, -logoSize / 2, logoSize, logoSize, Theme.withAlpha(0xFFFFFFFF, alpha));
-		}
+		c.scale(pixel, pixel);
+		int h = (int) Math.round(height * density);
+		c.drawTexture(TitleArt.night, 0, 0, (int) Math.round(width * density), h, white(alpha));
+		c.drawTexture(TitleArt.side, 0, 0, TitleArt.side.width(), h, white(alpha));
+		if (motion) snow.draw(false, width, height, flakes);
 		c.pop();
-		int textY = logoY + logoSize / 2 - Math.round(UiText.lineHeight(c, UiText.TITLE) / 2f) + 1;
-		UiText.draw(c, name, UiText.TITLE, x + logoSize + gap, textY, scaleAlpha(theme.text(), alpha));
-		UiText.draw(c, rest, UiText.TITLE, x + logoSize + gap + nameW, textY, scaleAlpha(theme.mutedText(), alpha));
+
+		// The light, the hill and the shadow grow with the player, so zooming feels like stepping closer.
+		c.push();
+		c.translate(centre, feet);
+		c.scale(zoom * pixel, zoom * pixel);
+		// Around the middle of the player, who stands 1.8 blocks tall.
+		drawWhole(c, TitleArt.halo, -TitleArt.halo.width() / 2f, (float) (-0.95f * unit * density) - TitleArt.halo.height() / 2f, white(alpha));
+		drawWhole(c, TitleArt.hill, (float) (-centre * TitleArt.HILL_MARGIN * density), 0, white(alpha));
+		// Seen more from above, the shadow is rounder.
+		c.scale(1f, 1f + Math.max(0f, table.pitch()) / 32f);
+		drawWhole(c, TitleArt.shadow, -TitleArt.shadow.width() / 2f, -TitleArt.shadow.height() / 2f, white(alpha));
+		c.pop();
+
+		look(dt, mouseX, mouseY, motion, feet, zoom);
+		if (!greeted && motion && age > WAVE_AFTER && skin != TitleActions.SkinState.LOADING) {
+			greeted = true;
+			wave();
+		}
+		if (waveStart >= 0f && !Emote.WAVE.sample(time - waveStart, scene.pose)) waveStart = -1f;
+		scene.feetX = centre;
+		scene.feetY = feet;
+		scene.unit = unit * zoom;
+		scene.yaw = table.yaw();
+		scene.pitch = table.pitch();
+		scene.headYaw = headYaw.get();
+		scene.headPitch = headPitch.get();
+		scene.time = motion ? time : 0f;
+		scene.spin = table.spin();
+		actions.drawPlayer(c, scene);
+
+		if (motion) {
+			c.push();
+			c.scale(pixel, pixel);
+			snow.draw(true, width, height, flakes);
+			c.pop();
+		}
 	}
 
-	/** A soft, round snowball lit from the top left, with a glow in the menu colour. */
-	private static void paintSnowball(java.awt.Graphics2D g, int pixels, int accent) {
-		float size = pixels;
-		float r = size * 0.36f;
-		float cx = size / 2f;
-		float cy = size / 2f;
-		g.setPaint(new RadialGradientPaint(cx, cy, size / 2f, new float[]{0.55f, 1f},
-				new Color[]{new Color(accent & 0xFFFFFF | 0x55000000, true), new Color(accent & 0xFFFFFF, true)}));
-		g.fill(new Ellipse2D.Float(0, 0, size, size));
-		g.setPaint(new RadialGradientPaint(cx - r * 0.35f, cy - r * 0.4f, r * 1.35f, new float[]{0f, 0.5f, 1f},
-				new Color[]{Color.WHITE, new Color(0xE8F3FF), new Color(0xA9CDEF)}));
-		g.fill(new Ellipse2D.Float(cx - r, cy - r, r * 2, r * 2));
-		g.setColor(new Color(0x7FB3E0 | 0x66000000, true));
-		float dot = Math.max(1.2f, r * 0.12f);
-		float[][] specks = {{0.30f, 0.25f}, {-0.15f, 0.45f}, {0.45f, -0.10f}, {-0.40f, 0.05f}};
-		for (float[] p : specks) g.fill(new Ellipse2D.Float(cx + p[0] * r - dot / 2, cy + p[1] * r - dot / 2, dot, dot));
-		g.setColor(new Color(255, 255, 255, 140));
-		g.setStroke(new BasicStroke(Math.max(1f, r * 0.06f)));
-		g.draw(new java.awt.geom.Arc2D.Float(cx - r * 0.78f, cy - r * 0.78f, r * 1.56f, r * 1.56f, 100, 70, java.awt.geom.Arc2D.OPEN));
+	/** One snowflake, in screen pixels on a canvas already scaled to them. */
+	private void drawFlake(float x, float y, int size, float strength) {
+		drawWhole(canvas, TitleArt.FLAKE[size], (float) (x * density), (float) (y * density), white(strength * alpha));
+	}
+
+	/** The player looks at the mouse, and around once it has been still for a while. */
+	private void look(float dt, int mouseX, int mouseY, boolean motion, float feet, float zoom) {
+		stillFor = mouseX == lookX && mouseY == lookY ? stillFor + dt : 0f;
+		lookX = mouseX;
+		lookY = mouseY;
+		float yaw;
+		float pitch;
+		if (motion && stillFor > 4f) {
+			yaw = 16f * (float) Math.sin(time * 0.45f);
+			pitch = 4f * (float) Math.sin(time * 0.7f + 1f);
+		} else {
+			float reach = unit * zoom * 2.4f;
+			float facing = table.yaw() - 360f * Math.round(table.yaw() / 360f);
+			yaw = (float) Math.toDegrees(Math.atan2(mouseX - centre, reach)) - facing;
+			pitch = (float) Math.toDegrees(Math.atan2(mouseY - (feet - 1.62f * unit * zoom), reach)) - table.pitch();
+			// Turned too far away to see the mouse, or held by it: straight ahead.
+			if (Math.abs(yaw) > 110f || table.held()) yaw = pitch = 0f;
+		}
+		headYaw.setTarget(Math.max(-42f, Math.min(42f, yaw)));
+		headPitch.setTarget(Math.max(-28f, Math.min(28f, pitch)));
+		headYaw.update(dt, theme.motion() * 7f);
+		headPitch.update(dt, theme.motion() * 7f);
+	}
+
+	/** The y that centres a line of text in a row. */
+	private static int lineY(Canvas c, int y, int h, UiText.Kind kind) {
+		return y + h / 2 - Math.round(UiText.lineHeight(c, kind) / 2f) + 1;
+	}
+
+	private void drawWordmark(Canvas c) {
+		float a = alpha * appear(0);
+		if (a <= 0f) return;
+		drawBall(c, TitleArt.mark, TitleArt.markDents, margin + MARK / 2f, margin + MARK / 2f, -0.4f, a);
+		int x = margin + MARK + 7;
+		int y = lineY(c, margin, MARK, UiText.TITLE);
+		UiText.draw(c, "SNOWBALL", UiText.TITLE, x, y, scaleAlpha(theme.text(), a));
+		UiText.draw(c, "CLIENT", UiText.TITLE, x + UiText.width(c, "SNOWBALL ", UiText.TITLE), y, scaleAlpha(theme.accent(), a));
+	}
+
+	/** A snowball centred at x, y: the light on it stays where it is while its marks turn. */
+	private void drawBall(Canvas c, UiTexture ball, UiTexture dents, float x, float y, float angle, float a) {
+		c.push();
+		c.translate(x, y);
+		c.scale((float) (1 / density), (float) (1 / density));
+		drawWhole(c, ball, -ball.width() / 2f, -ball.height() / 2f, white(a));
+		c.rotate(angle);
+		drawWhole(c, dents, -dents.width() / 2f, -dents.height() / 2f, white(a));
+		c.pop();
+	}
+
+	private void drawList(Canvas c, float dt) {
+		Item pointed = null;
+		for (int i = 0; i < list.size(); i++) {
+			Item item = list.get(i);
+			if (item.hovered || (item.focused && pointed == null)) pointed = item;
+		}
+		if (pointed != null) marked = pointed;
+		rollTo.setTarget(marked.y + marked.h / 2f);
+		if (theme.motion() <= 0f) rollTo.snap(rollTo.target());
+		float at = rollTo.update(dt * theme.motion());
+		if (!Float.isNaN(rollerAt)) rolled += at - rollerAt;
+		rollerAt = at;
+
+		for (int i = 0; i < list.size(); i++) {
+			Item item = list.get(i);
+			float t = appear(item.order);
+			if (t <= 0f) continue;
+			float k = 1f - t;
+			c.push();
+			c.translate(-k * k * k * 14f, 0f);
+			drawRow(c, item, alpha * t);
+			c.pop();
+		}
+		drawBall(c, TitleArt.roller, TitleArt.rollerDents, margin + ROLLER / 2f, at, rolled / (ROLLER / 2f), alpha * appear(1));
+	}
+
+	private void drawRow(Canvas c, Item item, float a) {
+		UiText.Kind kind = item.kind == Kind.PRIMARY ? UiText.DISPLAY : UiText.UI;
+		int quiet = item.tone == theme.accent() ? item.tone : Theme.lerpColor(theme.mutedText(), theme.text(), item.kind == Kind.PRIMARY ? 0.9f : 0.7f);
+		int bright = item.tone == RED ? RED : 0xFFFFFFFF;
+		int colour = item.blocked != null ? theme.mutedText() : Theme.lerpColor(quiet, bright, item.hover.get());
+		if (item.focused) focusRing(c, item, 5, a);
+		int x = item.x + GUTTER;
+		UiText.draw(c, item.label, kind, x, lineY(c, item.y, item.h, kind), scaleAlpha(colour, a));
+		if (item != realms || item.blocked != null) return;
+		String news = actions.realmsNews();
+		if (news != null) UiText.draw(c, news, UiText.DETAIL, x + UiText.width(c, item.label, kind) + 7, lineY(c, item.y, item.h, UiText.DETAIL), scaleAlpha(theme.accent(), a));
+	}
+
+	private void drawServers(Canvas c) {
+		if (cardTitle == null) return;
+		float t = appear(8);
+		float a = alpha * t;
+		if (a <= 0f) return;
+		if (theme.glass() && c.drawsGlass(theme.menuGlassQuality())) {
+			c.glass(new GlassPanel(cardX, cardY, CARD_W, cardH, 8, Theme.NIGHT, Math.max(theme.glassLevel(), MaterialLevel.THICK), theme.menuGlassQuality(), a, true, false));
+		} else {
+			shape(c, cardX, cardY, CARD_W, cardH, 8, Theme.withAlpha(Theme.NIGHT, 0.86f * a), white(0.10f * a));
+		}
+		UiText.draw(c, cardTitle, UiText.DETAIL, cardX + 12, lineY(c, cardY + 2, CARD_HEAD - 2, UiText.DETAIL), scaleAlpha(theme.accent(), a));
+		int nameH = Math.round(UiText.lineHeight(c, UiText.UI_SMALL));
+		int detailH = Math.round(UiText.lineHeight(c, UiText.DETAIL));
+		for (int i = 0; i < items.size(); i++) {
+			Item item = items.get(i);
+			if (item.kind != Kind.SERVER) continue;
+			float hover = item.hover.get();
+			if (hover > 0.01f) shape(c, item.x, item.y, item.w, item.h, 5, white(0.10f * hover * a), 0);
+			if (item.focused) focusRing(c, item, 5, a);
+			int name = scaleAlpha(item.blocked != null ? theme.mutedText() : theme.text(), a);
+			int x = item.x + 8;
+			if (item.detail == null) {
+				UiText.draw(c, item.shown, UiText.UI_SMALL, x, lineY(c, item.y, item.h, UiText.UI_SMALL), name);
+				continue;
+			}
+			int y = item.y + (item.h - nameH - detailH - 1) / 2 + 1;
+			UiText.draw(c, item.shown, UiText.UI_SMALL, x, y, name);
+			UiText.draw(c, item.shownDetail, UiText.DETAIL, x, y + nameH + 1, scaleAlpha(Theme.lerpColor(theme.mutedText(), theme.text(), 0.35f), a));
+		}
+	}
+
+	private void drawPlate(Canvas c, TitleActions.SkinState skin) {
+		float a = shown(plate);
+		if (a <= 0f) return;
+		float hover = plate.hover.get();
+		pill(c, plate, hover, a);
+		UiText.draw(c, plate.shown, UiText.UI_SMALL, plate.x + 8, lineY(c, plate.y, plate.h, UiText.UI_SMALL), scaleAlpha(theme.text(), a));
+		float iconX = plate.x + plate.w - 16;
+		if (skin == TitleActions.SkinState.LOADING) {
+			// Three dots taking turns while the skin is on its way.
+			for (int i = 0; i < 3; i++) {
+				float on = 0.35f + 0.65f * Math.max(0f, (float) Math.sin(time * 5f - i * 0.9f));
+				shape(c, Math.round(iconX) + i * 3, plate.y + plate.h / 2 - 1, 2, 2, 1, Theme.withAlpha(theme.accent(), on * a), 0);
+			}
+		} else {
+			Icons.draw(c, LineIcon.EDIT, iconX, plate.y + (plate.h - 8) / 2f, 8, scaleAlpha(Theme.lerpColor(theme.mutedText(), theme.accent(), hover), a));
+		}
+	}
+
+	private void drawIconButton(Canvas c, Item item, float a) {
+		if (a <= 0f) return;
+		float hover = item.hover.get();
+		pill(c, item, hover, a);
+		float size = item.h * 0.55f;
+		int colour = item == retry ? RED : Theme.lerpColor(Theme.lerpColor(theme.mutedText(), theme.text(), 0.6f), 0xFFFFFFFF, hover);
+		Icons.draw(c, item.icon, item.x + (item.w - size) / 2f, item.y + (item.h - size) / 2f, size, scaleAlpha(colour, a));
+		if (item == friends && actions.friendRequests() > 0) shape(c, item.x + item.w - 6, item.y - 1, 6, 6, 3, scaleAlpha(theme.accent(), a), 0);
+	}
+
+	/** The dark rounded face of the name plate and the small buttons; nearly solid, so it reads on snow too. */
+	private void pill(Canvas c, Item item, float hover, float a) {
+		int radius = item.kind == Kind.PLATE ? item.h / 2 : 6;
+		int fill = Theme.lerpColor(Theme.NIGHT, Theme.lerpColor(Theme.NIGHT, theme.accent(), 0.30f), hover);
+		shape(c, item.x, item.y, item.w, item.h, radius, Theme.withAlpha(fill, 0.80f * a), white((0.12f + 0.16f * hover) * a));
+		if (item.focused) focusRing(c, item, radius, a);
+	}
+
+	private void focusRing(Canvas c, Item item, int radius, float a) {
+		shape(c, item.x - 2, item.y - 2, item.w + 4, item.h + 4, radius + 2, 0, scaleAlpha(theme.accent(), a));
+	}
+
+	private void drawFooter(Canvas c) {
+		int colour = Theme.lerpColor(theme.mutedText(), theme.text(), 0.35f);
+		int y = height - 6 - Math.round(UiText.lineHeight(c, UiText.DETAIL));
+		UiText.draw(c, version, UiText.DETAIL, margin, y, scaleAlpha(colour, alpha));
+		if (credits == null) return;
+		if (credits.focused) focusRing(c, credits, 3, alpha);
+		UiText.draw(c, credits.shown, UiText.DETAIL, credits.x, y, scaleAlpha(Theme.lerpColor(colour, 0xFFFFFFFF, credits.hover.get()), alpha));
 	}
 
 	/** A rounded rectangle with smooth edges where the canvas allows it, Minecraft's shapes otherwise. */
-	private void shape(Canvas c, int x, int y, int w, int h, int radius, int fill, int border) {
+	private static void shape(Canvas c, int x, int y, int w, int h, int radius, int fill, int border) {
 		if (SmoothShapes.usable(c)) {
 			SmoothShapes.roundRect(c, UiText.density(), x, y, w, h, radius, fill, border);
 			return;
@@ -342,176 +795,73 @@ public final class TitleMenuView extends View {
 		if ((border >>> 24) != 0) GuiDraw.roundedOutline(c, x, y, w, h, radius, border);
 	}
 
-	/** The menu's buttons are capsules, like every button in Snowball; the square icon buttons and the account chip keep small corners. */
-	private static int radius(Item item) {
-		return item.kind == Kind.ICON || item.kind == Kind.CHIP ? RADIUS : item.h / 2;
-	}
-
-	/** The dark face every button shares, a little lighter under the mouse. */
-	private int face(float hover, float alpha) {
-		int base = Theme.lerpColor(theme.surface(1f), 0xFF000000, 0.35f);
-		int lit = Theme.lerpColor(theme.surface(1f), 0xFF2A303A, 0.55f);
-		return Theme.withAlpha(Theme.lerpColor(base, lit, hover), (0.80f + 0.08f * hover) * alpha);
-	}
-
-	private int edge(Item item, float hover, float alpha) {
-		if (items.indexOf(item) == focused) return scaleAlpha(theme.accent(), alpha);
-		return Theme.withAlpha(0xFFFFFFFF, (0.08f + 0.14f * hover) * alpha);
-	}
-
-	/** Whether the version line and the disclaimer both fit on the footer row without touching. */
-	private boolean footerFits(Canvas c, String version, int disclaimerWidth) {
-		return EDGE + UiText.width(c, version, UiText.UI_SMALL) + 8 + disclaimerWidth + EDGE <= width;
-	}
-
-	/**
-	 * A button's face: its own pane of glass over the world behind where the canvas draws glass, lit a
-	 * little under the mouse; the dark face otherwise.
-	 */
-	private void face(Canvas c, Item item, float hover, float alpha) {
-		if (theme.glass() && c.drawsGlass(theme.menuGlassQuality())) {
-			boolean focus = items.indexOf(item) == focused;
-			c.glass(new GlassPanel(item.x, item.y, item.w, item.h, radius(item), theme.surface(1f), theme.glassLevel(), theme.menuGlassQuality(), alpha, false, focus));
-			int lit = Theme.withAlpha(0xFFFFFFFF, 0.08f * hover * alpha);
-			int border = focus ? scaleAlpha(theme.accent(), alpha) : Theme.withAlpha(0xFFFFFFFF, 0.14f * hover * alpha);
-			if ((lit >>> 24) != 0 || (border >>> 24) != 0) shape(c, item.x, item.y, item.w, item.h, radius(item), lit, border);
-			return;
-		}
-		shape(c, item.x, item.y, item.w, item.h, radius(item), face(hover, alpha), edge(item, hover, alpha));
-	}
-
-	private void drawButton(Canvas c, Item item, float alpha) {
-		float hover = item.hover.get();
-		boolean blocked = item.blocked != null;
-		float a = alpha * (blocked ? 0.7f : 1f);
-		face(c, item, hover, a);
-		drawIconAndLabel(c, item, scaleAlpha(blocked ? theme.mutedText() : theme.text(), a));
-	}
-
-	private void drawIconAndLabel(Canvas c, Item item, int color) {
-		int iconSize = 11;
-		int textW = UiText.width(c, item.label, UiText.UI);
-		int groupW = (item.icon != null ? iconSize + 7 : 0) + textW;
-		int x = item.x + (item.w - groupW) / 2;
-		int textY = item.y + item.h / 2 - Math.round(UiText.lineHeight(c, UiText.UI) / 2f) + 1;
-		if (item.icon != null) {
-			Icons.draw(c, item.icon, x, item.y + (item.h - iconSize) / 2f, iconSize, color);
-			x += iconSize + 7;
-		}
-		UiText.draw(c, item.label, UiText.UI, x, textY, color);
-	}
-
-	private void drawAccent(Canvas c, Item item, float alpha) {
-		float hover = item.hover.get();
-		int accent = theme.accent();
-		if (SmoothShapes.usable(c)) {
-			int deep = Theme.lerpColor(accent, 0xFF000000, 0.45f);
-			int rim = Theme.lerpColor(accent, 0xFFFFFFFF, 0.35f);
-			float d = (float) UiText.density();
-			float corner = radius(item) * d;
-			SmoothShapes.painted(c, d, "title_accent_" + Integer.toHexString(accent), item.x, item.y, item.w, item.h, Theme.withAlpha(0xFFFFFFFF, alpha), (g, w, h) -> {
-				RoundRectangle2D.Float body = new RoundRectangle2D.Float(0.5f, 0.5f, w - 1f, h - 1f, corner * 2, corner * 2);
-				g.setPaint(new GradientPaint(0, 0, new Color(accent, true), w, h, new Color(deep, true)));
-				g.fill(body);
-				g.setPaint(new GradientPaint(0, 0, new Color(255, 255, 255, 46), 0, h * 0.55f, new Color(255, 255, 255, 0)));
-				g.fill(body);
-				g.setColor(new Color(rim & 0xFFFFFF | 0x99000000, true));
-				g.setStroke(new BasicStroke(1f));
-				g.draw(body);
-			});
-			if (hover > 0.01f) SmoothShapes.roundRect(c, d, item.x, item.y, item.w, item.h, radius(item), Theme.withAlpha(0xFFFFFFFF, 0.10f * hover * alpha), 0);
-			if (items.indexOf(item) == focused) SmoothShapes.roundRect(c, d, item.x - 2, item.y - 2, item.w + 4, item.h + 4, radius(item) + 2, 0, scaleAlpha(theme.text(), alpha));
-		} else {
-			shape(c, item.x, item.y, item.w, item.h, radius(item), scaleAlpha(Theme.lerpColor(accent, 0xFFFFFFFF, 0.12f * hover), alpha), edge(item, hover, alpha));
-		}
-		int text = scaleAlpha(theme.onAccentText(), alpha);
-		int textY = item.y + item.h / 2 - Math.round(UiText.lineHeight(c, UiText.UI) / 2f) + 1;
-		UiText.drawCentered(c, item.label, UiText.UI, item.x + item.w / 2, textY, text);
-		// The key that opens it from anywhere in the game, small on the right.
-		String key = "RSHIFT";
-		int keyW = UiText.width(c, key, UiText.DETAIL);
-		if (keyW + 14 + UiText.width(c, item.label, UiText.UI) / 2 < item.w / 2) {
-			UiText.draw(c, key, UiText.DETAIL, item.x + item.w - 9 - keyW, item.y + item.h / 2 - Math.round(UiText.lineHeight(c, UiText.DETAIL) / 2f) + 1,
-					Theme.withAlpha(theme.onAccentText(), 0.55f * alpha));
-		}
-	}
-
-	private void drawQuit(Canvas c, Item item, float alpha) {
-		float hover = item.hover.get();
-		shape(c, item.x, item.y, item.w, item.h, radius(item), Theme.withAlpha(RED, (0.10f + 0.16f * hover) * alpha),
-				items.indexOf(item) == focused ? scaleAlpha(RED, alpha) : Theme.withAlpha(RED, 0.20f * hover * alpha));
-		int textY = item.y + item.h / 2 - Math.round(UiText.lineHeight(c, UiText.UI_SMALL) / 2f) + 1;
-		UiText.drawCentered(c, item.label, UiText.UI_SMALL, item.x + item.w / 2, textY,
-				Theme.withAlpha(Theme.lerpColor(RED, 0xFFFFE3E1, hover * 0.5f), (0.75f + 0.25f * hover) * alpha));
-	}
-
-	private void drawIconButton(Canvas c, Item item, float alpha) {
-		float hover = item.hover.get();
-		face(c, item, hover, alpha);
-		int color = scaleAlpha(Theme.lerpColor(theme.mutedText(), theme.text(), 0.55f + 0.45f * hover), alpha);
-		float size = 12;
-		Icons.draw(c, item.icon, item.x + (item.w - size) / 2f, item.y + (item.h - size) / 2f, size, color);
-	}
-
-	private void drawChip(Canvas c, Item item, float alpha) {
-		float hover = item.hover.get();
-		face(c, item, hover, alpha);
-		int face = 14;
-		actions.drawPlayerFace(c, item.x + 8, item.y + (item.h - face) / 2, face);
-		int textY = item.y + item.h / 2 - Math.round(UiText.lineHeight(c, UiText.UI_SMALL) / 2f) + 1;
-		UiText.draw(c, item.label, UiText.UI_SMALL, item.x + 8 + face + 7, textY, scaleAlpha(theme.text(), alpha));
-		// A pencil: the chip opens the skin changer.
-		int pen = scaleAlpha(Theme.lerpColor(theme.mutedText(), theme.text(), hover), alpha);
-		Icons.draw(c, LineIcon.EDIT, item.x + item.w - 8 - CHIP_PEN, item.y + (item.h - CHIP_PEN) / 2f, CHIP_PEN, pen);
-	}
-
-	private void drawTooltip(Canvas c, Item item, float alpha) {
+	private void drawTooltip(Canvas c, Item item) {
 		String text = item.blocked != null ? item.blocked : item.tooltip;
 		if (text == null) return;
 		int w = UiText.width(c, text, UiText.UI_SMALL) + 14;
 		int h = 18;
 		int x = Math.max(4, Math.min(width - w - 4, item.x + item.w / 2 - w / 2));
 		int y = item.y > height / 2 ? item.y - h - 6 : item.y + item.h + 6;
-		// Small, thick glass where it can be, like the settings pages' tooltips.
-		if (theme.glass() && c.drawsGlass(theme.menuGlassQuality())) {
-			c.glass(new GlassPanel(x, y, w, h, 6, theme.surface(1f), Math.max(theme.glassLevel(), MaterialLevel.THICK), theme.menuGlassQuality(), alpha, true, false));
-		} else {
-			shape(c, x, y, w, h, 5, Theme.withAlpha(Theme.lerpColor(theme.surface(1f), 0xFF000000, 0.3f), 0.94f * alpha), Theme.withAlpha(0xFFFFFFFF, 0.10f * alpha));
-		}
-		UiText.draw(c, text, UiText.UI_SMALL, x + 7, y + h / 2 - Math.round(UiText.lineHeight(c, UiText.UI_SMALL) / 2f) + 1, scaleAlpha(theme.text(), alpha));
+		shape(c, x, y, w, h, 5, Theme.withAlpha(Theme.NIGHT, 0.96f * alpha), white(0.16f * alpha));
+		UiText.draw(c, text, UiText.UI_SMALL, x + 7, lineY(c, y, h, UiText.UI_SMALL), scaleAlpha(theme.text(), alpha));
 	}
+
+	// ---- The mouse ----
 
 	@Override
 	public boolean mouseClicked(double mouseX, double mouseY, int button) {
 		if (button != 0) return false;
-		for (int i = 0; i < items.size(); i++) {
-			Item item = items.get(i);
-			if (!item.contains(mouseX, mouseY)) continue;
-			focused = i;
-			if (item.blocked == null) item.action.run();
+		for (Item item : items) {
+			if (item.kind == Kind.PLAYER || !item.contains(mouseX, mouseY)) continue;
+			item.press();
 			return true;
 		}
-		Runnable credits = actions.credits();
-		if (credits != null && mouseY >= height - 18 && mouseX >= width - EDGE - 180) {
-			credits.run();
+		// Anywhere the player can be drawn starts a drag, so there is no need to aim.
+		if (!overScene(mouseX)) return false;
+		long now = System.nanoTime();
+		boolean twice = now - lastClick < DOUBLE_CLICK_NS;
+		lastClick = twice ? 0L : now;
+		if (twice) {
+			table.reset();
 			return true;
 		}
-		return false;
+		pressed = true;
+		moved = false;
+		pressX = dragX = mouseX;
+		pressY = dragY = mouseY;
+		table.grab();
+		return true;
+	}
+
+	private boolean overScene(double mouseX) {
+		return mouseX >= scene.x && mouseX < scene.x + scene.width;
 	}
 
 	@Override
-	public boolean keyPressed(int key) {
-		if (key == Keys.UP || key == Keys.DOWN || key == Keys.TAB) {
-			int step = key == Keys.UP ? -1 : 1;
-			focused = Math.floorMod((focused < 0 ? (step > 0 ? -1 : 0) : focused) + step, items.size());
-			return true;
-		}
-		if ((key == Keys.ENTER || key == Keys.KP_ENTER || key == Keys.SPACE) && focused >= 0) {
-			Item item = items.get(focused);
-			if (item.blocked == null) item.action.run();
-			return true;
-		}
-		return false;
+	public boolean mouseDragged(double mouseX, double mouseY, int button) {
+		if (!pressed) return false;
+		table.drag(mouseX - dragX, mouseY - dragY);
+		dragX = mouseX;
+		dragY = mouseY;
+		if (Math.abs(mouseX - pressX) + Math.abs(mouseY - pressY) > 3) moved = true;
+		return true;
+	}
+
+	@Override
+	public boolean mouseReleased(double mouseX, double mouseY, int button) {
+		if (!pressed || button != 0) return false;
+		pressed = false;
+		table.letGo();
+		// A click on the player that was not a drag: they wave.
+		if (!moved && player.contains(mouseX, mouseY)) wave();
+		return true;
+	}
+
+	@Override
+	public boolean mouseScrolled(double mouseX, double mouseY, double amount) {
+		if (!overScene(mouseX)) return false;
+		table.zoomBy(amount);
+		return true;
 	}
 
 	@Override
@@ -521,6 +871,9 @@ public final class TitleMenuView extends View {
 
 	@Override
 	public void removed() {
+		pressed = false;
+		table.letGo();
+		clock.reset();
 		client.saveIfDirty();
 	}
 }

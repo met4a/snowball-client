@@ -29,8 +29,11 @@ import dev.snowballclient.client.platform.SnowglassRenderer;
 import dev.snowballclient.client.platform.SpatialGame;
 import dev.snowballclient.client.platform.ViewScreen;
 import dev.snowballclient.client.gui.TitleMenuView;
+import dev.snowballclient.client.gui.title.RecentServers;
+import dev.snowballclient.client.gui.title.TitleArt;
 import dev.snowballclient.client.util.StartupTimer;
 import net.minecraft.client.gui.screens.TitleScreen;
+import net.minecraft.client.multiplayer.ServerData;
 import dev.snowballclient.client.social.Rank;
 import dev.snowballclient.client.hud.NotificationCenter;
 import dev.snowballclient.client.social.SnowballPlayers;
@@ -50,6 +53,7 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.ClientTooltipComponentCallback;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
@@ -89,6 +93,7 @@ public final class SnowballClient implements ClientModInitializer {
 	private final RadialLayout radialLayout = RadialLayout.forSegments(ModuleCategory.values().length);
 	private ConfigManager config;
 	private ModRequests modRequests;
+	private RecentServers recentServers;
 	private KeybindTracker keybinds;
 	private KeyMapping openMenuKey;
 	private KeyMapping spotifyPlayPause;
@@ -158,6 +163,10 @@ public final class SnowballClient implements ClientModInitializer {
 		return modRequests;
 	}
 
+	public RecentServers recentServers() {
+		return recentServers;
+	}
+
 	public WheelTextures wheelTextures() {
 		return wheelTextures;
 	}
@@ -190,6 +199,8 @@ public final class SnowballClient implements ClientModInitializer {
 		config = new ConfigManager(configDir);
 		modRequests = new ModRequests(configDir.resolve("mod-requests.json"));
 		modRequests.load();
+		recentServers = new RecentServers(configDir.resolve("recent-servers.json"));
+		recentServers.load();
 
 		ModuleRegistry.registerAll(modules, waypoints, theme, config.clientSettings(), modRequests,
 				loader::isModLoaded, ModScanner.disabledMods(loader.getGameDir().resolve("mods")));
@@ -268,6 +279,11 @@ public final class SnowballClient implements ClientModInitializer {
 		});
 
 		ClientTickEvents.END_CLIENT_TICK.register(this::onEndTick);
+		ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
+			TitleArt.release();
+			ServerData server = client.getCurrentServer();
+			if (server != null && !server.isLan() && !server.isRealm()) recentServers.joined(server.name, server.ip);
+		});
 		ClientLifecycleEvents.CLIENT_STOPPING.register(client -> saveAll());
 		// Other Snowball players see this player's badge only while this game runs Snowball Client.
 		SnowballPresence.start(PRESENCE_ACCOUNT, () -> ModuleRegistry.INTERFACE == null || ModuleRegistry.INTERFACE.showMe.isOn());
