@@ -19,8 +19,12 @@ public final class Optimizations {
 	public static final Optimization PARTICLE_LIGHT = new Optimization("particle-light", "Particle light", "Look up particle light once per tick",
 			List.of("polydium", "particle_core"),
 			"ParticleMixin", "QuadParticleRenderStateMixin");
+	/** Enchanted and animated items in the interface are redrawn once per screen refresh, not once per frame. */
+	public static final Optimization ITEM_REFRESH = new Optimization("item-refresh", "Animated items", "Redraw shimmering items once per screen refresh",
+			List.of("polydium"),
+			"GuiRendererItemsMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT);
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH);
 
 	private Optimizations() {
 	}
