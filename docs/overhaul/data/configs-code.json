@@ -1,0 +1,170 @@
+{
+ "profile-all": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl"
+ },
+ "profile-none": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ },
+ "profile-no-text": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=text-layout"
+  ]
+ },
+ "profile-no-particle": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=particle-light"
+  ]
+ },
+ "profile-no-item": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=item-refresh"
+  ]
+ },
+ "profile-no-framebuffers": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=framebuffers"
+  ]
+ },
+ "release-all": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl"
+ },
+ "release-none": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ },
+ "release-no-passes": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=pass-switches"
+  ]
+ },
+ "release-no-framebuffers": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=framebuffers"
+  ]
+ },
+ "profile-vk-all": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "vulkan"
+ },
+ "profile-vk-none": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ },
+ "release-vk-all": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan"
+ },
+ "release-vk-none": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ }
+}

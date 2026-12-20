@@ -1,0 +1,91 @@
+{
+ "plain-gl": {
+  "client": null,
+  "mods": [],
+  "backend": "opengl"
+ },
+ "alone-old-gl": {
+  "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [],
+  "backend": "opengl"
+ },
+ "quality-old-gl": {
+  "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.2+mc26.2.jar",
+   "mods/iris-fabric-1.11.4+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar"
+  ],
+  "backend": "opengl"
+ },
+ "boost-old-gl": {
+  "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl"
+ },
+ "alone-old-vk": {
+  "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [],
+  "backend": "vulkan"
+ },
+ "boost-old-vk": {
+  "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "vulkan"
+ },
+ "alone-new-gl": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl"
+ },
+ "quality-new-gl": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.2+mc26.2.jar",
+   "mods/iris-fabric-1.11.4+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar"
+  ],
+  "backend": "opengl"
+ },
+ "boost-new-gl": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl"
+ },
+ "alone-new-vk": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan"
+ },
+ "boost-new-vk": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "vulkan"
+ }
+}

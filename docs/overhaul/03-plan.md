@@ -1,6 +1,6 @@
 # Phase 3: what we do, and what we don't
 
-Target: Minecraft **26.2** first, 1.21.11 kept working, 1.8.9 left as it is. Numbers quoted as "profile" come from Java Flight Recorder on the benchmark scenes (`profile-gl`: Snowball 2.2.0 with the FPS Boost mods) and say where time goes, not how fast anything is. Speeds are in `01-benchmark.md` and, per change, in `data/`.
+Target: all three versions, in this order: **26.2**, **1.21.11**, **1.8.9**. The tables below were decided from 26.2; what carries over to the others, and what each needs of its own, is at the end. Numbers quoted as "profile" come from Java Flight Recorder on the benchmark scenes (`profile-gl`: Snowball 2.2.0 with the FPS Boost mods) and say where time goes, not how fast anything is. Speeds are in `01-benchmark.md` and, per change, in `data/`.
 
 ## What the profile says
 
@@ -17,7 +17,7 @@ Target: Minecraft **26.2** first, 1.21.11 kept working, 1.8.9 left as it is. Num
 
 ## Rules for every change
 
-- One commit each, one switch each (`Engine Tweaks` in the menu), one shared gate (`perf/Optimization`): exact game version, stands down when another mod does the job, and `-Dsnowball.disable=<name>` (or `all`) keeps its mixins from loading at all.
+- One commit each, one switch each (`Engine Tweaks` in the menu), one shared gate (`perf/Optimization`): which game versions it exists for, stands down when another mod does the job, and `-Dsnowball.disable=<name>` (or `all`) keeps its mixins from loading at all.
 - A/B on the same jar with that property, interleaved, at least three launches a side on the scenes it should move, plus `terrain` as a control.
 - **Kept** if the runs do not overlap and it is faster, or if speed is level and it clearly cuts garbage. **Reverted** otherwise. The numbers are recorded either way.
 
@@ -32,7 +32,7 @@ None of it is copied or translated from any project. Ideas 1 to 4 are general ca
 | 3 | `item-refresh` | Animated item icons are redrawn once per screen refresh, not once per frame | Profile: hud | hud, inventory | Works on top of ImmediatelyFast | Above the refresh rate nobody sees the difference; below it nothing changes |
 | 4 | `framebuffers` | Clears no longer unbind and rebind; the screen is not cleared twice | Profile: terrain, menu | terrain, menufree, all others a little | OpenGL only; stands down for Iris | OpenGL state: kept to two vanilla classes |
 | 5 | `pass-switches` | Fewer bindings when a pass ends and the frame is shown | Same | terrain | **ImmediatelyFast already does it**, so it stands down there | as 4 |
-| 6 | Smart Culling | Stands down when Entity Culling is installed; reads the clock once a frame | Read in our code: two clock reads per entity, two mods testing the same thing | entities, blockentities | Entity Culling | Low |
+| 6 | Smart Culling | Stands down when Entity Culling is installed; one clock read per thing instead of two | Read in our code: two clock reads per entity, two mods testing the same thing | entities, blockentities | Entity Culling | Low |
 | 7 | Main menu start | The old menu waited on the network for your profile on the render thread; the new one does not | Read in our code | Start-up when offline or on a slow line | none | Low |
 
 **Judged again after these, from a new profile:** reusing entity render states, remembering block entity light, the notification and waypoint lookups in our HUD. Each is built only if it still shows up.

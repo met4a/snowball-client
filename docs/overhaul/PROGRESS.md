@@ -28,10 +28,18 @@ Phase 4 code, 26.2 first. Gate: `perf/Optimization`, `perf/OptimizationPlugin`, 
 
 Wired (`fabric.mod.json`, tick counter, `EngineTweaks` switches) with unit tests.
 
-Phase 5 code: the new main menu. `gui/TitleMenuView`, `gui/title/*`, `ui/Target`, `ui/PlayerScene`, `platform/TitlePlayer`, `OwnSkin`, `RealmsNotices`, `TargetWidget`. 1.8.9 keeps the old menu as its own copy (`client/legacy/.../gui/TitleMenuView.java`): its renderer has no smooth shapes or glass, and it is out of scope here.
+Phase 5 code: the new main menu. `gui/TitleMenuView`, `gui/title/*`, `ui/Target`, `ui/PlayerScene`, `platform/TitlePlayer`, `OwnSkin`, `RealmsNotices`, `TargetWidget`.
+
+## Scope, as the user set it on 2026-12-21
+**"I want these to be for all versions and built in."** So:
+- The speed changes and the new menu go into 26.2, 1.21.11 and 1.8.9, not only 26.2. This replaces the earlier decisions to leave 1.8.9 out and to let it keep its old menu. One shared `gui/TitleMenuView` serves all three.
+- All of it is in Snowball's own jar. Sodium, Entity Culling and the other mods stay unmodified downloads by the launcher (licences, and the brief's own rule).
+- Each version gets its own profile and its own measurements. A change that does not exist there, or does not help there, is reported as such.
+- The launcher's work is mod versions and Java settings. Its look stays out of scope.
 
 ## Decisions
-- Optimise 26.2 first, keep 1.21.11 compiling. 1.8.9 is out of scope for these findings.
+- Order: 26.2, then 1.21.11, then 1.8.9.
+- The render distance 32 baseline is not run on its own: old and new are measured together, interleaved, in the final round.
 - Baseline is the released 2.2.0 jar, not a dev build.
 - Clean room: the main thread never opens Polydium's source.
 - Render distance 12 for all scenes, 32 for terrain and flight only.
