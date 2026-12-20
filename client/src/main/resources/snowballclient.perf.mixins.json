@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.snowballclient.client.mixin.perf",
+  "compatibilityLevel": "JAVA_${java}",
+  "plugin": "dev.snowballclient.client.perf.OptimizationPlugin",
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

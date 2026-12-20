@@ -17,8 +17,10 @@ import dev.snowballclient.client.module.ModuleRegistry;
 import dev.snowballclient.client.module.fps.ExternalModModule;
 import dev.snowballclient.client.module.storage.ClientContainerPreviewTooltip;
 import dev.snowballclient.client.module.storage.ContainerPreview;
+import dev.snowballclient.client.perf.ClientTicks;
 import dev.snowballclient.client.perf.ModRequests;
 import dev.snowballclient.client.perf.ModScanner;
+import dev.snowballclient.client.perf.Optimization;
 import dev.snowballclient.client.module.client.Menu3D;
 import dev.snowballclient.client.platform.CrystalEffectsWorld;
 import dev.snowballclient.client.platform.HitEffectsWorld;
@@ -278,6 +280,7 @@ public final class SnowballClient implements ClientModInitializer {
 			return InteractionResult.PASS;
 		});
 
+		ClientTickEvents.START_CLIENT_TICK.register(client -> ClientTicks.next());
 		ClientTickEvents.END_CLIENT_TICK.register(this::onEndTick);
 		ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
 			TitleArt.release();
@@ -293,6 +296,7 @@ public final class SnowballClient implements ClientModInitializer {
 		// The launcher passes the rank the backend granted this account; the client only reads it.
 		SnowballPlayers.setSelfRank(Rank.byId(System.getProperty("snowball.rank", "snowball")));
 		LOGGER.info("Snowball Client initialised with {} modules", modules.all().size());
+		LOGGER.info(Optimization.summary());
 		StartupTimer.initFinished();
 	}
 

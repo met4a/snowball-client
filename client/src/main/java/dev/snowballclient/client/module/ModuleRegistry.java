@@ -16,6 +16,7 @@ import dev.snowballclient.client.module.client.PvpHudModules;
 import dev.snowballclient.client.module.client.Skins;
 import dev.snowballclient.client.module.fps.AdvancedOptions;
 import dev.snowballclient.client.module.fps.AnimationOptimization;
+import dev.snowballclient.client.module.fps.EngineTweaks;
 import dev.snowballclient.client.module.fps.EntityRenderDistance;
 import dev.snowballclient.client.module.fps.ExternalModModule;
 import dev.snowballclient.client.module.fps.FpsBoost;
@@ -168,6 +169,7 @@ public final class ModuleRegistry {
 		for (String[] e : external) {
 			EXTERNAL_MODS.add(advanced(m.register(new ExternalModModule(e[0], e[1], e[2], e[3], requests, isLoaded.test(e[3]), disabledJars.containsKey(e[3])))));
 		}
+		advanced(m.register(new EngineTweaks()));
 		ANIMATIONS = advanced(m.register(new AnimationOptimization()));
 		INACTIVE_FPS = advanced(m.register(new InactiveFpsLimiter()));
 		PARTICLES = advanced(m.register(new ParticleLimiter()));

@@ -32,6 +32,7 @@ val sharedFiles = sharedRoot.walkTopDown()
     .filter { it.isFile && it.extension == "java" }
     .map { it.relativeTo(sharedRoot).invariantSeparatorsPath }
     .filter { !ownSources.resolve(it).exists() }
+    .filter { "/mixin/" !in it }
     .filter { !touchesMinecraft.containsMatchIn(sharedRoot.resolve(it).readText()) }
     .toList()
 
@@ -74,7 +75,7 @@ tasks {
         val props = mapOf("version" to modVersion, "minecraft" to minecraftVersion, "java" to javaVersion.toString())
         inputs.properties(props)
         filesMatching("fabric.mod.json") { expand(props) }
-        filesMatching("snowballclient.mixins.json") { expand(props) }
+        filesMatching("snowballclient*.mixins.json") { expand(props) }
     }
 
     // Same output folder as the main build: the launcher bundles every jar in build/libs/launcher/.

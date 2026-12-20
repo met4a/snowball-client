@@ -12,7 +12,8 @@
 		"client": ["dev.snowballclient.client.SnowballClient"]
 	},
 	"mixins": [
-		"snowballclient.mixins.json"
+		"snowballclient.mixins.json",
+		"snowballclient.perf.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",

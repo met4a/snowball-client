@@ -13,6 +13,7 @@ import dev.snowballclient.client.module.client.InterfaceSettings;
 import dev.snowballclient.client.module.client.Menu3D;
 import dev.snowballclient.client.module.client.PvpHudModules;
 import dev.snowballclient.client.module.client.Skins;
+import dev.snowballclient.client.module.fps.EngineTweaks;
 import dev.snowballclient.client.module.fps.FpsBoost;
 import dev.snowballclient.client.module.fps.SmartCulling;
 import dev.snowballclient.client.module.misc.DiscordPresenceModule;
@@ -93,6 +94,7 @@ public final class ModuleRegistry {
 		// FPS BOOST
 		FPS_BOOST = m.register(new FpsBoost());
 		CULLING = m.register(new SmartCulling());
+		m.register(new EngineTweaks());
 
 		// RENDER
 		FULLBRIGHT = m.register(new Fullbright());

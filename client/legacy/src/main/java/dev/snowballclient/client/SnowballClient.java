@@ -18,8 +18,10 @@ import dev.snowballclient.client.skins.SkinHooks;
 import dev.snowballclient.client.social.Rank;
 import dev.snowballclient.client.social.SnowballPlayers;
 import dev.snowballclient.client.social.SnowballPresence;
+import dev.snowballclient.client.perf.ClientTicks;
 import dev.snowballclient.client.perf.ModRequests;
 import dev.snowballclient.client.perf.ModScanner;
+import dev.snowballclient.client.perf.Optimization;
 import dev.snowballclient.client.platform.LegacyCanvas;
 import dev.snowballclient.client.platform.LegacyKeys;
 import dev.snowballclient.client.platform.LegacyMenuCheck;
@@ -173,6 +175,7 @@ public final class SnowballClient implements ClientModInitializer {
 		});
 
 		HudRenderCallback.EVENT.register((client, tickDelta) -> hud.render(hudCanvas.frame()));
+		ClientTickEvents.START_CLIENT_TICK.register(client -> ClientTicks.next());
 		ClientTickEvents.END_CLIENT_TICK.register(this::onEndTick);
 		ClientLifecycleEvents.CLIENT_STOPPING.register(client -> saveAll());
 		// Other Snowball players see this player's badge only while this game runs Snowball Client.
@@ -184,6 +187,7 @@ public final class SnowballClient implements ClientModInitializer {
 		// The launcher passes the rank the backend granted this account; the client only reads it.
 		SnowballPlayers.setSelfRank(Rank.byId(System.getProperty("snowball.rank", "snowball")));
 		LOGGER.info("Snowball Client initialised with {} modules", modules.all().size());
+		LOGGER.info(Optimization.summary());
 		StartupTimer.initFinished();
 	}
 

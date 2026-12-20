@@ -76,7 +76,7 @@ tasks {
         )
         inputs.properties(props)
         filesMatching("fabric.mod.json") { expand(props) }
-        filesMatching("snowballclient.mixins.json") { expand(props) }
+        filesMatching("snowballclient*.mixins.json") { expand(props) }
     }
 
     test {
