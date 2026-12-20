@@ -23,8 +23,14 @@ public final class Optimizations {
 	public static final Optimization ITEM_REFRESH = new Optimization("item-refresh", "Animated items", "Redraw shimmering items once per screen refresh",
 			List.of("polydium"),
 			"GuiRendererItemsMixin");
+	/** Cheaper whole-screen clears, and none twice. Iris replaces the buffers this is about. */
+	public static final Optimization FRAMEBUFFERS = new Optimization("framebuffers", "Cheaper clears", "Skip screen clears that change nothing",
+			List.of("polydium", "iris"),
+			//? if <26.2
+			/*"MinecraftClearMixin",*/
+			"GameRendererClearMixin", "GlCommandEncoderMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH);
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH, FRAMEBUFFERS);
 
 	private Optimizations() {
 	}
