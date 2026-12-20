@@ -67,3 +67,21 @@ _Decided from the baseline; see the end of this file._
 | VulkanMod | Drops Sodium and Iris |
 | Windows Priority Boost | Changes a system setting |
 | Dropping Entity Culling for Smart Culling | Both do the same job; the installed mod wins and ours stands down (change 6) |
+
+## 1.21.11 and 1.8.9
+
+Added after the user put all three versions in scope (2026-12-21). Each version gets its own measurements; a change that does not help there is switched off there in `perf/Optimizations` for that version, not kept on trust.
+
+**1.21.11** is built from the same source as 26.2 (Stonecutter), so all six changes exist there from the same code. Where 1.21.11 names or does things differently the hooks differ, written from 1.21.11's own source: its screen is cleared in `Minecraft` rather than `GameRenderer` (`MinecraftClearMixin`), its clear call takes a packed colour, and a few methods have other names. Same mods in the profile, in the versions the launcher installs for 1.21.11 (`mod-manifest.json`). Measured with the same scenes and world recipe.
+
+**1.8.9** has a different renderer (immediate-mode OpenGL, no Sodium, no ImmediatelyFast, no Entity Culling), so none of the 26.2 hooks apply. Its own list, from reading its source with the same scenes in mind; each is measured like the others:
+
+| Change | Mechanism | Why |
+|---|---|---|
+| `text-layout` | A line drawn unchanged more than 8 times is recorded once as an OpenGL display list and replayed; obfuscated (§k), struck-through and underlined text, mixed font pages and right-to-left text are left to the game | Every letter costs about 12 immediate-mode calls, every frame |
+| `sign-text` | A sign's lines are fitted to its width once, not every frame | Every visible sign re-wraps and re-formats its four lines each frame |
+| `particle-light` | Light once per tick, as on 26.2 | Looked up for every particle every frame |
+| ~~`error-checks`~~ | `glGetError` once per tick instead of twice per frame | Each call makes the driver finish its queued work. **Measured and dropped:** uncapped menu +8.8%, signs -1.6%, every other scene within noise (`data/ab-code-1.8.9.md`) |
+| Smart Culling | One clock read per check (shared code) | As on 26.2; 1.8.9 has no Entity Culling to step aside for |
+
+Left alone on 1.8.9: particles are removed with a list search each tick (O(n·m)); changing the list type touches code other mods hook.
