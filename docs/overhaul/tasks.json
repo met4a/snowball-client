@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {"id": "P0-recon", "title": "Phase 0: recon, 00-recon.md, baseline build and tests", "status": "in_progress", "note": "build passes; notes agents launched"},
+    {"id": "P1-harness", "title": "Phase 1: dev-only benchmark harness, scenes, analysis script", "status": "todo"},
+    {"id": "P1-baseline", "title": "Phase 1: baseline runs, 01-benchmark.md and data", "status": "todo"},
+    {"id": "P2-upstream", "title": "Phase 2: 02-upstream.md, 02-licences.md, mod-manifest.json, THIRD_PARTY_NOTICES.md", "status": "todo"},
+    {"id": "P3-plan", "title": "Phase 3: Vulkan decision for 26.2 and 03-plan.md", "status": "todo"},
+    {"id": "P4-perf", "title": "Phase 4: performance changes, one per commit, each A/B measured", "status": "todo"},
+    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "todo"},
+    {"id": "P6-verify", "title": "Phase 6: full verification, final benchmarks, review, REPORT.md", "status": "todo"}
+  ]
+}
