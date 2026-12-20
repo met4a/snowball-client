@@ -1,0 +1,9 @@
+{
+ "old": {"client": "client/snowball-client-2.2.0+1.8.9.jar", "mods": [], "backend": "opengl"},
+ "all": {"client": "client/dev-1.8.9.jar", "mods": [], "backend": "opengl"},
+ "none": {"client": "client/dev-1.8.9.jar", "mods": [], "backend": "opengl", "jvm": ["-Xms1024M", "-Xmx7680M", "-Dsnowball.disable=all"]},
+ "no-text": {"client": "client/dev-1.8.9.jar", "mods": [], "backend": "opengl", "jvm": ["-Xms1024M", "-Xmx7680M", "-Dsnowball.disable=text-layout"]},
+ "no-signs": {"client": "client/dev-1.8.9.jar", "mods": [], "backend": "opengl", "jvm": ["-Xms1024M", "-Xmx7680M", "-Dsnowball.disable=sign-text"]},
+ "no-particle": {"client": "client/dev-1.8.9.jar", "mods": [], "backend": "opengl", "jvm": ["-Xms1024M", "-Xmx7680M", "-Dsnowball.disable=particle-light"]},
+ "no-errors": {"client": "client/dev-1.8.9.jar", "mods": [], "backend": "opengl", "jvm": ["-Xms1024M", "-Xmx7680M", "-Dsnowball.disable=error-checks"]}
+}

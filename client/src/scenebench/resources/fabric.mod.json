@@ -11,7 +11,7 @@
 	},
 	"mixins": ["snowballclient-scenebench.mixins.json"],
 	"depends": {
-		"minecraft": "~26.2",
+		"minecraft": "~${minecraft}",
 		"fabric-api": "*"
 	}
 }

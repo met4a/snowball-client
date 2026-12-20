@@ -4,12 +4,14 @@ import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
-import com.mojang.blaze3d.platform.Window;
+import com.mojang.blaze3d.pipeline.RenderTarget;
+//? if >=26.2
 import com.mojang.blaze3d.systems.DeviceInfo;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Screenshot;
+import net.minecraft.client.gui.screens.Overlay;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -58,6 +60,7 @@ final class BenchRun {
 	private int lastChunks;
 	private long stableSince;
 	private boolean firstFrame;
+	private boolean inStep;
 	private boolean titleShown;
 
 	BenchRun(Supplier<Minecraft> client, BenchConfig config) {
@@ -96,10 +99,12 @@ final class BenchRun {
 			result.addProperty("first_frame_ms", System.currentTimeMillis());
 		}
 		Named current = steps.peek();
-		if (current == null) return;
+		// 1.21.11 draws loading frames inside world creation, which would start the same step again.
+		if (current == null || inStep) return;
 		long now = System.nanoTime();
 		if (stepStart == 0) stepStart = now;
 		double seconds = (now - stepStart) / 1e9;
+		inStep = true;
 		try {
 			if (current.step().frame(seconds)) {
 				steps.remove(current);
@@ -112,6 +117,8 @@ final class BenchRun {
 			result.addProperty("error", current.name() + ": " + e);
 			steps.clear();
 			finish();
+		} finally {
+			inStep = false;
 		}
 	}
 
@@ -122,10 +129,18 @@ final class BenchRun {
 			titleShown = true;
 			result.addProperty("title_behind_overlay_ms", System.currentTimeMillis());
 		}
-		if (mc.gui.overlay() != null) return false;
+		if (overlay(mc) != null) return false;
 		result.addProperty("title_ms", System.currentTimeMillis());
 		result.addProperty("title_screen", mc.gui.screen().getClass().getName());
 		return true;
+	}
+
+	private static Overlay overlay(Minecraft mc) {
+		//? if >=26.2 {
+		return mc.gui.overlay();
+		//?} else {
+		/*return mc.getOverlay();
+		*///?}
 	}
 
 	private void measure() {
@@ -136,6 +151,7 @@ final class BenchRun {
 		}
 		if (config.scenes().contains("menu")) {
 			add("menu settle", STEP_TIMEOUT, s -> s >= TITLE_SETTLE);
+			if (config.screenshots()) addScreenshot("menu");
 			addRecording("menu", 0, MENU_MEASURE);
 			once("lift menu cap", () -> FrameRecorder.menuUncapped = true);
 			add("menu settle", STEP_TIMEOUT, s -> s >= TITLE_SETTLE);
@@ -163,7 +179,7 @@ final class BenchRun {
 	private void addWaitForWorld() {
 		add("world", STEP_TIMEOUT, s -> {
 			Minecraft mc = client.get();
-			if (mc.level == null || mc.player == null || mc.gui.screen() != null || mc.gui.overlay() != null) return false;
+			if (mc.level == null || mc.player == null || mc.gui.screen() != null || overlay(mc) != null) return false;
 			mc.player.getAbilities().flying = true;
 			mc.player.onUpdateAbilities();
 			return true;
@@ -180,7 +196,7 @@ final class BenchRun {
 				reload[0] = client.get().reloadResourcePacks();
 				reload[0].thenRun(() -> reloads.add((System.nanoTime() - start[0]) / 1_000_000));
 			}
-			return reload[0].isDone() && client.get().gui.overlay() == null;
+			return reload[0].isDone() && overlay(client.get()) == null;
 		});
 	}
 
@@ -216,7 +232,20 @@ final class BenchRun {
 	}
 
 	private void addScreenshot(String name) {
-		once("screenshot", () -> Screenshot.grab(config.out().toFile(), name + ".png", client.get().gameRenderer.mainRenderTarget(), 1, message -> LOG.info("{}", message.getString())));
+		once("screenshot", () -> {
+			//? if >=26.2 {
+			RenderTarget target = client.get().gameRenderer.mainRenderTarget();
+			//?} else {
+			/*RenderTarget target = client.get().getMainRenderTarget();
+			*///?}
+			try {
+				// Minecraft only creates the last folder of the path itself.
+				Files.createDirectories(config.out());
+			} catch (IOException e) {
+				throw new UncheckedIOException(e);
+			}
+			Screenshot.grab(config.out().toFile(), name + ".png", target, 1, message -> LOG.info("{}", message.getString()));
+		});
 	}
 
 	private void addRecording(String id, int distance, double duration) {
@@ -232,8 +261,7 @@ final class BenchRun {
 				entry.addProperty("start_ms", System.currentTimeMillis());
 				FrameRecorder.start();
 			}
-			Window window = mc.getWindow();
-			if (!window.isFocused()) unfocusedFrames++;
+			if (!mc.isWindowActive()) unfocusedFrames++;
 			if (mc.getFramerateLimitTracker().isHeavilyThrottled()) throttledFrames++;
 			if (scene != null) scene.camera(mc, s);
 			return s >= duration;
@@ -259,7 +287,11 @@ final class BenchRun {
 			if (mc.level != null) {
 				entry.addProperty("chunks", mc.level.getChunkSource().getLoadedChunksCount());
 				entry.addProperty("entities", mc.level.getEntityCount());
+				//? if >=26.2 {
 				entry.addProperty("rendered_sections", mc.levelExtractor.countRenderedSections());
+				//?} else {
+				/*entry.addProperty("rendered_sections", mc.levelRenderer.countRenderedSections());
+				*///?}
 			}
 		});
 		// The last frames' GPU timestamps need a few more frames to arrive.
@@ -321,10 +353,17 @@ final class BenchRun {
 
 	private void finish() {
 		Minecraft mc = client.get();
+		//? if >=26.2 {
 		DeviceInfo device = RenderSystem.getDevice().getDeviceInfo();
 		result.addProperty("backend", device.backendName());
 		result.addProperty("gpu", device.name());
 		result.addProperty("driver", device.driverInfo());
+		//?} else {
+		/*var device = RenderSystem.getDevice();
+		result.addProperty("backend", device.getBackendName());
+		result.addProperty("gpu", device.getRenderer());
+		result.addProperty("driver", device.getVersion());
+		*///?}
 		result.addProperty("java", System.getProperty("java.vm.name") + " " + System.getProperty("java.vm.version"));
 		result.addProperty("jvm_args", String.join(" ", ManagementFactory.getRuntimeMXBean().getInputArguments()));
 		result.addProperty("max_heap_mb", Runtime.getRuntime().maxMemory() >> 20);

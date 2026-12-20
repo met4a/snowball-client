@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "snowballclient-scenebench",
+	"version": "1.0.0",
+	"name": "Snowball benchmark harness (development only)",
+	"description": "Runs fixed benchmark scenes on Minecraft 1.8.9 and writes every frame's time to CSV. Never part of a release.",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.snowballclient.scenebench.LegacyBenchMod"]
+	},
+	"mixins": ["snowballclient-scenebench.mixins.json"],
+	"depends": {
+		"minecraft": "1.8.9"
+	}
+}

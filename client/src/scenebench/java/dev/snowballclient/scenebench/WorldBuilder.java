@@ -7,6 +7,8 @@ import net.minecraft.world.Difficulty;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.LevelSettings;
 import net.minecraft.world.level.WorldDataConfiguration;
+//? if <26.2
+/*import net.minecraft.world.level.gamerules.GameRules;*/
 import net.minecraft.world.level.levelgen.WorldOptions;
 import net.minecraft.world.level.levelgen.presets.WorldPresets;
 
@@ -53,8 +55,13 @@ final class WorldBuilder {
 	}
 
 	static void create(Minecraft mc) {
+		//? if >=26.2 {
 		LevelSettings settings = new LevelSettings(BenchConfig.WORLD, GameType.CREATIVE,
 				new LevelSettings.DifficultySettings(Difficulty.NORMAL, false, false), true, WorldDataConfiguration.DEFAULT);
+		//?} else {
+		/*LevelSettings settings = new LevelSettings(BenchConfig.WORLD, GameType.CREATIVE, false, Difficulty.NORMAL, true,
+				new GameRules(WorldDataConfiguration.DEFAULT.enabledFeatures()), WorldDataConfiguration.DEFAULT);
+		*///?}
 		mc.createWorldOpenFlows().createFreshLevel(BenchConfig.WORLD, settings, new WorldOptions(SEED, true, false),
 				WorldPresets::createNormalWorldDimensions, mc.gui.screen());
 	}

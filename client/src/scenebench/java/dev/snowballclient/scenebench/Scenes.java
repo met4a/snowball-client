@@ -119,7 +119,12 @@ final class Scenes {
 		@Override
 		public void tick(Minecraft mc, int tick) {
 			if (tick % CHAT_EVERY_TICKS == 0) {
-				mc.gui.hud.getChat().addClientSystemMessage(Component.literal("<Player" + tick % 7 + "> benchmark chat line " + tick));
+				Component line = Component.literal("<Player" + tick % 7 + "> benchmark chat line " + tick);
+				//? if >=26.2 {
+				mc.gui.hud.getChat().addClientSystemMessage(line);
+				//?} else {
+				/*mc.gui.getChat().addMessage(line);
+				*///?}
 			}
 		}
 

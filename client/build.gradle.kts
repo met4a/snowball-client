@@ -158,17 +158,38 @@ tasks.matching { it.name == "runClientBench" }.configureEach {
 
 // The scene benchmark (docs/overhaul/01-benchmark.md): another development-only mod in its own source
 // set. Built to its own jar, so tools/perf/scene_bench.py can start the real release jar with it, the
-// way the launcher does. Uses 26.2's GPU timestamps, so it exists for 26.2 only.
+// way the launcher does.
 //   ./gradlew :26.2:sceneBenchJar
-if (sc.current.parsed >= "26.2") {
-    val sceneBenchSourceSet: SourceSet = sourceSets.create("scenebench") {
-        compileClasspath += sourceSets["main"].compileClasspath + sourceSets["main"].output
-    }
+val sceneBenchSourceSet: SourceSet = sourceSets.create("scenebench") {
+    compileClasspath += sourceSets["main"].compileClasspath + sourceSets["main"].output
+}
+tasks.named<ProcessResources>(sceneBenchSourceSet.processResourcesTaskName) {
+    val props = mapOf("minecraft" to minecraftVersion, "java" to requiredJava.majorVersion)
+    inputs.properties(props)
+    filesMatching("*.json") { expand(props) }
+}
+fun AbstractArchiveTask.sceneBench(name: String) {
+    group = "verification"
+    description = "Builds the development-only scene benchmark into build/scenebench/"
+    archiveBaseName = name
+}
+if (sc.current.parsed >= "26.1") {
     tasks.register<Jar>("sceneBenchJar") {
-        group = "verification"
-        description = "Builds the development-only scene benchmark into build/scenebench/"
+        sceneBench("snowball-scenebench")
         from(sceneBenchSourceSet.output)
-        archiveBaseName = "snowball-scenebench"
+        destinationDirectory = rootProject.layout.buildDirectory.dir("scenebench")
+    }
+} else {
+    // A real 1.21.x game has no Mojang names, so the jar is remapped the way the mod's own is.
+    val named = tasks.register<Jar>("sceneBenchNamedJar") {
+        sceneBench("snowball-scenebench-named")
+        from(sceneBenchSourceSet.output)
+        destinationDirectory = layout.buildDirectory.dir("scenebench")
+    }
+    tasks.register<net.fabricmc.loom.task.RemapJarTask>("sceneBenchJar") {
+        sceneBench("snowball-scenebench")
+        inputFile = named.flatMap { it.archiveFile }
+        classpath.from(sceneBenchSourceSet.compileClasspath)
         destinationDirectory = rootProject.layout.buildDirectory.dir("scenebench")
     }
 }

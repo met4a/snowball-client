@@ -1,7 +1,11 @@
 package dev.snowballclient.scenebench;
 
+//? if >=26.2 {
 import com.mojang.blaze3d.systems.GpuQueryPool;
 import com.mojang.blaze3d.systems.RenderSystem;
+//?} else {
+/*import com.mojang.blaze3d.systems.TimerQuery;
+*///?}
 
 import java.io.BufferedWriter;
 import java.io.IOException;
@@ -9,6 +13,7 @@ import java.lang.management.ManagementFactory;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+//? if >=26.2
 import java.util.OptionalLong;
 
 /**
@@ -18,7 +23,8 @@ import java.util.OptionalLong;
  * <p>Per frame: the whole frame from one runTick to the next; the CPU's share (runTick start to the
  * command submit, without waiting for a swapchain image); the time spent waiting on the GPU or the
  * display (image acquire, submit and present); the GPU's own time between two timestamps in the
- * command stream; and the bytes the render thread allocated.
+ * command stream (on 1.21.11, which has no timestamps, from its elapsed-time query); and the bytes the
+ * render thread allocated.
  */
 public final class FrameRecorder {
 	private static final int CAPACITY = 1_200_000;
@@ -32,8 +38,12 @@ public final class FrameRecorder {
 	private static final int[] GPU = new int[CAPACITY];
 	private static final int[] ALLOC = new int[CAPACITY];
 
+	//? if >=26.2 {
 	private static GpuQueryPool pool;
 	private static float timestampPeriod;
+	//?} else {
+	/*private static final TimerQuery.FrameProfile[] PROFILES = new TimerQuery.FrameProfile[QUERY_SLOTS];
+	*///?}
 	private static final int[] SLOT_FRAME = new int[QUERY_SLOTS];
 	private static int slot;
 	private static boolean slotOpen;
@@ -61,10 +71,12 @@ public final class FrameRecorder {
 	}
 
 	static void start() {
+		//? if >=26.2 {
 		if (pool == null) {
 			pool = RenderSystem.getDevice().createTimestampQueryPool(QUERY_SLOTS * 2);
 			timestampPeriod = RenderSystem.getDevice().getDeviceInfo().timestampPeriod();
 		}
+		//?}
 		java.util.Arrays.fill(SLOT_FRAME, -1);
 		java.util.Arrays.fill(GPU, -1);
 		slot = 0;
@@ -102,7 +114,11 @@ public final class FrameRecorder {
 		collect(slot);
 		// A slot whose result never came back is dropped: its frame keeps -1 rather than a wrong time.
 		SLOT_FRAME[slot] = count;
+		//? if >=26.2 {
 		RenderSystem.getDevice().createCommandEncoder().writeTimestamp(pool, slot * 2);
+		//?} else {
+		/*TimerQuery.getInstance().beginProfile();
+		*///?}
 		slotOpen = true;
 	}
 
@@ -113,7 +129,11 @@ public final class FrameRecorder {
 	public static void beforeSubmit() {
 		if (!recording) return;
 		if (slotOpen) {
+			//? if >=26.2 {
 			RenderSystem.getDevice().createCommandEncoder().writeTimestamp(pool, slot * 2 + 1);
+			//?} else {
+			/*PROFILES[slot] = TimerQuery.getInstance().endProfile();
+			*///?}
 			slotOpen = false;
 			slot = (slot + 1) % QUERY_SLOTS;
 		}
@@ -141,10 +161,18 @@ public final class FrameRecorder {
 		int frame = SLOT_FRAME[index];
 		if (frame < 0) return;
 		SLOT_FRAME[index] = -1;
+		//? if >=26.2 {
 		OptionalLong[] values = pool.getValues(index * 2, 2);
 		if (values[0].isEmpty() || values[1].isEmpty()) return;
 		long ticks = values[1].getAsLong() - values[0].getAsLong();
 		if (ticks >= 0) GPU[frame] = clamp((long) (ticks * (double) timestampPeriod));
+		//?} else {
+		/*TimerQuery.FrameProfile profile = PROFILES[index];
+		if (profile == null) return;
+		PROFILES[index] = null;
+		if (profile.isDone()) GPU[frame] = clamp(profile.get());
+		else profile.cancel();
+		*///?}
 	}
 
 	/** Fetches the timestamps still in flight; call a few frames after {@link #stop}. */

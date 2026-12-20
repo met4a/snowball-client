@@ -1,8 +1,10 @@
 package dev.snowballclient.scenebench.mixin;
 
+//? if >=26.2 {
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.mojang.blaze3d.systems.GpuSurface;
+//?}
 import dev.snowballclient.scenebench.FrameRecorder;
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;
@@ -18,6 +20,7 @@ public class MinecraftFrameMixin {
 		FrameRecorder.frameStart();
 	}
 
+	//? if >=26.2 {
 	@Inject(method = "renderFrame", at = @At("HEAD"))
 	private void bench$renderStart(boolean advanceGameTime, CallbackInfo ci) {
 		FrameRecorder.renderStart();
@@ -40,6 +43,22 @@ public class MinecraftFrameMixin {
 	private void bench$afterPresent(boolean advanceGameTime, CallbackInfo ci) {
 		FrameRecorder.afterPresent();
 	}
+	//?} else {
+	/*@Inject(method = "runTick", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Minecraft;getMainRenderTarget()Lcom/mojang/blaze3d/pipeline/RenderTarget;"))
+	private void bench$renderStart(boolean advanceGameTime, CallbackInfo ci) {
+		FrameRecorder.renderStart();
+	}
+
+	@Inject(method = "runTick", at = @At(value = "INVOKE", target = "Lcom/mojang/blaze3d/platform/Window;updateDisplay(Lcom/mojang/blaze3d/TracyFrameCapture;)V"))
+	private void bench$beforeSubmit(boolean advanceGameTime, CallbackInfo ci) {
+		FrameRecorder.beforeSubmit();
+	}
+
+	@Inject(method = "runTick", at = @At(value = "INVOKE", target = "Lcom/mojang/blaze3d/platform/Window;updateDisplay(Lcom/mojang/blaze3d/TracyFrameCapture;)V", shift = At.Shift.AFTER))
+	private void bench$afterPresent(boolean advanceGameTime, CallbackInfo ci) {
+		FrameRecorder.afterPresent();
+	}
+	*///?}
 
 	@Inject(method = "runTick", at = @At("TAIL"))
 	private void bench$frameEnd(boolean advanceGameTime, CallbackInfo ci) {
