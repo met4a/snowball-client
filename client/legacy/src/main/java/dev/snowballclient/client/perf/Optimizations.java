@@ -10,8 +10,12 @@ public final class Optimizations {
 	public static final Optimization TEXT_LAYOUT = new Optimization("text-layout", "Remember text", "Draw unchanged text in one go",
 			List.of(),
 			"TextRendererMixin");
+	/** A sign's lines are fitted to the sign once, not on every frame. */
+	public static final Optimization SIGN_TEXT = new Optimization("sign-text", "Sign text", "Fit text to signs once",
+			List.of(),
+			"SignBlockEntityMixin", "SignRendererMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT);
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, SIGN_TEXT);
 
 	private Optimizations() {
 	}
