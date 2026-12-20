@@ -166,5 +166,16 @@
    "-Xmx7680M",
    "-Dsnowball.disable=all"
   ]
+ },
+ "profile-both-cullers": {
+  "client": "client/dev-both-cullers.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl"
  }
 }
