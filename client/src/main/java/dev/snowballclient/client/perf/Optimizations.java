@@ -29,8 +29,12 @@ public final class Optimizations {
 			//? if <26.2
 			/*"MinecraftClearMixin",*/
 			"GameRendererClearMixin", "GlCommandEncoderMixin");
+	/** OpenGL render passes don't switch back to the window's framebuffer in between. */
+	public static final Optimization PASS_SWITCHES = new Optimization("pass-switches", "Fewer buffer switches", "Stay on one framebuffer between passes",
+			List.of("polydium", "iris", "immediatelyfast"),
+			"GlPassMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH, FRAMEBUFFERS);
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH, FRAMEBUFFERS, PASS_SWITCHES);
 
 	private Optimizations() {
 	}
