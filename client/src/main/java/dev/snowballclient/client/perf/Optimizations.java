@@ -15,8 +15,12 @@ public final class Optimizations {
 	public static final Optimization TEXT_LAYOUT = new Optimization("text-layout", "Remember text", "Lay out text once instead of every frame",
 			List.of("polydium", "tekst", "caxton", "modernui"),
 			"FontMixin", "FontSetMixin", "FormattedBidiReorderMixin", "GuiRendererTextMixin", "GuiTextRenderStateMixin");
+	/** A particle's light is looked up once per tick instead of once per frame. */
+	public static final Optimization PARTICLE_LIGHT = new Optimization("particle-light", "Particle light", "Look up particle light once per tick",
+			List.of("polydium", "particle_core"),
+			"ParticleMixin", "QuadParticleRenderStateMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT);
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT);
 
 	private Optimizations() {
 	}
