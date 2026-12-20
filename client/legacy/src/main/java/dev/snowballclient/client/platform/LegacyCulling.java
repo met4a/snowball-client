@@ -51,7 +51,7 @@ public final class LegacyCulling {
 
 	public static boolean hideEntity(Entity entity) {
 		SmartCulling culling = ModuleRegistry.CULLING;
-		if (culling == null || !culling.isEnabled() || !culling.entities.isOn() || entity == null) return false;
+		if (culling == null || !culling.active() || !culling.entities.isOn() || entity == null) return false;
 		if (entity instanceof PlayerEntity && !culling.players.isOn()) return false;
 		if (entity.hasCustomName()) return false;
 		MinecraftClient client = MinecraftClient.getInstance();
@@ -60,18 +60,20 @@ public final class LegacyCulling {
 		Box box = entity.getBoundingBox();
 		if (box.maxX - box.minX > LARGEST || box.maxY - box.minY > LARGEST || box.maxZ - box.minZ > LARGEST) return false;
 		set(box.minX, box.minY, box.minZ, box.maxX, box.maxY, box.maxZ, 0.5);
-		return culling.entityCache.isHidden(System.identityHashCode(entity), System.currentTimeMillis(), SmartCulling.frameId(System.nanoTime()), CHECK);
+		long now = System.nanoTime();
+		return culling.entityCache.isHidden(System.identityHashCode(entity), now / 1_000_000L, SmartCulling.frameId(now), CHECK);
 	}
 
 	public static boolean hideBlockEntity(BlockEntity blockEntity) {
 		SmartCulling culling = ModuleRegistry.CULLING;
-		if (culling == null || !culling.isEnabled() || !culling.blockEntities.isOn() || blockEntity == null) return false;
+		if (culling == null || !culling.active() || !culling.blockEntities.isOn() || blockEntity == null) return false;
 		// The beacon's beam reaches far past its block.
 		if (blockEntity instanceof BeaconBlockEntity) return false;
 		if (camera(MinecraftClient.getInstance()) == null) return false;
 		BlockPos pos = blockEntity.getPos();
 		set(pos.getX(), pos.getY() - 1, pos.getZ(), pos.getX() + 1, pos.getY() + 1, pos.getZ() + 1, 0.25);
-		return culling.blockCache.isHidden(pos.asLong(), System.currentTimeMillis(), SmartCulling.frameId(System.nanoTime()), CHECK);
+		long now = System.nanoTime();
+		return culling.blockCache.isHidden(pos.asLong(), now / 1_000_000L, SmartCulling.frameId(now), CHECK);
 	}
 
 	private static void set(double minX, double minY, double minZ, double maxX, double maxY, double maxZ, double grow) {

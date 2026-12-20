@@ -43,7 +43,7 @@ public final class WorldCulling {
 	/** Whether an entity can be skipped this frame because walls hide all of it. */
 	public static boolean hideEntity(Entity entity, double camX, double camY, double camZ) {
 		SmartCulling culling = ModuleRegistry.CULLING;
-		if (culling == null || !culling.isEnabled() || !culling.entities.isOn()) return false;
+		if (culling == null || !culling.active() || !culling.entities.isOn()) return false;
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.level == null || entity == mc.getCameraEntity()) return false;
 		// Names show through walls in vanilla; keep whoever wears one.
@@ -53,13 +53,14 @@ public final class WorldCulling {
 		if (box.maxX - box.minX > LARGEST || box.maxY - box.minY > LARGEST || box.maxZ - box.minZ > LARGEST) return false;
 		level = mc.level;
 		set(camX, camY, camZ, box.minX, box.minY, box.minZ, box.maxX, box.maxY, box.maxZ, 0.5);
-		return culling.entityCache.isHidden(entity.getId(), System.currentTimeMillis(), SmartCulling.frameId(System.nanoTime()), CHECK);
+		long now = System.nanoTime();
+		return culling.entityCache.isHidden(entity.getId(), now / 1_000_000L, SmartCulling.frameId(now), CHECK);
 	}
 
 	/** Whether a block entity (chest, sign, banner, head...) can be skipped this frame. */
 	public static boolean hideBlockEntity(BlockEntity blockEntity) {
 		SmartCulling culling = ModuleRegistry.CULLING;
-		if (culling == null || !culling.isEnabled() || !culling.blockEntities.isOn() || blockEntity == null) return false;
+		if (culling == null || !culling.active() || !culling.blockEntities.isOn() || blockEntity == null) return false;
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.level == null) return false;
 		Vec3 eye = mc.gameRenderer.mainCamera().position();
@@ -67,7 +68,8 @@ public final class WorldCulling {
 		level = mc.level;
 		// Signs and heads reach a little past their block; banners hang below theirs.
 		set(eye.x, eye.y, eye.z, pos.getX(), pos.getY() - 1, pos.getZ(), pos.getX() + 1, pos.getY() + 1, pos.getZ() + 1, 0.25);
-		return culling.blockCache.isHidden(pos.asLong(), System.currentTimeMillis(), SmartCulling.frameId(System.nanoTime()), CHECK);
+		long now = System.nanoTime();
+		return culling.blockCache.isHidden(pos.asLong(), now / 1_000_000L, SmartCulling.frameId(now), CHECK);
 	}
 
 	/** A new world means new positions: forget what was hidden. */

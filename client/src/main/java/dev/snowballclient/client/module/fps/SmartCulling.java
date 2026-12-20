@@ -5,6 +5,7 @@ import dev.snowballclient.client.module.ModuleCategory;
 import dev.snowballclient.client.module.setting.BooleanSetting;
 import dev.snowballclient.client.perf.CullCache;
 import dev.snowballclient.client.perf.Occlusion;
+import net.fabricmc.loader.api.FabricLoader;
 
 /**
  * Smart Culling: things you cannot see are not drawn. Minecraft draws every mob, item, chest and
@@ -32,9 +33,20 @@ public final class SmartCulling extends Module {
 		alsoIn(ModuleCategory.RENDER);
 	}
 
+	/** Entity Culling looks through the same walls for the same things: with both, every look is taken twice. */
+	public boolean active() {
+		return isEnabled() && !EntityCulling.INSTALLED;
+	}
+
+	/** Asked once, when first needed. */
+	private static final class EntityCulling {
+		static final boolean INSTALLED = FabricLoader.getInstance().isModLoaded("entityculling");
+	}
+
 	@Override
 	public String statusText() {
 		if (!isEnabled()) return null;
+		if (!active()) return "ENTITY CULLING";
 		int skipped = entityCache.hiddenLastFrame() + blockCache.hiddenLastFrame();
 		return skipped > 0 ? skipped + " HIDDEN" : null;
 	}
