@@ -9,6 +9,102 @@ installer once.
 
 ---
 
+## 2.2.0
+
+### What's new
+- **A better Spotify card.**
+  - It shows the album next to the artist, the time played and the song's
+    length, and a small mark for playing or paused.
+  - With chat open, previous, play/pause and next are on the card to click.
+    They are also at the top of the Spotify settings page in the Snowball menu,
+    which works even with the Spotify HUD switched off.
+  - When Spotify isn't running, the card says so in one line instead of
+    disappearing. Turn off "When Spotify is closed" to hide it as before.
+  - When Spotify can't be read, the card says why: PowerShell not working on
+    Windows, or macOS needing permission under Privacy & Security, Automation.
+- **Lyrics on 1.8.9.** The Lyrics bar is in 1.8.9's Snowball menu too: the
+  line being sung, word by word, with the same colour, timing and width
+  settings. The words floating in the world and the song's title card stay on
+  the newer versions.
+- **The launcher looks like Snowball.**
+  - A sunset from Snowball's world sits behind it, and its panels are glass,
+    like the menus in game. Turn off "Snowball scene" in Settings for a plain
+    background; a picture of your own still replaces it.
+  - Home is about Play. Enter plays the instance shown, and until you press
+    Play the output box only says what it will show.
+  - Buttons show a small spinner while they work. Empty lists, the warning,
+    success and error colours, and the instance cards all match from page to
+    page.
+- **"Install optimisation mods"** is in Settings. Turn it on to let performance
+  profiles download their mods from Modrinth.
+- **Snowball Utils**, on from the start, under QOL. Small fixes for your own
+  view, after ideas from the BactroMod mod:
+  - **Map while rowing:** a map in your hand stays up while you row a boat.
+  - **Shield during Riptide:** a shield in your other hand stays where it is
+    during a Riptide spin, instead of spinning across your view.
+  - **Steady night vision:** no flicker in its last ten seconds.
+  - **Shield height** and **Held item size**, for your own view. They start at
+    the game's own height and size.
+  - **F3+F4 without operator**, off unless you turn it on: opens the game mode
+    switcher on servers that let you change game mode without being an
+    operator. The server still decides.
+
+  It leaves out what would show you more than other players see, such as
+  clearing the fog of water, lava, blindness or darkness, or the carved pumpkin
+  overlay.
+- **The Armor HUD can be slots**, down the side or across: each piece in a
+  framed slot with its durability bar under it, an outline where a piece is
+  missing, and a red !!! by anything nearly broken (below 10% by default). The
+  list stays the default. On 1.8.9 an empty slot is an empty frame.
+
+### Fixed
+- **No internet no longer stops you playing** when your Microsoft session has
+  run out (after about a day). The launcher starts the game anyway as your
+  account, and says so: singleplayer and LAN work, servers won't. You stay
+  signed in, and the next launch with internet renews the session as usual.
+- **The snowball on the loading screen is smooth.** Its edges were steps a few
+  pixels tall at large GUI scales.
+- **The Spotify card no longer starts under Keystrokes.** For new players it
+  starts lower on the left. If yours already sits under Keystrokes, drag it in
+  the HUD editor; your saved places don't move by themselves.
+- **"INSTANCES" fits in the launcher's sidebar.** The sidebar is a little
+  wider, so the longest label no longer runs past its highlight.
+- **Play/pause could pause the wrong app on Windows.** It pressed the
+  keyboard's media key, which goes to whatever Windows thinks is playing, such
+  as a video in your browser. It now goes to Spotify itself. Each press also
+  no longer starts a new background process.
+- **The Spotify card could stop updating until you restarted the game** if the
+  small background reader on Windows stopped. It now starts again by itself.
+- **Updating Sodium could stop Minecraft 26.2 from starting with Iris.** The
+  Mods page offered Sodium's newest test build (0.9.4-beta.1), which refuses to
+  run with the newest Iris for 26.2, so the game stopped with "Incompatible
+  mods found". A mod you have as a full release is now only offered full
+  releases. Mods already on a test build still get newer test builds.
+- **Two mods that refuse each other are named before you play**, instead of
+  Minecraft's error window: the launcher says which mod won't run with which,
+  and what to do. When both came from a performance profile, Snowball fixes it
+  itself by installing the profile again.
+- Performance profiles install full releases, and only take a test build when
+  a mod has no release for your Minecraft version.
+- The Maximum FPS profile now says what it does. On 1.21.11 and 26.2 it is the
+  same as FPS Boost, because ModernFix has no build for them.
+- **Updating a mod can no longer lose it.** The old version is kept until the
+  new one is in place, and put back if anything goes wrong. A mod that comes
+  with other mods it needs is installed whole or not at all.
+- **A download cut off half way is cleaned up** the next time Snowball starts or
+  you press Play, and an update that was cut off is undone.
+- **Mods can't be changed while the game is running.** Turning them on or off,
+  adding, removing and applying a performance profile now wait for the game to
+  close, as installing and updating already did.
+- **No internet, or Modrinth busy, is said in plain words** on the Mods and
+  Browse pages, instead of "fetch failed".
+- **A damaged settings or accounts file is kept** beside the fresh one, instead
+  of being overwritten.
+- **A broken instance says what is wrong** and offers its folder, so its worlds
+  can be kept safe.
+
+---
+
 ## 2.1.0
 
 ### What's new

@@ -40,6 +40,51 @@ public final class GuiDraw {
 		}
 	}
 
+	/**
+	 * A filled circle with soft edges: each edge pixel is drawn as see-through as the share of it the
+	 * circle covers (measured on four lines per row). The centre and radius may fall between pixels.
+	 * Meant to be drawn in screen pixels, where {@link #circle}'s rows of whole GUI units show as steps.
+	 */
+	public static void smoothCircle(Fill g, double centreX, double centreY, double radius, int argb) {
+		if (radius <= 0 || (argb >>> 24) == 0) return;
+		final int samples = 4;
+		double[] left = new double[samples];
+		double[] right = new double[samples];
+		int alpha = argb >>> 24;
+		int rgb = argb & 0xFFFFFF;
+		for (int y = (int) Math.floor(centreY - radius); y < (int) Math.ceil(centreY + radius); y++) {
+			double minLeft = Double.MAX_VALUE, maxLeft = -Double.MAX_VALUE, minRight = Double.MAX_VALUE, maxRight = -Double.MAX_VALUE;
+			for (int k = 0; k < samples; k++) {
+				double dy = y + (k + 0.5) / samples - centreY;
+				double half = Math.sqrt(Math.max(0, radius * radius - dy * dy));
+				left[k] = centreX - half;
+				right[k] = centreX + half;
+				minLeft = Math.min(minLeft, left[k]);
+				maxLeft = Math.max(maxLeft, left[k]);
+				minRight = Math.min(minRight, right[k]);
+				maxRight = Math.max(maxRight, right[k]);
+			}
+			if (maxRight <= minLeft) continue;
+			// Pixels every line covers end to end are one solid span; the rest are partly covered.
+			int solidFrom = (int) Math.ceil(maxLeft);
+			int solidTo = (int) Math.floor(minRight);
+			int from = (int) Math.floor(minLeft);
+			int to = (int) Math.ceil(maxRight);
+			if (solidTo > solidFrom) g.fill(solidFrom, y, solidTo, y + 1, argb);
+			else solidFrom = solidTo = to;
+			for (int x = from; x < to; x++) {
+				if (x >= solidFrom && x < solidTo) {
+					x = solidTo - 1;
+					continue;
+				}
+				double covered = 0;
+				for (int k = 0; k < samples; k++) covered += Math.max(0, Math.min(x + 1, right[k]) - Math.max(x, left[k]));
+				int a = (int) Math.round(alpha * covered / samples);
+				if (a > 0) g.fill(x, y, x + 1, y + 1, (a << 24) | rgb);
+			}
+		}
+	}
+
 	/** A soft halo: rings from {@code radius} inwards, each a little brighter, for glows behind logos. */
 	public static void glow(Fill g, int centreX, int centreY, int radius, int argb, int steps) {
 		float alpha = ((argb >>> 24) & 0xFF) / 255f;

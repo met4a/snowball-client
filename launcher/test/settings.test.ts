@@ -21,3 +21,20 @@ describe('launcher behaviour settings', () => {
     expect(s.game).toMatchObject({ minimizeOnLaunch: false, closeLauncherOnLaunch: true });
   });
 });
+
+describe('the scene behind the launcher', () => {
+  it('shows for everyone by default, older settings files included, and can be turned off', () => {
+    expect(normalizeSettings(undefined).appearance.scene).toBe(true);
+    // A 2.1.0 settings.json has no such key: the scene shows.
+    expect(normalizeSettings({ appearance: { accent: '#7fcbff', density: 'cosy', background: { enabled: false, opacity: 35, blur: 0 } } }).appearance.scene).toBe(true);
+    expect(normalizeSettings({ appearance: { scene: false } }).appearance.scene).toBe(false);
+    expect(normalizeSettings({ appearance: { scene: 'no' } }).appearance.scene).toBe(true);
+  });
+});
+
+describe('installing optimisation mods', () => {
+  it('stays off unless the player turns it on', () => {
+    expect(normalizeSettings(undefined).performance.installMods).toBe(false);
+    expect(normalizeSettings({ performance: { installMods: true } }).performance.installMods).toBe(true);
+  });
+});

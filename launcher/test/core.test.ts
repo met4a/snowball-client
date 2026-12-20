@@ -321,6 +321,20 @@ describe('auth', () => {
   });
 });
 
+/** One Modrinth version of a mod for 26.2 Fabric, shaped like the API's answer. */
+function modrinthVersion(slug: string, number: string, type: 'release' | 'beta' | 'alpha', published: string) {
+  return {
+    id: `${slug}-${number}`,
+    project_id: slug,
+    version_number: number,
+    version_type: type,
+    game_versions: ['26.2'],
+    loaders: ['fabric'],
+    date_published: `${published}T00:00:00Z`,
+    files: [{ url: `https://cdn.modrinth.com/data/${slug}/${number}.jar`, filename: `${slug}-${number}.jar`, primary: true, size: 10, hashes: { sha1: 'c'.repeat(40) } }],
+  };
+}
+
 describe('performance profiles', () => {
   it('has Sodium-based stacks and conflict rules', () => {
     expect(getProfile('fps-boost')?.mods.map((m) => m.modId)).toContain('sodium');
@@ -332,10 +346,27 @@ describe('performance profiles', () => {
     const fetchJson = async <T>(url: string): Promise<T> => {
       if (url.includes('modernfix')) return [] as T;
       const slug = /project\/([^/]+)\//.exec(url)![1];
-      return [{ version_number: '1', files: [{ url: `https://cdn.modrinth.com/data/${slug}.jar`, filename: `${slug}-1.0.jar`, primary: true, size: 10, hashes: { sha1: 'c'.repeat(40) } }] }] as T;
+      return [modrinthVersion(slug, '1.0', 'release', '2026-09-11')] as T;
     };
     const result = await resolveProfile(profile, '26.2', 'fabric', { fetchJson } as never);
     expect(result.unavailable.map((m) => m.slug)).toEqual(['modernfix']);
     expect(result.files.find((f) => f.mod.slug === 'sodium')?.fileName).toBe('sodium-1.0.jar');
+  });
+
+  it('installs releases before betas, so a beta cannot break the rest of the profile', async () => {
+    // Modrinth on 2026-12-06: the newest Sodium for 26.2 was 0.9.4-beta.1, which breaks Iris 1.11.4,
+    // the newest Iris for 26.2. Taking the newest build made Visual Quality fail to start.
+    const sodium = [modrinthVersion('sodium', 'mc26.2-0.9.4-beta.1', 'beta', '2026-11-24'), modrinthVersion('sodium', 'mc26.2-0.9.2', 'release', '2026-09-11')];
+    const fetchJson = async <T>(url: string): Promise<T> => {
+      const slug = /project\/([^/]+)\//.exec(url)![1];
+      if (slug === 'sodium') return sodium as T;
+      // A mod with only betas still gets its newest beta.
+      if (slug === 'iris') return [modrinthVersion('iris', '1.12.0-beta.2', 'beta', '2026-11-30'), modrinthVersion('iris', '1.12.0-beta.1', 'beta', '2026-11-01')] as T;
+      return [modrinthVersion(slug, '1.0', 'release', '2026-09-11')] as T;
+    };
+    const result = await resolveProfile(getProfile('visual-quality')!, '26.2', 'fabric', { fetchJson } as never);
+    expect(result.files.find((f) => f.mod.slug === 'sodium')?.fileName).toBe('sodium-mc26.2-0.9.2.jar');
+    expect(result.files.find((f) => f.mod.slug === 'iris')?.fileName).toBe('iris-1.12.0-beta.2.jar');
+    expect(result.unavailable).toEqual([]);
   });
 });

@@ -6,6 +6,7 @@ client/legacy/.gradle/
 client/legacy/build/
 client/versions/*/logs/
 client/run/
+client/run-bench/
 client/logs/
 client/out/
 client/*.iml

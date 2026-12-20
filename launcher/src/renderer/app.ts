@@ -113,10 +113,14 @@
 
     const backdrop = document.getElementById('backdrop');
     if (backdrop) {
-      const on = a.background.enabled && Boolean(ui.background);
-      backdrop.style.backgroundImage = on ? `url("${ui.background}")` : '';
-      backdrop.style.opacity = on ? String(a.background.opacity / 100) : '0';
-      backdrop.style.filter = a.background.blur ? `blur(${a.background.blur}px)` : '';
+      // The player's own picture first; otherwise Snowball's scene (the website's sunset), dimmed and
+      // softened so the glass panels over it stay easy to read; or nothing, as the player chooses.
+      const own = a.background.enabled && Boolean(ui.background);
+      const scene = !own && a.scene;
+      backdrop.style.backgroundImage = own ? `url("${ui.background}")` : scene ? 'url("assets/scene.jpg")' : '';
+      backdrop.style.opacity = own ? String(a.background.opacity / 100) : scene ? '0.6' : '0';
+      // The scene comes softened and darkened already (assets/scene.jpg), so it costs no live blur.
+      backdrop.style.filter = own && a.background.blur ? `blur(${a.background.blur}px)` : '';
     }
   }
 
@@ -819,6 +823,11 @@
       h('div', { class: 'page-head-actions' }, ...actions));
   }
 
+  /** A list with nothing in it yet: the same quiet note on every page. */
+  function emptyNote(message: string): HTMLElement {
+    return h('div', { class: 'empty-note' }, message);
+  }
+
   function emptyState(message: string): HTMLElement {
     return h('div', { class: 'card empty' },
       h('img', { src: 'assets/logo.png', alt: '' }),
@@ -845,6 +854,8 @@
       return h('button', {
         class: `btn primary${size}`,
         disabled: !!inst.error,
+        // Home's big button: Enter does the same there.
+        title: big ? 'Play (Enter)' : undefined,
         onClick: (e: MouseEvent) => {
           e.stopPropagation();
           void launch(inst.id);
@@ -994,9 +1005,11 @@
     verifyButton.addEventListener('click', async () => {
       verifyButton.disabled = true;
       verifyButton.textContent = 'Checking...';
+      verifyButton.setAttribute('aria-busy', 'true');
       const result = await guard(() => api.verifyGameFiles(inst.id));
       verifyButton.disabled = engaged(inst);
       verifyButton.textContent = 'Verify files';
+      verifyButton.removeAttribute('aria-busy');
       if (result) toast('Game files checked. Anything missing or damaged was downloaded again.');
     });
 
@@ -1161,6 +1174,8 @@
       view.replaceChildren(...(lines.length ? lines.map(techRow) : [h('span', { class: 'muted' }, 'Game output appears here while the instance is running.')]));
     }
     view.scrollTop = view.scrollHeight;
+    // An empty log keeps its box small (styles.css .log-view.is-empty).
+    view.classList.toggle('is-empty', !view.querySelector('div'));
   }
 
   function instancesView(): Node {
@@ -1174,12 +1189,19 @@
         h('div', { class: `card instance-card${inst.id === ui.selectedId ? ' selected' : ''}`, onClick: () => select(inst.id) },
           h('div', { class: 'row' },
             h('div', { class: 'instance-icon' }, h('img', { src: 'assets/logo.png', alt: '' })),
-            h('div', { class: 'grow', style: 'min-width:0' }, h('div', { class: 'instance-title truncate' }, inst.name), h('div', { class: 'muted' }, `${inst.minecraftVersion} - ${inst.loaderName}`)),
+            h('div', { class: 'grow', style: 'min-width:0' },
+              h('div', { class: 'instance-title truncate' }, inst.name),
+              // The same chips as Home's: they never break in the middle of "Legacy Fabric".
+              h('div', { class: 'hero-tags' }, h('span', { class: 'tag' }, inst.minecraftVersion), h('span', { class: 'tag' }, inst.loaderName))),
             inst.running ? h('span', { class: 'tag running' }, 'LIVE') : null),
-          inst.error ? h('div', { class: 'danger-text' }, 'Broken instance.json') : h('div', { class: 'muted' }, `Last played: ${fmtDate(inst.lastPlayed)}`),
+          inst.error
+            ? h('div', { class: 'danger-text' }, "This instance's settings file (instance.json) is damaged, so it can't start. Its worlds and mods are untouched: open its folder to keep them safe.")
+            : h('div', { class: 'muted' }, `Last played: ${fmtDate(inst.lastPlayed)}`),
           h('div', { class: 'row' },
-            playButton(inst),
-            h('button', { class: 'btn', onClick: (e: MouseEvent) => { e.stopPropagation(); editInstanceDialog(inst); } }, 'Edit')),
+            inst.error
+              ? h('button', { class: 'btn', onClick: (e: MouseEvent) => { e.stopPropagation(); void guard(() => api.openInstanceFolder(inst.id, 'root')); } }, 'Open folder')
+              : playButton(inst),
+            inst.error ? null : h('button', { class: 'btn', onClick: (e: MouseEvent) => { e.stopPropagation(); editInstanceDialog(inst); } }, 'Edit')),
           progressBar(inst.id)))));
   }
 
@@ -1202,6 +1224,7 @@
         onClick: async () => {
           button.disabled = true;
           button.textContent = 'Updating...';
+          button.setAttribute('aria-busy', 'true');
           const r = await guard(() => api.updateMod(inst.id, m.fileName));
           if (r) {
             ui.updates.get(inst.id)?.delete(m.fileName);
@@ -1231,6 +1254,7 @@
             const button = e.currentTarget as HTMLButtonElement;
             button.disabled = true;
             button.textContent = 'Installing...';
+            button.setAttribute('aria-busy', 'true');
             try {
               const r = await api.installMod(inst.id, dep.slug);
               toast(`Installed ${r.installed.join(', ') || dep.name}`);
@@ -1280,7 +1304,7 @@
       if (!result) return;
       issuesEl.replaceChildren(...result.issues.map(issueRow));
       if (result.mods.length === 0) {
-        listEl.replaceChildren(h('div', { class: 'muted' }, inst.loader === 'vanilla' ? 'This instance has no mod loader. Choose Fabric, Quilt, Forge or NeoForge in the instance editor.' : 'No mods installed yet.'));
+        listEl.replaceChildren(emptyNote(inst.loader === 'vanilla' ? 'This instance has no mod loader. Choose Fabric, Quilt, Forge or NeoForge in the instance editor.' : 'No mods installed yet. Find some on Browse.'));
         return;
       }
       const rank = (m: Snowball.Mod) => (m.protection === 'required' ? 0 : 1);
@@ -1317,9 +1341,11 @@
       onClick: async () => {
         applyButton.disabled = true;
         applyButton.textContent = 'Applying...';
+        applyButton.setAttribute('aria-busy', 'true');
         const result = await guard(() => api.applyPerformanceProfile(inst.id, profileSelect.value as Snowball.PerformanceProfileId));
         applyButton.disabled = false;
         applyButton.textContent = 'Apply';
+        applyButton.removeAttribute('aria-busy');
         if (result) {
           toast(result.installed.length ? `Installed ${result.installed.join(', ')}` : 'Performance profile updated');
           if (result.unavailable.length) toast(`Not available for ${inst.minecraftVersion}: ${result.unavailable.join(', ')}`, 'error');
@@ -1334,9 +1360,11 @@
       onClick: async () => {
         updatesButton.disabled = true;
         updatesButton.textContent = 'Checking...';
+        updatesButton.setAttribute('aria-busy', 'true');
         const list = await guard(() => api.checkModUpdates(inst.id));
         updatesButton.disabled = false;
         updatesButton.textContent = 'Check for updates';
+        updatesButton.removeAttribute('aria-busy');
         if (!list) return;
         ui.updates.set(inst.id, new Map(list.map((u) => [u.fileName, u])));
         toast(list.length ? `${list.length} update${list.length === 1 ? '' : 's'} available` : 'Your Modrinth mods are up to date');
@@ -1491,7 +1519,7 @@
       }
       const hits = b.sort === 'name' ? [...b.hits].sort((x, y) => x.title.localeCompare(y.title)) : b.hits;
       if (!hits.length) {
-        results.replaceChildren(h('div', { class: 'muted' }, b.loading || !b.searched ? 'Searching...' : 'No mods match these filters.'));
+        results.replaceChildren(b.loading || !b.searched ? h('div', { class: 'muted' }, 'Searching...') : emptyNote('No mods match these filters.'));
         footer.replaceChildren();
         return;
       }
@@ -2383,10 +2411,12 @@
       if (!name) { say(line, 'Type a Minecraft name first.', 'bad'); return; }
       findButton.disabled = true;
       findButton.textContent = 'Looking...';
+      findButton.setAttribute('aria-busy', 'true');
       say(line, `Looking up ${name}...`);
       const result = await guard(() => api.lookupPlayer(name));
       findButton.disabled = false;
       findButton.textContent = 'Find';
+      findButton.removeAttribute('aria-busy');
       if (result && !result.ok) say(line, result.reason ?? 'That did not work.', 'bad');
     };
     findButton.addEventListener('click', () => void find());
@@ -2539,7 +2569,7 @@
    */
   function bugList(): HTMLElement {
     const line = statusLine();
-    if (!ui.bugs.length) return h('div', { class: 'admin-body' }, h('p', { class: 'muted' }, 'No bug reports yet.'));
+    if (!ui.bugs.length) return h('div', { class: 'admin-body' }, emptyNote('No bug reports yet.'));
     const states: Snowball.BugReport['status'][] = ['open', 'investigating', 'fixed', 'duplicate', 'invalid'];
 
     const open = ui.bugs.filter((b) => b.status === 'open').length;
@@ -2597,7 +2627,7 @@
     const line = statusLine();
     if (!ui.capes.length) {
       return h('div', { class: 'admin-body' },
-        h('p', { class: 'muted' }, 'No capes waiting. Snowball+ players send designs from the cape studio in the game.'));
+        emptyNote('No capes waiting. Snowball+ players send designs from the cape studio in the game.'));
     }
     const summary = h('div', { class: 'muted', style: 'font-size:12px' },
       `${ui.capes.length} design${ui.capes.length === 1 ? '' : 's'} waiting for a decision`);
@@ -2691,7 +2721,7 @@
   }
   function paintChat(view: HTMLElement): void {
     if (!ui.chatMessages.length) {
-      view.replaceChildren(h('div', { class: 'muted' }, 'Nothing said yet.'));
+      view.replaceChildren(emptyNote('Nothing said yet.'));
       return;
     }
     view.replaceChildren(...ui.chatMessages.map(chatRow));
@@ -2724,7 +2754,7 @@
         h('div', { class: 'list-row' },
           h('span', { class: 'tag accent' }, `Java ${j.majorVersion}`),
           h('div', { class: 'grow' }, h('div', { class: 'truncate' }, `${j.vendor} ${j.version} (${j.arch}${j.is64Bit ? '' : ', 32-bit'})`), h('div', { class: 'muted truncate', style: 'font-size:12px' }, j.path)),
-          h('span', { class: 'tag' }, j.source))) : [h('div', { class: 'muted' }, 'No Java found. The launcher will download the runtime Minecraft needs when you press Play.')]));
+          h('span', { class: 'tag' }, j.source))) : [emptyNote('No Java found. The launcher will download the runtime Minecraft needs when you press Play.')]));
     };
     void detect();
 
@@ -2818,6 +2848,11 @@
         ui.background
           ? h('button', { class: 'btn small ghost', onClick: () => void removeBackground() }, 'Remove')
           : null),
+      h('div', { class: 'list-row' },
+        h('div', { class: 'grow' },
+          h('div', {}, 'Snowball scene'),
+          h('div', { class: 'muted', style: 'font-size:13px' }, 'A sunset over the sea behind the launcher, when no picture of your own is set. Off, the background is plain.')),
+        toggle(s.appearance.scene, (v) => { set({ scene: v }); render(); }, Boolean(ui.background && s.appearance.background.enabled))),
     ];
 
     if (ui.background && s.appearance.background.enabled) {
@@ -2825,7 +2860,8 @@
       rows.push(slider('Blur', s.appearance.background.blur, 0, 40, 'px', (v) => set({ background: { ...s.appearance.background, blur: v } })));
     }
 
-    return h('div', { class: 'card' }, h('div', { class: 'list' }, ...rows));
+    // A list inside the Settings card it sits in, like the other sections (it was a card in a card).
+    return h('div', { class: 'list' }, ...rows);
   }
 
   async function chooseBackground(): Promise<void> {
@@ -2958,9 +2994,11 @@
           const button = e.currentTarget as HTMLButtonElement;
           button.disabled = true;
           button.textContent = 'Copying...';
+          button.setAttribute('aria-busy', 'true');
           const created = await guard(() => api.importFromLauncher(f, picks, version));
           button.disabled = false;
           button.textContent = 'Import';
+          button.removeAttribute('aria-busy');
           if (created) {
             toast(`Imported ${created.name}`);
             close();
@@ -2994,7 +3032,7 @@
 
     void api.findOtherLaunchers().then((found) => {
       if (!found.length) {
-        list.replaceChildren(h('div', { class: 'muted' }, 'No other launcher was found on this computer. Modrinth, CurseForge, Prism, MultiMC, ATLauncher, GDLauncher, Lunar Client, Feather, Dawn and the .minecraft folder (Minecraft Launcher, Badlion, LabyMod) are all checked. You can still choose a folder below.'));
+        list.replaceChildren(emptyNote('No other launcher was found on this computer. Modrinth, CurseForge, Prism, MultiMC, ATLauncher, GDLauncher, Lunar Client, Feather, Dawn and the .minecraft folder (Minecraft Launcher, Badlion, LabyMod) are all checked. You can still choose a folder below.'));
         return;
       }
       list.replaceChildren(...found.map(foundRow));
@@ -3120,7 +3158,7 @@
         h('div', { class: 'avatar' }, a.name.slice(0, 1).toUpperCase()),
         h('div', { class: 'grow' }, h('div', {}, a.name, (s.accounts.selectedAccountId ?? state.accounts[0]?.id) === a.id ? h('span', { class: 'tag accent', style: 'margin-left:8px' }, 'ACTIVE') : null), h('div', { class: 'muted', style: 'font-size:12px' }, a.type === 'msa' ? 'Microsoft account' : 'Offline profile (singleplayer / LAN)')),
         h('button', { class: 'btn small', onClick: () => void guard(() => api.selectAccount(a.id)).then(refresh) }, 'Use'),
-        h('button', { class: 'btn small danger', onClick: () => confirmDialog('Remove account', `Sign out and remove ${a.name}?`, 'Remove', async () => { await api.removeAccount(a.id); await refresh(); }) }, 'Remove'))) : [h('div', { class: 'muted' }, 'No accounts yet.')]));
+        h('button', { class: 'btn small danger', onClick: () => confirmDialog('Remove account', `Sign out and remove ${a.name}?`, 'Remove', async () => { await api.removeAccount(a.id); await refresh(); }) }, 'Remove'))) : [emptyNote('No accounts yet. Sign in with Microsoft to play.')]));
 
     const maxMemory = h('input', { class: 'input', type: 'number', min: '512', step: '256', value: s.java.defaultMaxMemoryMb ?? '', placeholder: `Recommended (${state.memory.recommendedMaxMb} MB)` }) as HTMLInputElement;
 
@@ -3135,7 +3173,8 @@
       updatesCard(s, update),
       h('div', { class: 'card' },
         h('div', { class: 'section-title' }, 'APPEARANCE'),
-        appearanceCard(s, update),
+        appearanceCard(s, update)),
+      h('div', { class: 'card' },
         h('div', { class: 'section-title' }, 'LAUNCHER'),
         h('div', { class: 'list' },
           settingRow('Reduce motion', 'Turn off interface animations.', toggle(s.appearance.reduceMotion, (v) => void update({ appearance: { ...s.appearance, reduceMotion: v } }))),
@@ -3144,6 +3183,7 @@
           settingRow('Show on Discord', discordLine(state.discord), toggle(s.discord.enabled && state.discord.configured, (v) => void update({ discord: { enabled: v } }), !state.discord.configured)),
           settingRow('Close when Minecraft starts', 'The launcher closes its window and finishes when Minecraft does. If the game crashes, it comes back to tell you why.', toggle(s.game.closeLauncherOnLaunch, (v) => void update({ game: { ...s.game, closeLauncherOnLaunch: v } }))),
           settingRow('Download Java automatically', 'Install the exact runtime Minecraft requests when none is found.', toggle(s.java.autoDownloadRuntime, (v) => void update({ java: { ...s.java, autoDownloadRuntime: v } }))),
+          settingRow('Install optimisation mods', "Let performance profiles download their mods (Sodium and the rest) from Modrinth. Off, a profile only uses the mods an instance already has.", toggle(s.performance.installMods, (v) => void update({ performance: { installMods: v } }))),
           settingRow('Default maximum memory', 'Used for new instances.', h('div', { class: 'row', style: 'width:260px' }, maxMemory, h('button', { class: 'btn', onClick: () => void update({ java: { ...s.java, defaultMaxMemoryMb: maxMemory.value ? Number(maxMemory.value) : null } }) }, 'Save'))),
           settingRow('Parallel downloads', `${s.downloads.concurrency} at a time`, h('div', { style: 'width:200px;flex:none' }, h('input', { type: 'range', min: '1', max: '16', value: String(s.downloads.concurrency), onChange: (e: Event) => void update({ downloads: { ...s.downloads, concurrency: Number((e.target as HTMLInputElement).value) } }) }))),
           settingRow('Debug logging', 'Write detailed diagnostics to the launcher log.', toggle(s.logs.debug, (v) => void update({ logs: { ...s.logs, debug: v } }))))),
@@ -3537,6 +3577,19 @@
     ui.update = state;
     render();
   }).catch(() => {});
+
+  // The quickest way back into the game: on Home, Enter plays the instance shown, as the Play button
+  // does. Not while typing, in a dialog, or while that instance is already starting or running.
+  document.addEventListener('keydown', (e: KeyboardEvent) => {
+    if (e.key !== 'Enter' || e.repeat || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || ui.view !== 'home') return;
+    const target = e.target as HTMLElement | null;
+    if (target && (target.closest('input, textarea, select, button, a, [contenteditable="true"]') || target.closest('#modal-root > *'))) return;
+    if (document.getElementById('modal-root')?.childElementCount) return;
+    const inst = selected();
+    if (!inst || inst.error || engaged(inst) || ui.busy.has(inst.id)) return;
+    e.preventDefault();
+    void launch(inst.id);
+  });
 
   render();
   void refresh()

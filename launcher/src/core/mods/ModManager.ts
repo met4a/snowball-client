@@ -27,6 +27,8 @@ export interface ModInfo {
   depends?: string[];
   /** Mod ids this jar makes available: its own, declared "provides" and bundled jar-in-jar mods. */
   provides?: string[];
+  /** Fabric's "breaks": mod id to the versions this mod refuses to run with (the loader stops the game). */
+  breaks?: Record<string, string | string[]>;
   /** Set for the Fabric API a Snowball instance needs ("required"); it can be updated but not removed or turned off. */
   protection?: Protection;
   error?: string;
@@ -41,7 +43,7 @@ export interface MissingDependency {
 
 export interface ModIssue {
   severity: 'error' | 'warning';
-  code: 'duplicate' | 'wrong-loader' | 'minecraft-version' | 'conflict' | 'unreadable' | 'vanilla' | 'missing-dependency';
+  code: 'duplicate' | 'wrong-loader' | 'minecraft-version' | 'conflict' | 'breaks' | 'unreadable' | 'vanilla' | 'missing-dependency';
   message: string;
   files: string[];
   dependency?: MissingDependency;
@@ -77,6 +79,10 @@ export function describeDependency(id: string): MissingDependency {
 }
 
 const DISABLED_SUFFIX = '.disabled';
+/** A mod update's new jar, downloaded and checked, waiting to replace the old one. */
+export const STAGED_SUFFIX = '.part-update';
+/** The old jar of a mod update, kept aside until the new one is in place. */
+export const BACKUP_SUFFIX = '.bak-update';
 
 /** Minimal TOML reader for mods.toml / neoforge.mods.toml: [[mods]] and [[dependencies.x]] tables of key = value. */
 export function parseModsToml(text: string): { mods: Array<Record<string, string>>; dependencies: Record<string, Array<Record<string, string>>> } {
@@ -117,7 +123,7 @@ export async function readModMetadata(path: string): Promise<Omit<ModInfo, 'file
     if (fabric) {
       const j = JSON.parse(fabric.replace(/^﻿/, '')) as Record<string, any>;
       const depends = j.depends && typeof j.depends === 'object' && !Array.isArray(j.depends) ? requiredIds(Object.keys(j.depends)) : [];
-      return { id: str(j.id), name: str(j.name) ?? str(j.id) ?? fallbackName, version: str(j.version), loader: 'fabric', minecraft: j.depends?.minecraft, depends, provides: jarProvides(zip) };
+      return { id: str(j.id), name: str(j.name) ?? str(j.id) ?? fallbackName, version: str(j.version), loader: 'fabric', minecraft: j.depends?.minecraft, depends, provides: jarProvides(zip), breaks: fabricBreaks(j.breaks) };
     }
     const quilt = zip.readText('quilt.mod.json');
     if (quilt) {
@@ -153,6 +159,28 @@ function str(v: unknown): string | null {
 }
 
 const asArray = (v: unknown): any[] => (Array.isArray(v) ? v : []);
+
+/** The "breaks" table of a fabric.mod.json, keeping only well-formed entries (a string or a list of strings). */
+function fabricBreaks(raw: unknown): Record<string, string | string[]> | undefined {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return undefined;
+  const out: Record<string, string | string[]> = {};
+  for (const [id, predicate] of Object.entries(raw as Record<string, unknown>).slice(0, 200)) {
+    if (id.length > 100) continue;
+    if (typeof predicate === 'string') out[id] = predicate;
+    else if (Array.isArray(predicate) && predicate.every((p) => typeof p === 'string')) out[id] = predicate as string[];
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
+/**
+ * Whether a "breaks" entry matches an installed version. Only versions that start with a number are
+ * compared: Fabric compares other version strings by exact text, and a wrong "yes" here would stop a
+ * game the loader would have started.
+ */
+export function breaksVersion(version: string | null, predicate: string | string[]): boolean {
+  if (!version || !/^v?\d/i.test(version.trim())) return false;
+  return matchesFabricPredicate(version, predicate);
+}
 
 function requiredIds(ids: unknown[]): string[] {
   return [...new Set(ids.filter((id): id is string => typeof id === 'string' && id.length > 0 && id.length <= 100 && !BUILTIN_DEPENDENCIES.has(id)))];
@@ -218,6 +246,47 @@ export class ModManager {
       if (p) mod.protection = p;
     }
     return out.sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  /**
+   * Finishes or undoes a mod change the launcher was in the middle of when it stopped (closed,
+   * killed, the power went):
+   * - a download still under way (`*.part`) or done but not yet put in place (`*.part-update`) is
+   *   deleted
+   * - an old version set aside by an update (`*.bak-update`) is put back, unless that mod is already
+   *   in the folder again (the update finished and only the clean-up was missed)
+   *
+   * Run only when nothing else can be writing the folder: at start-up and before a launch.
+   * Returns what it did, in words.
+   */
+  async recoverInterrupted(gameDir: string): Promise<string[]> {
+    const dir = this.modsDir(gameDir);
+    if (!existsSync(dir)) return [];
+    const names = (await readdir(dir, { withFileTypes: true })).filter((e) => e.isFile()).map((e) => e.name);
+    const unfinished = names.filter((n) => /\.part$/i.test(n) || n.toLowerCase().endsWith(STAGED_SUFFIX));
+    const setAside = names.filter((n) => n.toLowerCase().endsWith(BACKUP_SUFFIX));
+    if (!unfinished.length && !setAside.length) return [];
+    const done: string[] = [];
+    for (const name of unfinished) {
+      await rm(join(dir, name), { force: true });
+      done.push(`Removed ${name}, a download that did not finish`);
+    }
+    const present = new Set((await this.list(gameDir)).map((m) => m.id).filter((id): id is string => !!id));
+    for (const name of setAside) {
+      const original = name.slice(0, -BACKUP_SUFFIX.length);
+      const path = join(dir, name);
+      const id = (await readModMetadata(path)).id;
+      if (existsSync(join(dir, original)) || (id && present.has(id))) {
+        await rm(path, { force: true });
+        done.push(`Removed the old copy of ${original} kept during an update`);
+      } else {
+        await rename(path, join(dir, original));
+        if (id) present.add(id);
+        done.push(`Put ${original} back: its update did not finish`);
+      }
+    }
+    log.info('Recovered interrupted mod changes', { gameDir, done });
+    return done;
   }
 
   /** Copies a jar into the instance. Refuses non-jars, unreadable jars and name collisions. */
@@ -304,6 +373,23 @@ export class ModManager {
     }
     for (const [id, list] of byId) {
       if (list.length > 1) issues.push({ severity: 'error', code: 'duplicate', message: `Mod "${id}" is installed ${list.length} times.`, files: list.map((m) => m.fileName) });
+    }
+    // A mod's own "breaks" list: Fabric refuses to start when an installed mod matches it, with an
+    // error players rarely understand. Saying it here, before launch, names both mods.
+    if (loader === 'fabric' || loader === 'quilt') {
+      for (const m of enabled) {
+        for (const [id, predicate] of Object.entries(m.breaks ?? {})) {
+          for (const other of byId.get(id) ?? []) {
+            if (other === m || !breaksVersion(other.version, predicate)) continue;
+            issues.push({
+              severity: 'error',
+              code: 'breaks',
+              message: `${m.name} ${m.version ?? ''} doesn't work with ${other.name} ${other.version}, so Minecraft won't start. Update ${other.name}, or use another version of ${m.name}.`.replace(/ {2,}/g, ' '),
+              files: [m.fileName, other.fileName],
+            });
+          }
+        }
+      }
     }
     for (const rule of CONFLICT_RULES) {
       const a = byId.get(rule.modA);

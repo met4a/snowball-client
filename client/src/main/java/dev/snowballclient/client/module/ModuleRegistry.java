@@ -40,6 +40,7 @@ import dev.snowballclient.client.module.qol.Freelook;
 import dev.snowballclient.client.module.qol.Keystrokes;
 import dev.snowballclient.client.module.qol.Snaplook;
 import dev.snowballclient.client.module.qol.ThirdPersonCamera;
+import dev.snowballclient.client.module.qol.SnowballUtils;
 import dev.snowballclient.client.module.qol.ToggleSprint;
 import dev.snowballclient.client.module.qol.Waypoints;
 import dev.snowballclient.client.module.qol.Zoom;
@@ -108,6 +109,7 @@ public final class ModuleRegistry {
 	public static HitColor HIT_COLOR;
 	public static CustomSky CUSTOM_SKY;
 	public static LyricsModule LYRICS;
+	public static SpotifyHud SPOTIFY;
 	public static CrystalGlow CRYSTAL_GLOW;
 	public static VisualModules.NoHurtShake NO_HURT_SHAKE;
 	public static VisualModules.LowFire LOW_FIRE;
@@ -117,6 +119,7 @@ public final class ModuleRegistry {
 	public static ThirdPersonCamera THIRD_PERSON;
 	public static AntiCrash ANTI_CRASH;
 	public static MapArtViewer MAP_ART;
+	public static SnowballUtils UTILS;
 	public static final List<ExternalModModule> EXTERNAL_MODS = new ArrayList<>();
 
 	/**
@@ -194,7 +197,7 @@ public final class ModuleRegistry {
 		m.register(new SessionTimer());
 		NICK_HIDER = m.register(new NickHider());
 		m.register(new DiscordPresenceModule(SharedConstants.getCurrentVersion().name()));
-		m.register(new SpotifyHud());
+		SPOTIFY = m.register(new SpotifyHud());
 		LYRICS = m.register(new LyricsModule());
 		EMOTES = m.register(new EmotesModule());
 
@@ -209,6 +212,7 @@ public final class ModuleRegistry {
 		m.register(new EzPots());
 		m.register(new NetherTravelModule());
 		THIRD_PERSON = m.register(new ThirdPersonCamera());
+		UTILS = m.register(new SnowballUtils());
 
 		// STORAGE
 		m.register(new StorageScreens.Screenshots());
@@ -230,7 +234,7 @@ public final class ModuleRegistry {
 		m.order(ModuleCategory.VISUALS, "glass_gui", "menu_3d", "fullbright", "zoom", "freelook", "snaplook", "hit_color", "crystal_glow");
 		m.order(ModuleCategory.WORLD, "waypoints", "render_distance", "entity_distance");
 		m.order(ModuleCategory.MISC, "chat_settings", "emotes", "nick_hider", "spotify", "lyrics", "discord_presence", "screenshot_utility", "notifications", "clock", "server_info", "session_timer");
-		m.order(ModuleCategory.QOL, "keystrokes", "ez_pots", "item_counter");
+		m.order(ModuleCategory.QOL, "keystrokes", "snowball_utils", "ez_pots", "item_counter");
 	}
 
 	private static <M extends Module> M advanced(M module) {

@@ -1,8 +1,6 @@
 package dev.snowballclient.client.mixin;
 
-//? if <26.1 {
-/*import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-*///?}
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.mojang.blaze3d.vertex.PoseStack;
 import dev.snowballclient.client.module.ModuleRegistry;
 import net.minecraft.client.renderer.GameRenderer;
@@ -23,6 +21,16 @@ public abstract class GameRendererMixin {
 	/*private void snowballclient$noHurtShake(PoseStack poseStack, float partialTicks, CallbackInfo ci) {
 	*///?}
 		if (ModuleRegistry.NO_HURT_SHAKE != null && ModuleRegistry.NO_HURT_SHAKE.cancelShake()) ci.cancel();
+	}
+
+	/** Snowball Utils' steady night vision: full strength to the end, without the last ten seconds' flicker. */
+	//? if >=26.1 {
+	@ModifyReturnValue(method = "nightVisionScale", at = @At("RETURN"))
+	//?} else {
+	/*@ModifyReturnValue(method = "getNightVisionScale", at = @At("RETURN"))
+	*///?}
+	private static float snowballclient$steadyNightVision(float scale) {
+		return ModuleRegistry.UTILS != null && ModuleRegistry.UTILS.steadyNightVision() ? 1.0F : scale;
 	}
 
 	//? if <26.1 {

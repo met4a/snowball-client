@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from 'node:crypto';
 import { createReadStream, existsSync } from 'node:fs';
-import { mkdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
 /** Writes via a temp file + rename so a crash never leaves a half-written JSON file. */
@@ -18,6 +18,22 @@ export async function writeFileAtomic(path: string, data: string | Uint8Array): 
 
 export async function writeJsonAtomic(path: string, value: unknown): Promise<void> {
   await writeFileAtomic(path, JSON.stringify(value, null, 2) + '\n');
+}
+
+/**
+ * Keeps a copy of a file that could not be read, beside it as `<name>.corrupt-<time>.json`, before
+ * defaults replace it: nothing the player had is lost, and the copy can go with a bug report. The
+ * game's own config files have done this for a long time. Returns the copy's path, or null when no
+ * copy could be made (the file is gone, say).
+ */
+export async function keepCorruptCopy(path: string, now: number = Date.now()): Promise<string | null> {
+  const copy = `${path.replace(/\.json$/i, '')}.corrupt-${now}.json`;
+  try {
+    await copyFile(path, copy);
+    return copy;
+  } catch {
+    return null;
+  }
 }
 
 export type JsonReadResult<T> =

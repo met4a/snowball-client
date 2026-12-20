@@ -7,6 +7,7 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Base64;
@@ -33,8 +34,10 @@ import java.util.regex.Pattern;
  *   <li><b>Linux</b>: MPRIS over D-Bus, the standard every Linux music player speaks.</li>
  * </ul>
  *
- * Play/pause and skip go the same way (on Windows as the keyboard's media keys). Everything runs on
- * a background thread; a missing Spotify, or a system that says no, simply shows nothing.
+ * Play/pause and skip go to Spotify itself: on Windows through the watcher, to Spotify's own media
+ * session (the keyboard's media keys only when there is no watcher or no session). Everything runs on
+ * a background thread. {@link #status()} says whether Spotify is closed, quiet, playing or paused, or
+ * why it can't be read.
  */
 public final class NowPlaying {
 	private static final Logger LOGGER = LogManager.getLogger("SnowballClient/Spotify");
@@ -45,33 +48,75 @@ public final class NowPlaying {
 	static final String SESSION_COVER = "session:";
 	/** A new reading this close to where the song was expected to be is jitter, not a seek. */
 	private static final long DRIFT_MS = 1_500;
+	/** A watcher that stops is started again after this, doubling each time up to {@link #BACKOFF_MAX_MS}. */
+	static final long BACKOFF_MIN_MS = 2_000;
+	static final long BACKOFF_MAX_MS = 60_000;
+	/** A watcher that stops this soon without saying anything counts as one that cannot run. */
+	static final long QUICK_DEATH_MS = 10_000;
+	/** After this many such stops in a row, the reader says Spotify can't be read (and keeps trying). */
+	static final int QUICK_DEATHS_TO_GIVE_UP = 3;
+	static final String POWERSHELL_PROBLEM = "PowerShell isn't working on this PC";
+	static final String MAC_PERMISSION_PROBLEM = "Allow Minecraft to control Spotify: System Settings, Privacy & Security, Automation";
+	static final String MAC_MISSING_PROBLEM = "osascript is missing";
+	static final String LINUX_MISSING_PROBLEM = "dbus-send isn't installed";
 
 	public enum Platform { WINDOWS, MAC, LINUX, OTHER }
 
 	public enum Action { PLAY_PAUSE, NEXT, PREVIOUS }
+
+	/** What the reader knows: Spotify closed, open with nothing playing, playing, paused, or unreadable. */
+	public enum Status { NOT_RUNNING, IDLE, PLAYING, PAUSED, UNAVAILABLE }
 
 	/** Runs a short command and returns what it printed; replaced in tests. */
 	interface Runner {
 		String run(List<String> command, long timeoutMs) throws Exception;
 	}
 
+	/** Starts the Windows watcher from its script; replaced in tests. */
+	interface Spawner {
+		Process start(String script) throws IOException;
+	}
+
+	/** macOS said this game may not control Spotify (AppleScript error -1743). */
+	static final class NotAllowed extends Exception {
+		NotAllowed() {
+			super("not allowed to control Spotify");
+		}
+	}
+
 	private static volatile NowPlaying instance;
 
 	private final Platform platform;
 	private final Runner runner;
+	private final Spawner spawner;
 	private final LongSupplier clock;
 	private final ExecutorService worker;
 	private final AlbumArt art = new AlbumArt();
 	private volatile Playback playback = Playback.NOTHING;
 	private volatile boolean appOpen;
+	private volatile boolean answered;
+	/** Why Spotify can't be read, in words for the player; null while it can. */
+	private volatile String problem;
 	private volatile long wantedUntil;
 	private volatile long nextPoll;
 	private volatile boolean busy;
-	private Process watcher;
+	private volatile Process watcher;
+	/** The last watcher a line came from: one that has spoken is working. */
+	private volatile Process heardFrom;
+	private long watcherStarted;
+	private long restartAt;
+	private long backoffMs = BACKOFF_MIN_MS;
+	private int quickDeaths;
+	private int watchersStarted;
 
 	NowPlaying(Platform platform, Runner runner, LongSupplier clock, ExecutorService worker) {
+		this(platform, runner, NowPlaying::spawnWatcher, clock, worker);
+	}
+
+	NowPlaying(Platform platform, Runner runner, Spawner spawner, LongSupplier clock, ExecutorService worker) {
 		this.platform = platform;
 		this.runner = runner;
+		this.spawner = spawner;
 		this.clock = clock;
 		this.worker = worker;
 	}
@@ -85,6 +130,24 @@ public final class NowPlaying {
 		});
 		instance = new NowPlaying(detect(), NowPlaying::runProcess, System::currentTimeMillis, worker);
 		return instance;
+	}
+
+	/**
+	 * A reader that always says the same thing, for the game tests and the benchmark: it starts no
+	 * process and asks no system. Never used in a normal game.
+	 */
+	public static NowPlaying startFixed(Playback playback, boolean appOpen, String problem) {
+		NowPlaying fixed = new NowPlaying(Platform.OTHER, (command, timeout) -> null, script -> {
+			throw new IOException("fixed reader");
+		}, System::currentTimeMillis, Executors.newSingleThreadExecutor());
+		fixed.playback = playback;
+		fixed.appOpen = appOpen;
+		fixed.problem = problem;
+		fixed.answered = true;
+		NowPlaying old = instance;
+		instance = fixed;
+		if (old != null) old.stop();
+		return fixed;
 	}
 
 	/** The running reader, or null before the client started it. */
@@ -117,6 +180,37 @@ public final class NowPlaying {
 		return art;
 	}
 
+	/** Whether the reader has had any answer yet; until then nothing is known, not even that Spotify is closed. */
+	public boolean answered() {
+		return answered || problem != null;
+	}
+
+	/** Why Spotify can't be read, in words for the player, or null while it can. */
+	public String problem() {
+		return problem;
+	}
+
+	public Status status() {
+		return status(problem, appOpen, playback);
+	}
+
+	static Status status(String problem, boolean appOpen, Playback playback) {
+		if (problem != null) return Status.UNAVAILABLE;
+		if (!appOpen) return Status.NOT_RUNNING;
+		if (!playback.hasTrack()) return Status.IDLE;
+		return playback.playing() ? Status.PLAYING : Status.PAUSED;
+	}
+
+	/** How many Windows watchers this reader has started, for tests. */
+	int watchersStarted() {
+		return watchersStarted;
+	}
+
+	/** Whether something has asked for the song recently enough to keep the reader going, for tests. */
+	boolean wanted() {
+		return clock.getAsLong() <= wantedUntil;
+	}
+
 	/** Call every client tick; {@code wanted} while something shows the song. */
 	public void tick(boolean wanted) {
 		long now = clock.getAsLong();
@@ -126,7 +220,14 @@ public final class NowPlaying {
 			return;
 		}
 		if (platform == Platform.WINDOWS) {
-			if (watcher == null) startWatcher();
+			Process running = watcher;
+			if (running != null && !running.isAlive()) watcherStopped(running, now);
+			else if (running != null && heardFrom == running && (quickDeaths > 0 || backoffMs != BACKOFF_MIN_MS)) {
+				// It speaks, so it works: the next stop starts again from a short wait.
+				quickDeaths = 0;
+				backoffMs = BACKOFF_MIN_MS;
+			}
+			if (watcher == null && now >= restartAt) startWatcher(now);
 			return;
 		}
 		if (platform == Platform.OTHER || busy || now < nextPoll) return;
@@ -142,6 +243,8 @@ public final class NowPlaying {
 	}
 
 	public void control(Action action) {
+		// On Windows the running watcher hands the command to Spotify's own session.
+		if (platform == Platform.WINDOWS && sendToWatcher(action)) return;
 		List<String> command = controlCommand(platform, action);
 		if (command.isEmpty()) return;
 		worker.execute(() -> {
@@ -152,6 +255,29 @@ public final class NowPlaying {
 				LOGGER.debug("Spotify {} failed: {}", action, e.toString());
 			}
 		});
+	}
+
+	/** The letter the watcher reads for each action. */
+	static char commandLetter(Action action) {
+		return switch (action) {
+			case PLAY_PAUSE -> 'P';
+			case NEXT -> 'N';
+			case PREVIOUS -> 'B';
+		};
+	}
+
+	private boolean sendToWatcher(Action action) {
+		Process running = watcher;
+		if (running == null || !running.isAlive()) return false;
+		try {
+			OutputStream in = running.getOutputStream();
+			in.write(new byte[]{(byte) commandLetter(action), '\n'});
+			in.flush();
+			return true;
+		} catch (IOException e) {
+			LOGGER.debug("Could not send {} to the Spotify watcher: {}", action, e.toString());
+			return false;
+		}
 	}
 
 	public void stop() {
@@ -171,14 +297,24 @@ public final class NowPlaying {
 				String status = runner.run(mpris("PlaybackStatus"), 3_000);
 				next = status == null || status.isBlank() ? null : parseMpris(runner.run(mpris("Metadata"), 3_000), status, runner.run(mpris("Position"), 3_000), now);
 			}
+			problem = null;
 			accept(next, now);
+		} catch (NotAllowed e) {
+			problem = MAC_PERMISSION_PROBLEM;
+			accept(null, now);
+		} catch (IOException e) {
+			// The program itself could not be started: it is missing, not Spotify.
+			problem = platform == Platform.MAC ? MAC_MISSING_PROBLEM : LINUX_MISSING_PROBLEM;
+			accept(null, now);
 		} catch (Exception e) {
-			// No Spotify, no osascript or no D-Bus session: there is simply nothing to show.
+			// No Spotify or no D-Bus session: there is simply nothing to show.
+			problem = null;
 			accept(null, now);
 		}
 	}
 
 	private void accept(Playback next, long now) {
+		answered = true;
 		appOpen = next != null;
 		if (next == null) {
 			playback = Playback.NOTHING;
@@ -189,36 +325,69 @@ public final class NowPlaying {
 		else if (!next.artUrl().isEmpty()) art.load(next.artUrl());
 	}
 
-	// ---- Windows: one watcher reads the window title ----
+	// ---- Windows: one watcher reads the media session and the window title ----
 
-	private void startWatcher() {
+	private static Process spawnWatcher(String script) throws IOException {
+		// Encoded, so the script's quotes reach PowerShell untouched by Windows' argument parsing.
+		String encoded = Base64.getEncoder().encodeToString(script.getBytes(StandardCharsets.UTF_16LE));
+		return new ProcessBuilder("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-EncodedCommand", encoded)
+				.redirectErrorStream(true)
+				.start();
+	}
+
+	private void startWatcher(long now) {
 		String script = WATCHER.replace("GAME_PID", Long.toString(ProcessHandle.current().pid()));
+		watcherStarted = now;
+		watchersStarted++;
 		try {
-			// Encoded, so the script's quotes reach PowerShell untouched by Windows' argument parsing.
-			String encoded = Base64.getEncoder().encodeToString(script.getBytes(StandardCharsets.UTF_16LE));
-			Process process = new ProcessBuilder("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-EncodedCommand", encoded)
-					.redirectErrorStream(true)
-					.start();
+			Process process = spawner.start(script);
 			watcher = process;
 			Thread reader = new Thread(() -> readWatcher(process), "snowball-spotify-watch");
 			reader.setDaemon(true);
 			reader.start();
 		} catch (IOException e) {
 			LOGGER.debug("Could not watch Spotify: {}", e.toString());
-			wantedUntil = 0;
+			problem = POWERSHELL_PROBLEM;
+			waitBeforeRestart(now);
 		}
 	}
 
 	/**
+	 * The watcher ended without being asked to. It is started again after a wait that doubles each
+	 * time; one that keeps ending at once without a word means PowerShell can't run here, which the
+	 * player is told (the reader still tries now and then, in case that changes).
+	 */
+	private void watcherStopped(Process dead, long now) {
+		watcher = null;
+		boolean quick = heardFrom != dead && now - watcherStarted < QUICK_DEATH_MS;
+		quickDeaths = quick ? quickDeaths + 1 : 0;
+		if (quickDeaths >= QUICK_DEATHS_TO_GIVE_UP) problem = POWERSHELL_PROBLEM;
+		LOGGER.debug("The Spotify watcher stopped (exit {}); trying again in {} ms", dead.exitValue(), backoffMs);
+		waitBeforeRestart(now);
+	}
+
+	private void waitBeforeRestart(long now) {
+		restartAt = now + backoffMs;
+		backoffMs = Math.min(BACKOFF_MAX_MS, backoffMs * 2);
+	}
+
+	/**
 	 * Prints what Spotify is playing every second, in UTF-8 so every song name survives, and ends by
-	 * itself when the game is gone. From the media session: "S:" playing, length, position, song,
-	 * artist, album (tab-separated), then "C:" song, artist, album and the cover in base64 once per
-	 * song (empty when it has none). Without a session: "T:" and the window title, or "N:".
+	 * itself when the game is gone (its process ends, or it closes the watcher's input). From the
+	 * media session: "S:" playing, length, position, song, artist, album (tab-separated), then "C:"
+	 * song, artist, album and the cover in base64 once per song (empty when it has none). Without a
+	 * session: "T:" and the window title, or "N:".
+	 * It reads commands on its input without waiting for them (P play/pause, N next, B previous) and
+	 * hands them to Spotify's own session, so another app playing music is never paused instead; the
+	 * keyboard's media keys are the fallback. It looks for a command every 100 ms.
 	 * PowerShell names ignore case, so the WinRT types are $TM, $TP... and never clash with $p, $r...
 	 * Windows PowerShell cannot see the cover stream's own methods; reflection reaches them.
 	 */
 	static final String WATCHER = String.join("\n",
 			"[Console]::OutputEncoding=[Text.Encoding]::UTF8",
+			"$in=New-Object IO.StreamReader([Console]::OpenStandardInput())",
+			"$cmd=$in.ReadLineAsync()",
+			"$sh=$null",
 			"$g=$null",
 			"try{Add-Type -AssemblyName System.Runtime.WindowsRuntime",
 			"$m=[System.WindowsRuntimeSystemExtensions].GetMethods()|?{$_.Name -eq 'AsTask' -and $_.GetParameters().Count -eq 1 -and $_.GetParameters()[0].ParameterType.Name -eq 'IAsyncOperation`1'}|select -First 1",
@@ -230,6 +399,10 @@ public final class NowPlaying {
 			"$TA=[System.IO.WindowsRuntimeStreamExtensions].GetMethod('AsStreamForRead',[type[]]@($TI))",
 			"$g=W ($TM::RequestAsync()) $TM}catch{$g=$null}",
 			"function C($v){([string]$v) -replace \"[`t`r`n]\",' '}",
+			"function K($c){$ok=$false",
+			"if($g){try{$q=$g.GetSessions()|?{$_.SourceAppUserModelId -like '*Spotify*'}|select -First 1",
+			"if($q){$o=switch($c){'P'{$q.TryTogglePlayPauseAsync()}'N'{$q.TrySkipNextAsync()}'B'{$q.TrySkipPreviousAsync()}};if($o){[void](W $o ([bool]));$ok=$true}}}catch{$ok=$false}}",
+			"if(-not $ok){$v=switch($c){'P'{179}'N'{176}'B'{177}};if($v){if(-not $sh){$sh=New-Object -ComObject WScript.Shell};$sh.SendKeys([string][char]$v)}}}",
 			"$last=$null",
 			"while($true){",
 			"if(-not (Get-Process -Id GAME_PID -ErrorAction SilentlyContinue)){exit}",
@@ -248,12 +421,20 @@ public final class NowPlaying {
 			"}else{$last=$null",
 			"$w=(Get-Process Spotify -ErrorAction SilentlyContinue|?{$_.MainWindowTitle}|select -First 1).MainWindowTitle",
 			"if($w){[Console]::Out.WriteLine('T:'+$w)}else{[Console]::Out.WriteLine('N:')}}",
-			"[Console]::Out.Flush();Start-Sleep -Milliseconds 1000}");
+			"[Console]::Out.Flush()",
+			"for($i=0;$i -lt 10 -and -not $cmd.IsCompleted;$i++){Start-Sleep -Milliseconds 100}",
+			"if($cmd.IsCompleted){$c=$cmd.Result;if($c -eq $null){exit};K $c.Trim();$cmd=$in.ReadLineAsync()}}");
 
 	private void readWatcher(Process process) {
 		try (BufferedReader in = new BufferedReader(new InputStreamReader(process.getInputStream(), StandardCharsets.UTF_8))) {
 			String line;
 			while ((line = in.readLine()) != null) {
+				// A watcher that was stopped (or replaced) may still have lines buffered; they are old news.
+				if (process != watcher) break;
+				if (heardFrom != process) {
+					heardFrom = process;
+					problem = null;
+				}
 				long now = clock.getAsLong();
 				if (line.startsWith("N:")) accept(null, now);
 				else if (line.startsWith("T:")) accept(fromWindowTitle(line.substring(2).trim(), playback, now), now);
@@ -283,7 +464,14 @@ public final class NowPlaying {
 	private void stopWatcher() {
 		Process held = watcher;
 		watcher = null;
-		if (held != null) held.destroy();
+		if (held == null) return;
+		try {
+			// Closing its input ends the script by itself; destroy makes sure.
+			held.getOutputStream().close();
+		} catch (IOException ignored) {
+			// It is ending anyway.
+		}
+		held.destroy();
 	}
 
 	// ---- reading the answers (static, so they can be tested) ----
@@ -447,16 +635,24 @@ public final class NowPlaying {
 	}
 
 	private static String runProcess(List<String> command, long timeoutMs) throws Exception {
-		Process process = new ProcessBuilder(command).redirectError(ProcessBuilder.Redirect.DISCARD).start();
-		try (InputStream out = process.getInputStream()) {
+		Process process = new ProcessBuilder(command).start();
+		try (InputStream out = process.getInputStream(); InputStream err = process.getErrorStream()) {
 			process.getOutputStream().close();
-			// The answers are a few lines long, well inside what the pipe holds while we wait.
+			// The answers (and errors) are a few lines long, well inside what the pipes hold while we wait.
 			if (!process.waitFor(timeoutMs, TimeUnit.MILLISECONDS)) {
 				process.destroyForcibly();
 				return null;
 			}
-			if (process.exitValue() != 0) return null;
+			if (process.exitValue() != 0) {
+				if (refusedAutomation(new String(err.readAllBytes(), StandardCharsets.UTF_8))) throw new NotAllowed();
+				return null;
+			}
 			return new String(out.readAllBytes(), StandardCharsets.UTF_8);
 		}
+	}
+
+	/** osascript's error when macOS has not let this program control Spotify: "Not authorized to send Apple events" (-1743). */
+	static boolean refusedAutomation(String stderr) {
+		return stderr != null && (stderr.contains("-1743") || stderr.contains("Not authorized to send Apple events"));
 	}
 }

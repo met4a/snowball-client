@@ -8,7 +8,7 @@ import { fabricApiFor, usesLegacyFabric } from '../minecraft/fabricFamily.js';
 import { sha1File } from '../util/fsutil.js';
 import { assertModChangeAllowed } from '../snowball/protection.js';
 import { safeJoin, sanitizeFileName } from '../util/paths.js';
-import { readModMetadata, type ModInfo, type ModManager } from './ModManager.js';
+import { BACKUP_SUFFIX, readModMetadata, STAGED_SUFFIX, type ModInfo, type ModManager } from './ModManager.js';
 import { compareVersions } from './versionRange.js';
 
 const log = getLogger('modrinth');
@@ -88,6 +88,8 @@ export interface InstalledProject {
   versionId: string;
   versionNumber: string;
   datePublished: string;
+  /** The release channel of the installed version: release, beta or alpha. */
+  versionType: string;
 }
 
 export interface ModUpdate {
@@ -213,7 +215,7 @@ export class ModrinthService {
     const loaders = modrinthLoaders(target.loader, target.minecraftVersion);
     const { installed } = await this.scan(target.gameDir);
     if (!loaders.length || !installed.length) return [];
-    const latest = await this.latestVersions(installed.map((i) => i.sha1), target.minecraftVersion, loaders);
+    const latest = await this.latestVersions(installed, target.minecraftVersion, loaders);
     const updates: ModUpdate[] = [];
     for (const item of installed) {
       const next = latest[item.sha1];
@@ -230,7 +232,7 @@ export class ModrinthService {
       const item = (await this.scan(target.gameDir)).installed.find((i) => i.fileName === fileName);
       if (!item) throw new ModInstallError(`${fileName} is not a Modrinth mod, so it cannot be updated here.`);
       await assertModChangeAllowed(this.mods.modsDir(target.gameDir), fileName, 'replace');
-      const next = (await this.latestVersions([item.sha1], target.minecraftVersion, loaders))[item.sha1];
+      const next = (await this.latestVersions([item], target.minecraftVersion, loaders))[item.sha1];
       if (!isNewerCompatible(next, item, target.minecraftVersion, loaders)) throw new ModInstallError(`${fileName} is already up to date.`);
       const file = primaryFile(next)!;
       const modsDir = this.mods.modsDir(target.gameDir);
@@ -239,9 +241,20 @@ export class ModrinthService {
       if (newFile !== fileName && (existsSync(safeJoin(modsDir, jarName)) || existsSync(safeJoin(modsDir, `${jarName}.disabled`)))) {
         throw new ModInstallError(`Cannot update: ${jarName} already exists in this instance.`);
       }
-      await this.http.downloadAll([{ url: file.url, dest: safeJoin(modsDir, `${jarName}.part-update`), sha1: file.hashes.sha1, size: file.size, label: jarName }], signal);
-      await rm(safeJoin(modsDir, fileName));
-      await rename(safeJoin(modsDir, `${jarName}.part-update`), safeJoin(modsDir, newFile));
+      const staged = safeJoin(modsDir, `${jarName}${STAGED_SUFFIX}`);
+      const backup = safeJoin(modsDir, `${fileName}${BACKUP_SUFFIX}`);
+      await this.http.downloadAll([{ url: file.url, dest: staged, sha1: file.hashes.sha1, size: file.size, label: jarName }], signal);
+      // The old version is set aside, not deleted, until the new one is in place: a failure (or the
+      // launcher stopping) in between can always go back to it (see ModManager.recoverInterrupted).
+      await rename(safeJoin(modsDir, fileName), backup);
+      try {
+        await rename(staged, safeJoin(modsDir, newFile));
+      } catch (err) {
+        await rename(backup, safeJoin(modsDir, fileName)).catch(() => undefined);
+        await rm(staged, { force: true });
+        throw new ModInstallError(`Could not put the new version of ${fileName} in place (${(err as Error).message}), so the old one was kept.`);
+      }
+      await rm(backup, { force: true });
       log.info(`Updated ${fileName} to ${newFile}`);
       return { oldFile: fileName, newFile, version: next.version_number };
     });
@@ -349,7 +362,14 @@ export class ModrinthService {
       }
       tasks.push({ url: file.url, dest, sha1: file.hashes.sha1, size: file.size, label: entry.title, root: entry.root });
     }
-    await this.http.downloadAll(tasks.map(({ root: _root, ...task }) => task), signal);
+    try {
+      await this.http.downloadAll(tasks.map(({ root: _root, ...task }) => task), signal);
+    } catch (err) {
+      // A mod without its dependencies (or the other way round) is worse than nothing: every file this
+      // install added is taken out again, so the instance is as it was.
+      for (const task of tasks) await rm(task.dest, { force: true });
+      throw err;
+    }
 
     // Last line of defence against duplicates: a jar whose mod id is already present is removed again.
     const added: string[] = [];
@@ -403,9 +423,23 @@ export class ModrinthService {
     return known;
   }
 
-  private async latestVersions(hashes: string[], mc: string, loaders: string[]): Promise<Record<string, ModrinthVersion>> {
-    const result = await this.http.postJson<Record<string, ModrinthVersion>>(`${API}/version_files/update`, { hashes, algorithm: 'sha1', loaders, game_versions: [mc] });
-    return result && typeof result === 'object' ? result : {};
+  /**
+   * The newest version of each installed mod. A mod installed as a release is only offered releases:
+   * a mod's newest build can be a beta that refuses mods its release accepts (Sodium 0.9.4-beta.1
+   * refused Iris 1.11.4 on 26.2). A mod already on a beta or alpha is offered any newer build.
+   */
+  private async latestVersions(items: InstalledProject[], mc: string, loaders: string[]): Promise<Record<string, ModrinthVersion>> {
+    const ask = async (group: InstalledProject[], versionTypes?: string[]): Promise<Record<string, ModrinthVersion>> => {
+      if (!group.length) return {};
+      const body = { hashes: group.map((i) => i.sha1), algorithm: 'sha1', loaders, game_versions: [mc], ...(versionTypes ? { version_types: versionTypes } : {}) };
+      const result = await this.http.postJson<Record<string, ModrinthVersion>>(`${API}/version_files/update`, body);
+      return result && typeof result === 'object' ? result : {};
+    };
+    const [releases, others] = await Promise.all([
+      ask(items.filter((i) => i.versionType === 'release'), ['release']),
+      ask(items.filter((i) => i.versionType !== 'release')),
+    ]);
+    return { ...releases, ...others };
   }
 
   private async scan(gameDir: string): Promise<{ files: ModInfo[]; installed: InstalledProject[] }> {
@@ -418,7 +452,7 @@ export class ModrinthService {
     for (const [sha1, f] of byHash) {
       const v = found && typeof found === 'object' ? found[sha1] : undefined;
       if (!v?.project_id) continue;
-      installed.push({ fileName: f.fileName, enabled: f.enabled, sha1, projectId: v.project_id, versionId: v.id, versionNumber: v.version_number, datePublished: v.date_published });
+      installed.push({ fileName: f.fileName, enabled: f.enabled, sha1, projectId: v.project_id, versionId: v.id, versionNumber: v.version_number, datePublished: v.date_published, versionType: typeof v.version_type === 'string' ? v.version_type : 'release' });
     }
     return { files, installed };
   }

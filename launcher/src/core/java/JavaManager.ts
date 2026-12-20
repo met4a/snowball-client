@@ -166,9 +166,14 @@ export class JavaManager {
   async candidatePaths(): Promise<Array<{ path: string; source: JavaInstallation['source'] }>> {
     const exe = JavaManager.executableName();
     const found = new Map<string, JavaInstallation['source']>();
+    // Windows and macOS file names ignore case: C:\Program Files\... and c:\program files\... are one Java.
+    const seen = new Set<string>();
     const add = (p: string, source: JavaInstallation['source']) => {
       const full = resolve(p);
-      if (existsSync(full) && !found.has(full.toLowerCase())) found.set(full, source);
+      const key = platform() === 'linux' ? full : full.toLowerCase();
+      if (seen.has(key) || !existsSync(full)) return;
+      seen.add(key);
+      found.set(full, source);
     };
 
     for (const home of await this.childDirs(this.runtimesDir)) {
