@@ -155,3 +155,20 @@ tasks.matching { it.name == "runClientBench" }.configureEach {
     project.findProperty("benchWarmup")?.let { exec.systemProperty("snowball.bench.warmup", it.toString()) }
     project.findProperty("benchCapture")?.let { exec.systemProperty("snowball.bench.capture", it.toString()) }
 }
+
+// The scene benchmark (docs/overhaul/01-benchmark.md): another development-only mod in its own source
+// set. Built to its own jar, so tools/perf/scene_bench.py can start the real release jar with it, the
+// way the launcher does. Uses 26.2's GPU timestamps, so it exists for 26.2 only.
+//   ./gradlew :26.2:sceneBenchJar
+if (sc.current.parsed >= "26.2") {
+    val sceneBenchSourceSet: SourceSet = sourceSets.create("scenebench") {
+        compileClasspath += sourceSets["main"].compileClasspath + sourceSets["main"].output
+    }
+    tasks.register<Jar>("sceneBenchJar") {
+        group = "verification"
+        description = "Builds the development-only scene benchmark into build/scenebench/"
+        from(sceneBenchSourceSet.output)
+        archiveBaseName = "snowball-scenebench"
+        destinationDirectory = rootProject.layout.buildDirectory.dir("scenebench")
+    }
+}

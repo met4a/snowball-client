@@ -1,0 +1,1010 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "DObWGuFb",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.161.2+26.2",
+  "version_number": "0.161.2+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-13T12:01:50.283025Z",
+  "downloads": 296088,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "5yIe08PL",
+    "hashes": {
+     "sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271",
+     "sha1": "8f9e9b7263127296ff1c607b3944138599ce9919"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar",
+    "filename": "fabric-api-0.161.2+26.2.jar",
+    "primary": true,
+    "size": 2574552,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "cSTVVyPF",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.161.1+26.2",
+  "version_number": "0.161.1+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-04T15:30:39.406530Z",
+  "downloads": 447352,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "FFb8BTFu",
+    "hashes": {
+     "sha1": "e9103a5da4ab3848d7b881c19b42ef6750cc6679",
+     "sha512": "621b358bee5b9ffd09d70f8a540d78a2383bd3accff0345b1adb9596ea6364fd55aa420ee7624375b2904423e0bcca71c7e5f5776c29fcc1bf8a7a0495b55444"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/cSTVVyPF/fabric-api-0.161.1%2B26.2.jar",
+    "filename": "fabric-api-0.161.1+26.2.jar",
+    "primary": true,
+    "size": 2574576,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "aBAd8A8F",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.7+1.21.11",
+  "version_number": "0.141.7+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-12-04T14:35:28.626031Z",
+  "downloads": 1338461,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "fXYhaNo6",
+    "hashes": {
+     "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487",
+     "sha1": "e5805026aba354802b6117cc69ec483650909a73"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.7+1.21.11.jar",
+    "primary": true,
+    "size": 2426111,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "ewUK83HI",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.161.0+26.2",
+  "version_number": "0.161.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-09-18T17:31:39.163063Z",
+  "downloads": 4153819,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "2kO5wd2o",
+    "hashes": {
+     "sha512": "2502fa5ade78e9a120b3747bc1a9a2167d6671743bea45bf115d3174c94121aeda87c549446d1a604a9c11fb828de17a551e3514ce42f3e93069dd14bdaee55b",
+     "sha1": "332da34ebb72171e603a0c538de17f4c54ea9e29"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar",
+    "filename": "fabric-api-0.161.0+26.2.jar",
+    "primary": true,
+    "size": 2566123,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "UWwhUX3k",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.160.0+26.2",
+  "version_number": "0.160.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-09-07T17:48:36.708374Z",
+  "downloads": 2014579,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "QSvoxmrf",
+    "hashes": {
+     "sha1": "58e82722dee4a78235c4b5c06100ae433973f62e",
+     "sha512": "1a08b68b2c2c90f6005ef441ab71b65f464be964005b9c0d18e6fc6c5ec53fe346e7dd76189c4f09ade59ef9bc3b836376a2cc71d4ce6e9be47122477d1bbd1e"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UWwhUX3k/fabric-api-0.160.0%2B26.2.jar",
+    "filename": "fabric-api-0.160.0+26.2.jar",
+    "primary": true,
+    "size": 2542898,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "BgeCGgGZ",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.159.0+26.2",
+  "version_number": "0.159.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-09-01T10:56:26.366968Z",
+  "downloads": 1563352,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "4HycCDjY",
+    "hashes": {
+     "sha512": "4d5d9c3daafe19be187f638f2d6de3db26420b8720ef5a266cfa81f79d9019cab8c86e6d47478bbb0b0ee0b8f769204b72c843caa2e4aabd94adc41f3dafb518",
+     "sha1": "5307b87f8336f27e8f963263ac514f4bc6175d90"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/BgeCGgGZ/fabric-api-0.159.0%2B26.2.jar",
+    "filename": "fabric-api-0.159.0+26.2.jar",
+    "primary": true,
+    "size": 2535793,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "NqwNSxwA",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.158.0+26.2",
+  "version_number": "0.158.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-08-18T13:18:16.055261Z",
+  "downloads": 2936434,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "5sRv8UND",
+    "hashes": {
+     "sha512": "4c2c1ebe74ffd54875a01ff371b53ba3d8674ac98d561f7dae02a96d3d37fbdbc5f5abc6e820f73b6154d6f873ddd05a442b0998ed2d456863dc0ad972e040a6",
+     "sha1": "7d0fb560579d28b933bdbc36b47449efe78d3bda"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/NqwNSxwA/fabric-api-0.158.0%2B26.2.jar",
+    "filename": "fabric-api-0.158.0+26.2.jar",
+    "primary": true,
+    "size": 2535765,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "vmQp7ixA",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.157.0+26.2",
+  "version_number": "0.157.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-08-10T12:56:05.057944Z",
+  "downloads": 2289336,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8zZxBVOq",
+    "hashes": {
+     "sha512": "4ebec489f2b2ce621ebebb2d1b7e9714b6fd288ebdb4e287d767cde57612cf1d3d1d4f51daf7e7ec9541fa146df6bde4978ab98a29637ced6d9bc2f3c4217650",
+     "sha1": "0deb9d110def35ebcaf5f15a9e6c8b8e85685319"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/vmQp7ixA/fabric-api-0.157.0%2B26.2.jar",
+    "filename": "fabric-api-0.157.0+26.2.jar",
+    "primary": true,
+    "size": 2533297,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "3gT0I5vt",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.156.0+26.2",
+  "version_number": "0.156.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-28T09:57:10.795527Z",
+  "downloads": 2914551,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Puxumf7F",
+    "hashes": {
+     "sha1": "d96e0d9ef8ea3604fac4ca7495d7c6148f3ac816",
+     "sha512": "5bbc436d07f836cd90b88287e2ef27f1cd67e26185b2cd4a62cb2ae850eb74e5edbbc7ba7772e92ea91ebf35b263f8815421e3d5e7d2836cb28993ba1d534816"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/3gT0I5vt/fabric-api-0.156.0%2B26.2.jar",
+    "filename": "fabric-api-0.156.0+26.2.jar",
+    "primary": true,
+    "size": 2531175,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "6qAuTtLR",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.6+1.21.11",
+  "version_number": "0.141.6+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-28T08:48:35.091772Z",
+  "downloads": 11314767,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "GiXTTEvo",
+    "hashes": {
+     "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+     "sha512": "852d3682c4f353fd0ca86546af8578513e8bcf628377fa9d49c556bc59c5024c69ab56c92fc6dfba11fed19e4316a3f5636e7e07fd3d96f7043b531aef59b637"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.6+1.21.11.jar",
+    "primary": true,
+    "size": 2426039,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "lVXlbH4w",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.155.2+26.2",
+  "version_number": "0.155.2+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-17T08:49:22.848130Z",
+  "downloads": 2317433,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wzYXJgyz",
+    "hashes": {
+     "sha1": "a2bf116a5beeb27245c1a36985aa05d729f78926",
+     "sha512": "cc56984378a27c5bcd56374d6ffbb27a45c6bf3355add2ac6be9817ccac5854362249bf9d0147eb271a70fda2716129204e240d53c9aa876a2a7861f4c7f880f"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/lVXlbH4w/fabric-api-0.155.2%2B26.2.jar",
+    "filename": "fabric-api-0.155.2+26.2.jar",
+    "primary": true,
+    "size": 2530080,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "KsF7R7m6",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.155.0+26.2",
+  "version_number": "0.155.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-16T10:54:41.973094Z",
+  "downloads": 244764,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "6rQeXbbx",
+    "hashes": {
+     "sha1": "e028647e89a8ba5956ce6186d92a096bd7a8d831",
+     "sha512": "cd2dfa120313093283e444e817f15c22d87f9f3c494bcc1d34b6ec88862991f3e3fc8c64d5e2a918c02919d2c8b2ae4d87acb6f0f3677f9505878f5c5a6c4deb"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/KsF7R7m6/fabric-api-0.155.0%2B26.2.jar",
+    "filename": "fabric-api-0.155.0+26.2.jar",
+    "primary": true,
+    "size": 2530040,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "zGF3drOQ",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.5+1.21.11",
+  "version_number": "0.141.5+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-16T10:33:08.605197Z",
+  "downloads": 1629436,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "I2nMzwOl",
+    "hashes": {
+     "sha1": "f56956fc14c6e1af380e80fce7e9cfd4db050eef",
+     "sha512": "66f9ac506a269fbd3738dd22a21ca8995d3a56b97ee1514392ab8058abb6187851a5ac51dbffd71744ba0c904dfea65497593b5e357f30ac266c01f4b9b323ee"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/zGF3drOQ/fabric-api-0.141.5%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.5+1.21.11.jar",
+    "primary": true,
+    "size": 2425434,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "Kr4WG5mG",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.154.2+26.2",
+  "version_number": "0.154.2+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-07T08:37:40.454426Z",
+  "downloads": 2346111,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "7dwURp8v",
+    "hashes": {
+     "sha512": "7cedad862e8105a7de8db090c0707c25a14a9472654090861dcf490f834862c3212723e762f6f797a0e4683104f4b3a20d3692fb29d7b5c0af437613283d34db",
+     "sha1": "3b877ba08c963948290098cb4ab718046b011987"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Kr4WG5mG/fabric-api-0.154.2%2B26.2.jar",
+    "filename": "fabric-api-0.154.2+26.2.jar",
+    "primary": true,
+    "size": 2523877,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "j4lVW85G",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.154.1+26.2",
+  "version_number": "0.154.1+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-06T12:27:27.083911Z",
+  "downloads": 139563,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "aS8fdvo6",
+    "hashes": {
+     "sha512": "be32120c864a691f28ba27640e959dcb4310cd48b96519e4dc26e4b939ad6a5225e0d09ff3f885401002fd907b13a18af032bdc6e2832e95538265b6384e3f7c",
+     "sha1": "f80ca47e31bce52f2d85b0b748e0866022db23a9"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/j4lVW85G/fabric-api-0.154.1%2B26.2.jar",
+    "filename": "fabric-api-0.154.1+26.2.jar",
+    "primary": true,
+    "size": 2523917,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "Cpy2Px2f",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.154.0+26.2",
+  "version_number": "0.154.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-01T13:05:40.801651Z",
+  "downloads": 730973,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "QQRM6TAe",
+    "hashes": {
+     "sha512": "fcdb09692eec3047a9091d942dae08c234fd2c4577d94bfb4f9f5309a5201ff3b247b4f27eeaf3f6bab71a34e5ca82753b3dbf6deeb86ac45fe5429e74892dcf",
+     "sha1": "e4a65911c12c77648a3250c5f66014db20268e15"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Cpy2Px2f/fabric-api-0.154.0%2B26.2.jar",
+    "filename": "fabric-api-0.154.0+26.2.jar",
+    "primary": true,
+    "size": 2523694,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "M8Kbv865",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.153.0+26.2",
+  "version_number": "0.153.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-22T17:35:52.796918Z",
+  "downloads": 1518797,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "XyjcjWQf",
+    "hashes": {
+     "sha1": "1d22675ae6ebc304f7f808ca842b11db85ca9a90",
+     "sha512": "27f3cb9dd81ab5371a38f9bf01c4504f197def7fadc6443c0ed4bd6c7a129bbac433179e5033e47aad00aafc9dc99f52edf3ab6232e1fb8aafd11a555893385c"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/M8Kbv865/fabric-api-0.153.0%2B26.2.jar",
+    "filename": "fabric-api-0.153.0+26.2.jar",
+    "primary": true,
+    "size": 2513721,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "vodPC30d",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.152.2+26.2",
+  "version_number": "0.152.2+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-18T14:57:44.905284Z",
+  "downloads": 914532,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "U6Wivd2U",
+    "hashes": {
+     "sha1": "484396ad53550c267dfe577332e6a56a9cbe9612",
+     "sha512": "9a2619168ee55e5ba0473efcd9c765b668ffa0e3a0cd858e877fff42fe68f9644c9ec3222c73e5734c59fc2cbb0ea01f3ba976ca7a2f009872c9c0885da4a713"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/vodPC30d/fabric-api-0.152.2%2B26.2.jar",
+    "filename": "fabric-api-0.152.2+26.2.jar",
+    "primary": true,
+    "size": 2501396,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "3kB7XVBv",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[26.2] Fabric API 0.152.1+26.2",
+  "version_number": "0.152.1+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-15T09:50:19.414093Z",
+  "downloads": 1396694,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Xaez8VBh",
+    "hashes": {
+     "sha1": "8c5317d4ba22dcc5def1c691c346595769ba3304",
+     "sha512": "8dcbcabcb71443e57bf5b7da4c2b4fb0e3b98cd576146db989cb6886484b2422c802624082215e23e10e8e67441cd894744aa68d4d9b68ea1bd182afb15dd22b"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/3kB7XVBv/fabric-api-0.152.1%2B26.2.jar",
+    "filename": "fabric-api-0.152.1+26.2.jar",
+    "primary": true,
+    "size": 2501570,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "5zJNhXV2",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.4+1.21.11",
+  "version_number": "0.141.4+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-05-11T12:31:47.864964Z",
+  "downloads": 7635264,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "eKLa41p0",
+    "hashes": {
+     "sha512": "c092d48c6453bec3264f80f6a35bb334aba3112b5cd6c0e0b2676ce4d81e702cb1e522337f3a732348e757cc2226da3c601a314ae8766334f16af71a13bcc98d",
+     "sha1": "13d3885dfec40313e2b3bf9ee639353272b9b48a"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5zJNhXV2/fabric-api-0.141.4%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.4+1.21.11.jar",
+    "primary": true,
+    "size": 2413332,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "i5tSkVBH",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.3+1.21.11",
+  "version_number": "0.141.3+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-02-03T09:28:26.495569Z",
+  "downloads": 13305900,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "9ZqmtMSv",
+    "hashes": {
+     "sha1": "50de67eb221f0b38216da8668b09ca311327040e",
+     "sha512": "c20c017e23d6d2774690d0dd774cec84c16bfac5461da2d9345a1cd95eee495b1954333c421e3d1c66186284d24a433f6b0cced8021f62e0bfa617d2384d0471"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/i5tSkVBH/fabric-api-0.141.3%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.3+1.21.11.jar",
+    "primary": true,
+    "size": 2412693,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "L34yYPTD",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.2+1.21.11",
+  "version_number": "0.141.2+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-23T22:57:35.389709Z",
+  "downloads": 1909221,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "B24mzjGB",
+    "hashes": {
+     "sha1": "24e3ebda918036771748ce6a965e5948e1fd4def",
+     "sha512": "3c1e7991ae72304a997bdbecc34a4bc742d4601349f000a7d9816b376a2e341c700f519cebb224f565d9b79d9c9492e1d7f918ec3f86e4f363e15df0c07f4b7e"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/L34yYPTD/fabric-api-0.141.2%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.2+1.21.11.jar",
+    "primary": true,
+    "size": 2412410,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "DdVHbeR1",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.1+1.21.11",
+  "version_number": "0.141.1+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-05T20:21:10.097062Z",
+  "downloads": 2820418,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "l3BcZ9mu",
+    "hashes": {
+     "sha512": "185b45dcbe22923039dfc998c90d6c7196610cf442c284ba3fbc7ee26116b8a20367bf931024fba66bba07bc4378fcbb8b9142c1b1c14ba4200d50a5aba0332f",
+     "sha1": "7f51d854b55c8b29fb4dc0d666e550015c742b69"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DdVHbeR1/fabric-api-0.141.1%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.1+1.21.11.jar",
+    "primary": true,
+    "size": 2412038,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "rvdQiyMk",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.141.0+1.21.11",
+  "version_number": "0.141.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-05T14:07:04.850770Z",
+  "downloads": 58808,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "YucYcGuu",
+    "hashes": {
+     "sha512": "5b39a72d5fd229487149c486ab001886b3275cd942c47eeefc53cbe6f615a6d7547f9437536c5284fd6ef9ed1a190ce698d0243937f99f006329a1a4af7665a1",
+     "sha1": "5103ff92ff158129778a2329d4b265580c7ef789"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/rvdQiyMk/fabric-api-0.141.0%2B1.21.11.jar",
+    "filename": "fabric-api-0.141.0+1.21.11.jar",
+    "primary": true,
+    "size": 2411995,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "gB6TkYEJ",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.140.2+1.21.11",
+  "version_number": "0.140.2+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-21T15:59:15.390281Z",
+  "downloads": 2263756,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "oBD4cFci",
+    "hashes": {
+     "sha1": "c115a7e4442bb6f54cb316efa28fb7d41d2e103c",
+     "sha512": "af4465797d80401021a6aefc8c547200e7c0f8cae134299bf3fafbc310fa81f055246b0614fc0e037538f4a844e55aad30abfa3c67460422853dfc426f086d00"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/gB6TkYEJ/fabric-api-0.140.2%2B1.21.11.jar",
+    "filename": "fabric-api-0.140.2+1.21.11.jar",
+    "primary": true,
+    "size": 2388137,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "5oK85X7C",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.140.0+1.21.11",
+  "version_number": "0.140.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-17T10:39:42.939918Z",
+  "downloads": 5115970,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "RZO2jPdy",
+    "hashes": {
+     "sha1": "2d5e292f9673d588706e2c79cc4e3e75b21f35d1",
+     "sha512": "f33d3aa6d4da877975eb0f814f9ac8c02f9641e0192402445912ddab43269efcc685ef14d59fd8ee53deb9b6ff4521442e06e1de1fd1284b426711404db5350b"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5oK85X7C/fabric-api-0.140.0%2B1.21.11.jar",
+    "filename": "fabric-api-0.140.0+1.21.11.jar",
+    "primary": true,
+    "size": 2387975,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "KhCFoeip",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.139.5+1.21.11",
+  "version_number": "0.139.5+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-11T18:35:01.454136Z",
+  "downloads": 850490,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "aPAc4Zmc",
+    "hashes": {
+     "sha1": "f69874167e636008887a1c1c4de3afdf1e7f5ddf",
+     "sha512": "852c9e76175b2d51cea191bfcc0005b824de433f1a6de01d672b9e82ca1cab8478b180670bc6c4811744ef4abec8bd2ff3ab0f9c1aa5644713d06f3fbcc278f0"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/KhCFoeip/fabric-api-0.139.5%2B1.21.11.jar",
+    "filename": "fabric-api-0.139.5+1.21.11.jar",
+    "primary": true,
+    "size": 2123526,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "RDb9rvBm",
+  "project_id": "P7dR8mSH",
+  "author_id": "JZA4dW8o",
+  "featured": false,
+  "name": "[1.21.11] Fabric API 0.139.4+1.21.11",
+  "version_number": "0.139.4+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-01T22:36:56.911577Z",
+  "downloads": 980268,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "82ZKwvaJ",
+    "hashes": {
+     "sha512": "871f5da6dae20095583ac6a871ee13e34151e458a1dac70d3a3de46982464407b0f7af921a3286fede46f27cc2378299ed1c937fd6895f75428445f46d33e4af",
+     "sha1": "c0d3aa489c6c2f8806f236b3580e776da30a1c85"
+    },
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/RDb9rvBm/fabric-api-0.139.4%2B1.21.11.jar",
+    "filename": "fabric-api-0.139.4+1.21.11.jar",
+    "primary": true,
+    "size": 2124063,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

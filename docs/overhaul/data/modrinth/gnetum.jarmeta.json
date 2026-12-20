@@ -1,0 +1,102 @@
+{
+ "26.2": {
+  "versionId": "TfKYm6vt",
+  "fileName": "Gnetum-4.7.0+26.2-fabric.jar",
+  "sha1": "645a05dcb19badca7aab260af6c5cf293647faf4",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "gnetum",
+   "name": "Gnetum",
+   "version": "4.7.0+26.2-fabric",
+   "authors": [
+    "decce"
+   ],
+   "contributors": [
+    "AlanChrisa",
+    "Wyvest"
+   ],
+   "contact": {
+    "sources": "https://github.com/decce6/Gnetum/",
+    "issues": "https://github.com/decce6/Gnetum/issues",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/gnetum"
+   },
+   "description": "Minecraft mod that distributes HUD updates over multiple frames to improve performance.",
+   "icon": "assets/gnetum/gnetum.png",
+   "license": "LGPL-3.0-only",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "me.decce.gnetum.platform.fabric.FabricEntrypoint"
+    ],
+    "sodium:config_api_user": [
+     "me.decce.gnetum.compat.sodium.SodiumEntrypoint"
+    ]
+   },
+   "mixins": [
+    "gnetum.mixins.json",
+    "gnetum.fabric.mixins.json"
+   ],
+   "depends": {
+    "minecraft": "=26.2",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ },
+ "1.21.11": {
+  "versionId": "I21KasUl",
+  "fileName": "Gnetum-4.7.0+1.21.11-fabric.jar",
+  "sha1": "4249742d19edc1b1a48b031f7c6cac4cb5d31795",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "gnetum",
+   "name": "Gnetum",
+   "version": "4.7.0+1.21.11-fabric",
+   "authors": [
+    "decce"
+   ],
+   "contributors": [
+    "AlanChrisa",
+    "Wyvest"
+   ],
+   "contact": {
+    "sources": "https://github.com/decce6/Gnetum/",
+    "issues": "https://github.com/decce6/Gnetum/issues",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/gnetum"
+   },
+   "description": "Minecraft mod that distributes HUD updates over multiple frames to improve performance.",
+   "icon": "assets/gnetum/gnetum.png",
+   "license": "LGPL-3.0-only",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "me.decce.gnetum.platform.fabric.FabricEntrypoint"
+    ],
+    "sodium:config_api_user": [
+     "me.decce.gnetum.compat.sodium.SodiumEntrypoint"
+    ]
+   },
+   "mixins": [
+    "gnetum.mixins.json",
+    "gnetum.fabric.mixins.json"
+   ],
+   "depends": {
+    "minecraft": "=1.21.11",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ }
+}

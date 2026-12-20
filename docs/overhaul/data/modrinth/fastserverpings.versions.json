@@ -1,0 +1,727 @@
+[
+ {
+  "game_versions": [
+   "26.3",
+   "26.2",
+   "26.1.2",
+   "26.1.1",
+   "26.1",
+   "26.4-snapshot-2",
+   "26.4-snapshot-5",
+   "26.4-snapshot-8",
+   "26.4-snapshot-7",
+   "26.4-snapshot-1",
+   "26.4-snapshot-4",
+   "26.4-snapshot-3",
+   "26.4-snapshot-6",
+   "26.3-pre-3",
+   "26.3-snapshot-7",
+   "26.3-snapshot-1",
+   "26.3-snapshot-4",
+   "26.3-snapshot-2",
+   "26.3-snapshot-5",
+   "26.3-snapshot-8",
+   "26.3-snapshot-10",
+   "26.3-rc-1",
+   "26.3-rc-2",
+   "26.3-pre-1",
+   "26.3-rc-3",
+   "26.3-pre-2",
+   "26.3-snapshot-9",
+   "26.3-snapshot-3",
+   "26.3-snapshot-6",
+   "26.4-snapshot-9",
+   "26.4-snapshot-10",
+   "26.4-rc-1",
+   "26.4",
+   "26.4-pre-3",
+   "26.4-pre-1",
+   "26.4-pre-2",
+   "26.4-rc-2",
+   "26.4.1-rc-1",
+   "26.4.1-rc-2",
+   "26.4.1-rc-3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "ULVx1pVA",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "1.1.5+26.4",
+  "version_number": "1.1.5+26.4",
+  "changelog_url": null,
+  "date_published": "2026-11-14T12:13:02.488496Z",
+  "downloads": 279549,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "vNhEJ9EW",
+    "hashes": {
+     "sha1": "988643a387adbdd5d636afcb38417c91c32eba24",
+     "sha512": "0281c57eb13e1031d8a6ca7d423a8f2f054304ff5d4e74ccfcb6ab3bde5e129b08087c2baa79d6b081e915216f1d2760ef8d9e4814599e8c245d424aad2d005f"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/ULVx1pVA/FastServerPings-1.1.5%2B26.4.jar",
+    "filename": "FastServerPings-1.1.5+26.4.jar",
+    "primary": true,
+    "size": 63143,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1-pre-1",
+   "26.1-pre-2",
+   "26.1-pre-3",
+   "26.1-rc-1",
+   "26.1-rc-2",
+   "26.1-rc-3",
+   "26.1-snapshot-1",
+   "26.1-snapshot-10",
+   "26.1-snapshot-11",
+   "26.1-snapshot-2",
+   "26.1-snapshot-3",
+   "26.1-snapshot-4",
+   "26.1-snapshot-5",
+   "26.1-snapshot-6",
+   "26.1-snapshot-7",
+   "26.1-snapshot-8",
+   "26.1-snapshot-9",
+   "26.1.1",
+   "26.1.1-rc-1",
+   "26.1.2",
+   "26.1.2-rc-1",
+   "26.2",
+   "26.2-pre-1",
+   "26.2-pre-2",
+   "26.2-pre-3",
+   "26.2-pre-4",
+   "26.2-pre-5",
+   "26.2-pre-6",
+   "26.2-rc-1",
+   "26.2-rc-2",
+   "26.2-snapshot-1",
+   "26.2-snapshot-2",
+   "26.2-snapshot-3",
+   "26.2-snapshot-4",
+   "26.2-snapshot-5",
+   "26.2-snapshot-6",
+   "26.2-snapshot-7",
+   "26.2-snapshot-8",
+   "26.3",
+   "26.3-pre-1",
+   "26.3-pre-2",
+   "26.3-pre-3",
+   "26.3-rc-1",
+   "26.3-rc-2",
+   "26.3-rc-3",
+   "26.3-snapshot-1",
+   "26.3-snapshot-10",
+   "26.3-snapshot-2",
+   "26.3-snapshot-3",
+   "26.3-snapshot-4",
+   "26.3-snapshot-5",
+   "26.3-snapshot-6",
+   "26.3-snapshot-7",
+   "26.3-snapshot-8",
+   "26.3-snapshot-9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "mOd3UYYH",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "1.1.5+26.3",
+  "version_number": "1.1.5+26.3",
+  "changelog_url": null,
+  "date_published": "2026-10-09T23:28:11.654668Z",
+  "downloads": 160284,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "n6Ic0BhG",
+    "hashes": {
+     "sha1": "28654544c71c32c6b169905a48cb85f649a18f9d",
+     "sha512": "33987a90a3951b6069cdd7df5544bdf8b7465004666c19e0de294414038bf178e87d26e059379f1a944f8b05354fe35767d0705da689d05d3bd373c78361db8a"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/mOd3UYYH/FastServerPings-1.1.5%2B26.3.jar",
+    "filename": "FastServerPings-1.1.5+26.3.jar",
+    "primary": true,
+    "size": 61723,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "2BvcoPHo",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.1.4+1.21.11",
+  "version_number": "1.1.4+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-08-01T18:55:35.064469Z",
+  "downloads": 215284,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "UPZatY1j",
+    "hashes": {
+     "sha1": "6bbe2b1395699b1739f680bc0a57b766102db786",
+     "sha512": "4ae7ba3069b301cfeecb301ab7403569c8dcfe20fc3668783e2b14da0695fa414e70b76519eda3b1b8dc142ca30097e20ea7283365981d72f3bb6dba0be3a9de"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/2BvcoPHo/FastServerPings-1.1.4%2B1.21.11.jar",
+    "filename": "FastServerPings-1.1.4+1.21.11.jar",
+    "primary": true,
+    "size": 227404,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.3-pre-1",
+   "26.3-pre-2",
+   "26.3-pre-3",
+   "26.3-rc-1",
+   "26.3-rc-2",
+   "26.3-rc-3",
+   "26.3-snapshot-1",
+   "26.3-snapshot-10",
+   "26.3-snapshot-2",
+   "26.3-snapshot-3",
+   "26.3-snapshot-4",
+   "26.3-snapshot-5",
+   "26.3-snapshot-6",
+   "26.3-snapshot-7",
+   "26.3-snapshot-8",
+   "26.3-snapshot-9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "FjliU16r",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.1.4+26.3",
+  "version_number": "1.1.4+26.3",
+  "changelog_url": null,
+  "date_published": "2026-08-01T03:20:23.391254Z",
+  "downloads": 269543,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "k8HFSgSO",
+    "hashes": {
+     "sha512": "50b64c4590f2462896d3a022ba9c858d241e6c49b28017506136cad89a0900f0a87fd414228c3f1fe5ad9393e16d6d95a0d5520004a75b570aad230dbe9c6d52",
+     "sha1": "a9aab1298afcb84d9dcc080cdfc766158e63048b"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/FjliU16r/FastServerPings-1.1.4%2B26.3.jar",
+    "filename": "FastServerPings-1.1.4+26.3.jar",
+    "primary": true,
+    "size": 62366,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3-snapshot-1",
+   "26.3-snapshot-2",
+   "26.3-snapshot-3",
+   "26.3-snapshot-4",
+   "26.3-snapshot-5",
+   "26.3-snapshot-6"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "DXBjbwlB",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.1.3+26.3",
+  "version_number": "1.1.3+26.3",
+  "changelog_url": null,
+  "date_published": "2026-08-01T02:52:24.305418Z",
+  "downloads": 49,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ozWmy1Fh",
+    "hashes": {
+     "sha1": "d3452f9e13b6e8a5489c75d05f54fd066f850f0a",
+     "sha512": "2d2fad16c179fa418fcb976305f01ca143761a9e45e96e8b0d76b0b2caf73a95619b8653433e6b8a1d72fee2f928002423a7475284dcc34a8eddc5a622d8e36f"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/DXBjbwlB/FastServerPings-1.1.3%2B26.3.jar",
+    "filename": "FastServerPings-1.1.3+26.3.jar",
+    "primary": true,
+    "size": 58501,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3-snapshot-1",
+   "26.3-snapshot-2",
+   "26.3-snapshot-3",
+   "26.3-snapshot-4",
+   "26.3-snapshot-5"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "YtMWZP6y",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.1.2+26.3",
+  "version_number": "1.1.2+26.3",
+  "changelog_url": null,
+  "date_published": "2026-07-18T07:32:32.135755Z",
+  "downloads": 27053,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Kle35mkM",
+    "hashes": {
+     "sha1": "bc2d199b336c006bc47734e5faa5877dfe2c8ca6",
+     "sha512": "80c36abf7ea732b4c9fc0c7a8e13bd3bb3374a0d32e358169386e5793a5f4854c0df7196252e0a8d2405e68efe0fa8f283e145df18723b336e12aa932c80511f"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/YtMWZP6y/FastServerPings-1.1.2%2B26.3.jar",
+    "filename": "FastServerPings-1.1.2+26.3.jar",
+    "primary": true,
+    "size": 58006,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.2-pre-1",
+   "26.2-pre-2",
+   "26.2-pre-3",
+   "26.2-pre-4",
+   "26.2-pre-5",
+   "26.2-pre-6",
+   "26.2-rc-1",
+   "26.2-rc-2",
+   "26.2-snapshot-2",
+   "26.2-snapshot-3",
+   "26.2-snapshot-4",
+   "26.2-snapshot-5",
+   "26.2-snapshot-6",
+   "26.2-snapshot-7",
+   "26.2-snapshot-8"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "PrRdpn5o",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.1.1+26.2",
+  "version_number": "1.1.1+26.2",
+  "changelog_url": null,
+  "date_published": "2026-04-23T17:47:41.518751Z",
+  "downloads": 46209,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Obs8dvJ6",
+    "hashes": {
+     "sha1": "9d94f373d51d63fc2635dfd3db086d89a3d7a429",
+     "sha512": "5101545509cff20e67f277550362a015210204380c648d7a04795572a3d4749a8e8d1c7269ee1f2e94236c17c9c35af2bab20f8e4426041cba847d3fc1f9faf1"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/PrRdpn5o/FastServerPings-1.1.1%2B26.2.jar",
+    "filename": "FastServerPings-1.1.1+26.2.jar",
+    "primary": true,
+    "size": 221801,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "A1VBvpOx",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.1.0",
+  "version_number": "1.1.0",
+  "changelog_url": null,
+  "date_published": "2026-03-29T08:49:51.526775Z",
+  "downloads": 36050,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "jME2G0YN",
+    "hashes": {
+     "sha512": "cedfbb3447adc1c76d0a45ea8e0d488156d8f1d825e32d7f11237b4cd952fb76c0026e8a0451a082b55425dfe8e2cd1857cdb49f7d793c7d0cca3b377c4f7602",
+     "sha1": "485b47d64b3a4354f8805fa0ee56a5b1b0608c85"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/A1VBvpOx/FastServerPings-1.1.0.jar",
+    "filename": "FastServerPings-1.1.0.jar",
+    "primary": true,
+    "size": 219864,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "7vnmlhul",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.9",
+  "version_number": "1.0.9",
+  "changelog_url": null,
+  "date_published": "2026-03-25T16:15:40.070846Z",
+  "downloads": 1133,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "pp44p9tW",
+    "hashes": {
+     "sha1": "f81528ac714996bce368e25de98293d7b414a55d",
+     "sha512": "1b1e03741a53f15253212d164758149feda83adc6e9bc2cc4578d805d0c2a3345d859a9d149acb2942a0aed3cc1d5a3472aaab447791df23d528d8b0310a8300"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/7vnmlhul/FastServerPings-1.0.9.jar",
+    "filename": "FastServerPings-1.0.9.jar",
+    "primary": true,
+    "size": 219951,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "uVhjsBNL",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.8",
+  "version_number": "1.0.8",
+  "changelog_url": null,
+  "date_published": "2026-03-25T14:13:42.065262Z",
+  "downloads": 61,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ptJNIWBm",
+    "hashes": {
+     "sha512": "130fb03a13f7309228b0588c55a9b40896fcdc6389b929339d5889bfe6bbac0e31d2914cb6c5bcc9c069c418a4a8ea512dca5ed614fe48f028435a531ad42a29",
+     "sha1": "8c8492902e49283d5beebf4bac4e756821047ca3"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/uVhjsBNL/FastServerPings-1.0.8.jar",
+    "filename": "FastServerPings-1.0.8.jar",
+    "primary": true,
+    "size": 219556,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "PlD0cN3E",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.7",
+  "version_number": "1.0.7",
+  "changelog_url": null,
+  "date_published": "2026-03-21T17:12:58.885859Z",
+  "downloads": 548,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "X70BjXmq",
+    "hashes": {
+     "sha512": "f5581bf5b2e7a4d75d4a30b6425176f8984ad2bcbf5e7d7ebf528f3d618c0bd290cbc4ebe51df9b9ed0fdd769223ad5af6a967804f072c103f62332a91752562",
+     "sha1": "234d9903d7ce84a5b1a1b324c15ec998c417d299"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/PlD0cN3E/FastServerPings-1.0.7.jar",
+    "filename": "FastServerPings-1.0.7.jar",
+    "primary": true,
+    "size": 219598,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "AyFzwH8e",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.6",
+  "version_number": "1.0.6",
+  "changelog_url": null,
+  "date_published": "2026-02-18T19:00:51.290088Z",
+  "downloads": 5841,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ax0ZaCsu",
+    "hashes": {
+     "sha1": "a08963470bd27b1b229098d5fb565f93b7cf22d6",
+     "sha512": "def22b426f0cc27f35726f2e784b6442eff3cb969e0ce90fc51c1455cc2ac5856287210a472bca6306a4487bcf653f963e7af3c498ff8373aed84561fdb754b0"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/AyFzwH8e/FastServerPings-1.0.6.jar",
+    "filename": "FastServerPings-1.0.6.jar",
+    "primary": true,
+    "size": 218290,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "2bObFY2j",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.3",
+  "version_number": "1.0.3",
+  "changelog_url": null,
+  "date_published": "2026-02-07T00:40:46.817282Z",
+  "downloads": 466,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "nRmpq7R2",
+    "hashes": {
+     "sha512": "8ae3c2b6e6754b43b977570e9f87394afa2b7d9f618d18693ad304d55e6808b20bb77834aa78b557941c5db72bc811cbf604d2e921b7dd7aa8175e396e40ecb2",
+     "sha1": "17f3b995082cee6b1497039d4a40fa0bcf562511"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/2bObFY2j/FastServerPings-1.0.3.jar",
+    "filename": "FastServerPings-1.0.3.jar",
+    "primary": true,
+    "size": 32724,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "G0qJi2fQ",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.2",
+  "version_number": "1.0.2",
+  "changelog_url": null,
+  "date_published": "2026-02-06T23:59:54.546848Z",
+  "downloads": 42,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "99Qssf37",
+    "hashes": {
+     "sha1": "035f91d9552c1e4113048093eaa398a8284248ab",
+     "sha512": "72398ac453ac2b553dcbad017238a54df9d8dacf307074e80db9929e328a9b79a340bbd86891857aeaf7ad7d18c3189e3e28e651819f9ca8f0730f5d5ba89d19"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/G0qJi2fQ/FastServerPings-1.0.2.jar",
+    "filename": "FastServerPings-1.0.2.jar",
+    "primary": true,
+    "size": 32717,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "lwR8tsiE",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "Fast Server Pings 1.0.1",
+  "version_number": "1.0.1",
+  "changelog_url": null,
+  "date_published": "2026-02-06T21:17:21.598987Z",
+  "downloads": 45,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "kBoSeGfY",
+    "hashes": {
+     "sha512": "bdfda08b0ecd5d0e452de35e043cdcdc20a46587a5d7d4609072277ba86791942d9de243010a190750aa380a07fcd7bf4c6477d03521c14092173f9201d2ac4b",
+     "sha1": "95739d26c3e2710d5e48d2c423b63740c98daf85"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/lwR8tsiE/FastServerPings-1.0.1.jar",
+    "filename": "FastServerPings-1.0.1.jar",
+    "primary": true,
+    "size": 32232,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "WPNpdI9Q",
+  "project_id": "5eVpQJSP",
+  "author_id": "jIL1edaE",
+  "featured": false,
+  "name": "FastServerPings 1.0.0",
+  "version_number": "1.0.0",
+  "changelog_url": null,
+  "date_published": "2026-02-03T00:11:29.169669Z",
+  "downloads": 107,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "DdggN0Xl",
+    "hashes": {
+     "sha1": "163c22255fa843b10f34b19183051b91658096b2",
+     "sha512": "bbfe7c03cfeb48afca8163d6539389fdcf09e18bd8df438b8ed41bfda228915a091e7b7dde799a58d254939c43862dd560c3c7b583bf1fc23d78aab2be3ad97f"
+    },
+    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/WPNpdI9Q/FastServerPings-1.0.0.jar",
+    "filename": "FastServerPings-1.0.0.jar",
+    "primary": true,
+    "size": 30956,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

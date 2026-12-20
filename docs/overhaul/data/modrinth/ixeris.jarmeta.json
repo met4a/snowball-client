@@ -1,0 +1,108 @@
+{
+ "26.2": {
+  "versionId": "FjHHi7Ya",
+  "fileName": "Ixeris-4.7.1+26.2-fabric.jar",
+  "sha1": "9dc551e3785cc7719d026bfb2dd624388378939d",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "ixeris",
+   "version": "4.7.1+26.2-fabric",
+   "name": "Ixeris",
+   "description": "Buffered raw input and threaded event polling",
+   "authors": [
+    "decce"
+   ],
+   "contributors": [
+    "LitnhJacuzzi"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/ixeris",
+    "sources": "https://github.com/decce6/Ixeris",
+    "issues": "https://github.com/decce6/Ixeris/issues"
+   },
+   "license": "LGPL-3.0-only",
+   "icon": "ixeris.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "me.decce.ixeris.fabric.IxerisModFabric"
+    ]
+   },
+   "depends": {
+    "minecraft": "=26.2",
+    "fabricloader": ">=0.16.0"
+   },
+   "mixins": [
+    {
+     "config": "ixeris.mixins.json",
+     "environment": "client"
+    },
+    {
+     "config": "ixeris.core.mixins.json",
+     "environment": "client"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE",
+   "LICENSE-NightConfig"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This",
+   "LICENSE-NightConfig": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This "
+  }
+ },
+ "1.21.11": {
+  "versionId": "MP0R3Y33",
+  "fileName": "Ixeris-4.7.1+1.21.11-fabric.jar",
+  "sha1": "86aff6ae8d1437bcd371c9e4c4d507fa6e28a434",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "ixeris",
+   "version": "4.7.1+1.21.11-fabric",
+   "name": "Ixeris",
+   "description": "Buffered raw input and threaded event polling",
+   "authors": [
+    "decce"
+   ],
+   "contributors": [
+    "LitnhJacuzzi"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/ixeris",
+    "sources": "https://github.com/decce6/Ixeris",
+    "issues": "https://github.com/decce6/Ixeris/issues"
+   },
+   "license": "LGPL-3.0-only",
+   "icon": "ixeris.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "me.decce.ixeris.fabric.IxerisModFabric"
+    ]
+   },
+   "depends": {
+    "minecraft": ">=1.21.9 <=1.21.11",
+    "fabricloader": ">=0.16.0"
+   },
+   "mixins": [
+    {
+     "config": "ixeris.mixins.json",
+     "environment": "client"
+    },
+    {
+     "config": "ixeris.core.mixins.json",
+     "environment": "client"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE",
+   "LICENSE-NightConfig"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This",
+   "LICENSE-NightConfig": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This "
+  }
+ }
+}

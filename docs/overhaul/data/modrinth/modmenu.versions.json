@@ -1,0 +1,913 @@
+[
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "fgxpDAZu",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.1.0-beta.2 for 1.21.11",
+  "version_number": "17.1.0-beta.2",
+  "changelog_url": null,
+  "date_published": "2026-12-10T08:22:34.454427Z",
+  "downloads": 123247,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "9lCE2pSf",
+    "hashes": {
+     "sha512": "fe97d4856d27497866da6e5dae9ac426e5b9922426f9e2d8f3e41b651e1fdd932d28c72fcb53b326ce0975e185f31e0912019d8326976f42337cb26f6b23a856",
+     "sha1": "f1231667fbc8407aac21d4310430e1d2cdd0f16b"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/fgxpDAZu/modmenu-17.1.0-beta.2.jar",
+    "filename": "modmenu-17.1.0-beta.2.jar",
+    "primary": true,
+    "size": 957629,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "tYTaNv6M",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.5 for 26.2",
+  "version_number": "20.0.5",
+  "changelog_url": null,
+  "date_published": "2026-12-10T06:55:36.032367Z",
+  "downloads": 234691,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "fHGYIx5B",
+    "hashes": {
+     "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+     "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+    "filename": "modmenu-20.0.5.jar",
+    "primary": true,
+    "size": 858928,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "apQqV0t1",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.1.0-beta.1 for 1.21.11",
+  "version_number": "17.1.0-beta.1",
+  "changelog_url": null,
+  "date_published": "2026-11-30T11:16:17.167157Z",
+  "downloads": 115000,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "JFcXRY9H",
+    "hashes": {
+     "sha512": "fae662b9667b4fe8ce2d514f66fe567f1b06d08c7ba08d7c14b8fc42aea49b6877bef440444387c4271929082edf5d7e3b07633af63bb2816c20fe052bb720e6",
+     "sha1": "7e86de95b50ccdc3ddcb9572c5eedc61e9282e72"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/apQqV0t1/modmenu-17.1.0-beta.1.jar",
+    "filename": "modmenu-17.1.0-beta.1.jar",
+    "primary": true,
+    "size": 955590,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "6Y7arWuG",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.4 for 26.2",
+  "version_number": "20.0.4",
+  "changelog_url": null,
+  "date_published": "2026-11-30T07:59:57.753788Z",
+  "downloads": 252866,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Zo6nrO1S",
+    "hashes": {
+     "sha1": "b61cf1b1308149a4d5c220ac6854210a415a05c4",
+     "sha512": "00bb958327190bc82955491e1df1b92ba09c67c79805ef6fd3244f3fdb79570c6110476cf2b916fe44ddb67fae845b31227110059ea24f8acc6e53df9992ccb0"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar",
+    "filename": "modmenu-20.0.4.jar",
+    "primary": true,
+    "size": 858881,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "iRo7AZXf",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.3 for 26.2",
+  "version_number": "20.0.3",
+  "changelog_url": null,
+  "date_published": "2026-09-24T19:34:19.274511Z",
+  "downloads": 1973806,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "3bVQn0O9",
+    "hashes": {
+     "sha512": "c8224aa7a460d0c56ccb9978a112e4ad0d3eb17e2796e0c468a2392d220749f4f602838a11b3666145462c26078a879ab8a2fc177aa440f58e189c92a0088d6e",
+     "sha1": "9fc381627b471c18d67156e846228f51ff2ea5b4"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/iRo7AZXf/modmenu-20.0.3.jar",
+    "filename": "modmenu-20.0.3.jar",
+    "primary": true,
+    "size": 616919,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "cLkYaVuL",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.0.1 for 1.21.11",
+  "version_number": "17.0.1",
+  "changelog_url": null,
+  "date_published": "2026-09-24T19:10:38.528627Z",
+  "downloads": 2818937,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bAifUZD2",
+    "hashes": {
+     "sha1": "d5612d70bda58e0179b177ca9990e57471e67d19",
+     "sha512": "cb68cc39c8da66d05a1d2054a0e7b62144881e0cdb5fd681bc4f337b1313fafac394246f4e0aa0c4b6343db9e9750250a00c1bb72689b762da685ce1ccfee51f"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar",
+    "filename": "modmenu-17.0.1.jar",
+    "primary": true,
+    "size": 960882,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "WdLLrOzD",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.2 for 26.2",
+  "version_number": "20.0.2",
+  "changelog_url": null,
+  "date_published": "2026-09-11T00:48:28.292161Z",
+  "downloads": 1216457,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mlvV5DZv",
+    "hashes": {
+     "sha1": "4e02b8bfb7f4eb693f22b611b02bc2b7385614a7",
+     "sha512": "9baebd229ff5a0a377a0269f2a8783dd9bde682b0773d9ce380dedf61b214676f1d13b9904e84403afb418c13d3ee23c3120e09032c53cb4c762091af1a4b0fb"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/WdLLrOzD/modmenu-20.0.2.jar",
+    "filename": "modmenu-20.0.2.jar",
+    "primary": true,
+    "size": 616610,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "njXb639R",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.1 for 26.2",
+  "version_number": "20.0.1",
+  "changelog_url": null,
+  "date_published": "2026-07-09T21:54:21.377948Z",
+  "downloads": 5945732,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "C9BkuMqE",
+    "hashes": {
+     "sha1": "8562dee49eae1a6bdd14b026be1b300aedb5ce0f",
+     "sha512": "1aa297ab5e6fac71ad6af750fe6f8cd25281bd00c0340e5fe1c1e9d153d1198df03be1df55727a4a2116db97dcaad541d41754f3fc0063abfe4345b60f193fb4"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/njXb639R/modmenu-20.0.1.jar",
+    "filename": "modmenu-20.0.1.jar",
+    "primary": true,
+    "size": 614002,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "j2vTurvl",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.0.1-beta.1 for 1.21.11",
+  "version_number": "17.0.1-beta.1",
+  "changelog_url": null,
+  "date_published": "2026-07-09T02:48:13.704315Z",
+  "downloads": 1804022,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Mr3yIFZx",
+    "hashes": {
+     "sha512": "41dfe92fd56928974635e90579eb08aee056ebfce52b80658e4a12288a57d18ec909107e3f3d1af5eae2f98e55fb16aa929e67f47d8aa5040fc44c548cadf3a2",
+     "sha1": "3fdcb2b8ec85ebdab1c344f0eec19ddf37512ca1"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/j2vTurvl/modmenu-17.0.1-beta.1.jar",
+    "filename": "modmenu-17.0.1-beta.1.jar",
+    "primary": true,
+    "size": 958351,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "QEDySGIN",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.0 for 26.2",
+  "version_number": "20.0.0",
+  "changelog_url": null,
+  "date_published": "2026-07-08T23:59:08.493067Z",
+  "downloads": 114135,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "p88xbb1Z",
+    "hashes": {
+     "sha1": "023bcb509fb58930aae99ab24493ebbba8b0f45d",
+     "sha512": "90081aaf6f7f644340366c5e629363977972a48cfdc62f3341a79cd3ed131027141d864114b9d695583c6ff2fc05d196fbac2a3c3cc675304818a434d74784bd"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/QEDySGIN/modmenu-20.0.0.jar",
+    "filename": "modmenu-20.0.0.jar",
+    "primary": true,
+    "size": 614003,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "3gAjUrx6",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.0-beta.4 for 26.2",
+  "version_number": "20.0.0-beta.4",
+  "changelog_url": null,
+  "date_published": "2026-06-22T19:40:19.131757Z",
+  "downloads": 1242049,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "oTEhnGAA",
+    "hashes": {
+     "sha512": "b25262ae28d82b60b000d00179a3f3683d3dad6461988a5750fae9ce601769f20b824b8439731719a8ae3623462d9f26930f8d7095b23a282ab2865a57778706",
+     "sha1": "eccb69023a351a8a1531ea70d04732120c1167aa"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/3gAjUrx6/modmenu-20.0.0-beta.4.jar",
+    "filename": "modmenu-20.0.0-beta.4.jar",
+    "primary": true,
+    "size": 613011,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "dTGuPZ91",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.0-beta.3 for 26.2",
+  "version_number": "20.0.0-beta.3",
+  "changelog_url": null,
+  "date_published": "2026-06-18T23:33:16.793919Z",
+  "downloads": 553941,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "q31iqLvQ",
+    "hashes": {
+     "sha1": "606811c5f2cb4e66f4ca1b13b603febf97710014",
+     "sha512": "a40a9456133ec9bf78235629a05980b36206306d23b288730d9f5af7df64bfb4b117eac2549a6390fe2fb652a8704a98d98b084475d729e2b3195443fa44b52f"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/dTGuPZ91/modmenu-20.0.0-beta.3.jar",
+    "filename": "modmenu-20.0.0-beta.3.jar",
+    "primary": true,
+    "size": 635877,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2",
+   "26.2-rc-2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "TLnEHUyx",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.0-beta.2 for 26.2-rc-2",
+  "version_number": "20.0.0-beta.2",
+  "changelog_url": null,
+  "date_published": "2026-06-14T01:06:39.931470Z",
+  "downloads": 1048958,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "IdW8WQ0s",
+    "hashes": {
+     "sha1": "b5b9e79025e51a88d39d5ff5c831e5bee84f5180",
+     "sha512": "b63f42d0ebd19c35da467a19e8ce0656017817092b2989a6ccb14c38735e034ce4d6139fc5794287a04de36a1ec6f3ae72ff39bfb7c7ecb306a126b600465d5d"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/TLnEHUyx/modmenu-20.0.0-beta.2.jar",
+    "filename": "modmenu-20.0.0-beta.2.jar",
+    "primary": true,
+    "size": 633864,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2",
+   "26.2-rc-2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "gKOCZzz9",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v20.0.0-beta.1 for 26.2-rc-2",
+  "version_number": "20.0.0-beta.1",
+  "changelog_url": null,
+  "date_published": "2026-06-13T21:35:59.789708Z",
+  "downloads": 2544,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "xJsj0lfv",
+    "hashes": {
+     "sha1": "2d2fa9fa564bcbb8e73f4bc0695c716240106b55",
+     "sha512": "31b214bfd5485b45721ce24a5e6582072717e28505f23636adad902603b01b61204b54e8aafd5373c89fc96136aad9113ee0341898688ed62c272c0b979c104d"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/gKOCZzz9/modmenu-20.0.0-beta.1.jar",
+    "filename": "modmenu-20.0.0-beta.1.jar",
+    "primary": true,
+    "size": 633864,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "Tyk71iSw",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.0.0 for 1.21.11",
+  "version_number": "17.0.0",
+  "changelog_url": null,
+  "date_published": "2026-03-25T02:08:52.301183Z",
+  "downloads": 9132403,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "zkLGfu9k",
+    "hashes": {
+     "sha512": "146f8c356f86c32e5aab76598e021ac123779c89fc7a51a486fccd2871d2751b02046b4eea3194e52f2e7f38abbb5f78301c8f49bde6e60e1839677db9c84e33",
+     "sha1": "544a8b340ac3918d85bcc7d02eaff5372814354b"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/Tyk71iSw/modmenu-17.0.0.jar",
+    "filename": "modmenu-17.0.0.jar",
+    "primary": true,
+    "size": 1115809,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "JWQVh32x",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.0.0-beta.2 for 1.21.11",
+  "version_number": "17.0.0-beta.2",
+  "changelog_url": null,
+  "date_published": "2026-01-10T09:08:02.867339Z",
+  "downloads": 7089966,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "vpZk8j0m",
+    "hashes": {
+     "sha512": "27cc0fd2c9426e8eba70f96b9d31e6dd756819cc44338b8948167e93fb6e22416d10d2e8c63f7c689c2aca2c27bdb6864d974b92e3f79b3027d23eee1bfbdb2e",
+     "sha1": "632c7565ba0fbc033aa4574e1ae6919f277fe03b"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/JWQVh32x/modmenu-17.0.0-beta.2.jar",
+    "filename": "modmenu-17.0.0-beta.2.jar",
+    "primary": true,
+    "size": 1115052,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "hGuj7hNc",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.0.0-beta.1 for 1.21.11",
+  "version_number": "17.0.0-beta.1",
+  "changelog_url": null,
+  "date_published": "2025-12-22T02:45:07.995792Z",
+  "downloads": 1958927,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "OmDjwvqJ",
+    "hashes": {
+     "sha512": "bb0878d3ff2ddd9e4c6312d25eee5367b1ed114ea71baa07dbc30e13716f64d0bcebb1fccf37ca42ead0afb92044dccaef66b8c1c5d3946709e309d5d32f1984",
+     "sha1": "a409614af507ec8b31185d00d45cee1682097fe1"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hGuj7hNc/modmenu-17.0.0-beta.1.jar",
+    "filename": "modmenu-17.0.0-beta.1.jar",
+    "primary": true,
+    "size": 1112540,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11",
+   "1.21.11-pre1",
+   "1.21.11-pre2",
+   "1.21.11-pre3",
+   "1.21.11-pre4",
+   "1.21.11-pre5",
+   "1.21.11-rc1",
+   "1.21.11-rc2",
+   "1.21.11-rc3",
+   "25w46a"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "fP9olSIC",
+  "project_id": "mOgUt4GM",
+  "author_id": "uF4fzWRt",
+  "featured": false,
+  "name": "v17.0.0-alpha.1 for 1.21.11",
+  "version_number": "17.0.0-alpha.1",
+  "changelog_url": null,
+  "date_published": "2025-11-12T22:02:54.501625Z",
+  "downloads": 6510245,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "DZ5EQC7N",
+    "hashes": {
+     "sha1": "b8582a34b433aed24478c9bb43156b66340d0f1f",
+     "sha512": "ef300ec938a688a52e95bafff3edc673ffee4af67273483a81b155f30ac9a4c4ca40e7ee96e27a35b4bb00a55b1ee4bd52f6d8efa69ba77417e569d0349ab562"
+    },
+    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/fP9olSIC/modmenu-17.0.0-alpha.1.jar",
+    "filename": "modmenu-17.0.0-alpha.1.jar",
+    "primary": true,
+    "size": 1081654,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "eXts2L7r",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

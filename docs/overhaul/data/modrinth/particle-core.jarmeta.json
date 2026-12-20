@@ -1,0 +1,117 @@
+{
+ "26.2": {
+  "versionId": "NPLw1nMG",
+  "fileName": "particle_core-0.3.3+fix1+26.2.jar",
+  "sha1": "1e04e1a40ea29c704c5ce008a8e737938a53a7f5",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "particle_core",
+   "version": "0.3.3+fix1+26.2",
+   "name": "Particle Core",
+   "description": "Particle optimizations. Particle culling, rendering optimization, and configurable disabling of particles.",
+   "authors": [
+    "fzzyhmstrs"
+   ],
+   "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/particle-core",
+    "issues": "https://github.com/fzzyhmstrs/pc/issues",
+    "sources": "https://github.com/fzzyhmstrs/pc"
+   },
+   "license": "MIT License",
+   "icon": "assets/particle_core/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "main": [],
+    "client": [
+     {
+      "adapter": "kotlin",
+      "value": "me.fzzyhmstrs.particle_core.PcConfig"
+     }
+    ]
+   },
+   "mixins": [
+    "particle_core.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.2",
+    "fabric-language-kotlin": ">=1.13.9+kotlin.2.3.10",
+    "minecraft": ">=26.2",
+    "fzzy_config": ">=0.7.6"
+   },
+   "custom": {
+    "fzzy_config": [
+     "particle_core"
+    ]
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/conditional-mixin-0.5.1.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "particle_core_LICENSE"
+  ],
+  "licenceHeads": {
+   "particle_core_LICENSE": "MIT License\r\n\r\nCopyright (c) 2022 fzzyhmstrs\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, mod"
+  }
+ },
+ "1.21.11": {
+  "versionId": "kIlv5noY",
+  "fileName": "particle_core-0.3.2+1.21.11.jar",
+  "sha1": "9d5b466bd0eabcf49564c760b9e88d781cbe0feb",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "particle_core",
+   "version": "0.3.2+1.21.11",
+   "name": "Particle Core",
+   "description": "Particle optimizations. Particle culling, rendering optimization, and configurable disabling of particles.",
+   "authors": [
+    "fzzyhmstrs"
+   ],
+   "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/particle-core",
+    "issues": "https://github.com/fzzyhmstrs/pc/issues",
+    "sources": "https://github.com/fzzyhmstrs/pc"
+   },
+   "license": "MIT License",
+   "icon": "assets/particle_core/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "main": [],
+    "client": [
+     {
+      "adapter": "kotlin",
+      "value": "me.fzzyhmstrs.particle_core.PcConfig"
+     }
+    ]
+   },
+   "mixins": [
+    "particle_core.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-language-kotlin": ">=1.13.2+kotlin.2.1.20",
+    "minecraft": "=1.21.11",
+    "java": ">=21",
+    "fzzy_config": ">=0.7.5"
+   },
+   "custom": {
+    "fzzy_config": [
+     "particle_core"
+    ]
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/conditional-mixin-0.5.1.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "particle_core_LICENSE"
+  ],
+  "licenceHeads": {
+   "particle_core_LICENSE": "MIT License\r\n\r\nCopyright (c) 2022 fzzyhmstrs\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, mod"
+  }
+ }
+}

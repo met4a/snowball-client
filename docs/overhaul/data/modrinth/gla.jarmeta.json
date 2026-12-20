@@ -1,0 +1,52 @@
+{
+ "26.2": {
+  "versionId": "3y0lo8dU",
+  "fileName": "gla-1.2.0.jar",
+  "sha1": "a8e3f1e253557826516f78c3c2b294b20309265e",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "gla",
+   "version": "1.2.0",
+   "name": "GLA",
+   "description": "OpenGL Additions for macOS",
+   "icon": "gla.png",
+   "authors": [
+    "rdh"
+   ],
+   "entrypoints": {
+    "preLaunch": [
+     "dev.rdh.gla.GlaLoader::load"
+    ]
+   },
+   "license": "All Rights Reserved",
+   "environment": "client"
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "3y0lo8dU",
+  "fileName": "gla-1.2.0.jar",
+  "sha1": "a8e3f1e253557826516f78c3c2b294b20309265e",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "gla",
+   "version": "1.2.0",
+   "name": "GLA",
+   "description": "OpenGL Additions for macOS",
+   "icon": "gla.png",
+   "authors": [
+    "rdh"
+   ],
+   "entrypoints": {
+    "preLaunch": [
+     "dev.rdh.gla.GlaLoader::load"
+    ]
+   },
+   "license": "All Rights Reserved",
+   "environment": "client"
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "4HgtdJ7f",
+  "project_id": "nSRLvOHG",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Iris Shadow Mapper 1.0.4",
+  "version_number": "1.0.4",
+  "changelog_url": null,
+  "date_published": "2026-06-19T19:18:44.827232Z",
+  "downloads": 455175,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "RmYANkwY",
+    "hashes": {
+     "sha1": "91daf226c77ddd078fd8ce17ff7371f443829d8d",
+     "sha512": "6094675395a23ef151b3107d65c4e7576e2d9291ad919e4017c77a9e573a8e5f59df4fd64ae312220be6f92a471001595850991232c6eea23acb4466e3780e29"
+    },
+    "url": "https://cdn.modrinth.com/data/nSRLvOHG/versions/4HgtdJ7f/fism%2B26.2-1.0.4.jar",
+    "filename": "fism+26.2-1.0.4.jar",
+    "primary": true,
+    "size": 23235,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "9ek39DRZ",
+  "project_id": "nSRLvOHG",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Fancy World Animations 1.0.2",
+  "version_number": "1.0.2",
+  "changelog_url": null,
+  "date_published": "2026-06-14T13:19:21.798724Z",
+  "downloads": 100685,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wqPLfLp0",
+    "hashes": {
+     "sha512": "f554a1d8ca86f7454d5fe2f1e6aa437129c000cf66437a8946b194c036982ee4c36dd01fe2cf4a990410a738ad441399bfeb817f5a1f55c02a4d1ee2d2cfc3e3",
+     "sha1": "2d3304575766008462d1e1474c673fcde0ff06f1"
+    },
+    "url": "https://cdn.modrinth.com/data/nSRLvOHG/versions/9ek39DRZ/fism%2B1.21.11-1.0.2.jar",
+    "filename": "fism+1.21.11-1.0.2.jar",
+    "primary": true,
+    "size": 24593,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "unknown",
+  "id": "45VanYaM",
+  "project_id": "nSRLvOHG",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Fancy World Animations 1.0.1",
+  "version_number": "1.0.1",
+  "changelog_url": null,
+  "date_published": "2026-06-11T17:07:20.940370Z",
+  "downloads": 298,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8T6q1vn9",
+    "hashes": {
+     "sha512": "4fdfd9d82e2c5c75b417cca64d6000be5141319a4375dd8b26d8b78ff87859aa4fbfe9b82235ba6683662dad05cc9bf33d4aaa912d3bd26abb82a1fb8ab3d01f",
+     "sha1": "3ada3a0abda1e6894680ae7af811a01bad11677f"
+    },
+    "url": "https://cdn.modrinth.com/data/nSRLvOHG/versions/45VanYaM/fism%2B1.21.11-1.0.1.jar",
+    "filename": "fism+1.21.11-1.0.1.jar",
+    "primary": true,
+    "size": 27161,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "eKgNyVT3",
+  "project_id": "nSRLvOHG",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Fancy World Animations 1.0.0",
+  "version_number": "1.0.0",
+  "changelog_url": null,
+  "date_published": "2026-06-11T12:42:16.779660Z",
+  "downloads": 209,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mWwhvYGb",
+    "hashes": {
+     "sha512": "c1c4a6203178c3e57a145a66be163d32befe5f204217bf8a589bd9c9ceb6ad3b595c977446720def8358171c2647c0694c488a426f8b4182a2dd4e42bc452606",
+     "sha1": "c60dc9c2bdab259026bbc49626a2fdfd1a3d14aa"
+    },
+    "url": "https://cdn.modrinth.com/data/nSRLvOHG/versions/eKgNyVT3/fism-1.0.0.jar",
+    "filename": "fism-1.0.0.jar",
+    "primary": true,
+    "size": 29195,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

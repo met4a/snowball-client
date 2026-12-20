@@ -1,0 +1,210 @@
+[
+ {
+  "id": "hYykXjDp",
+  "slug": "fzzy-config",
+  "title": "Fzzy Config",
+  "license": {
+   "id": "LicenseRef-TDL-M",
+   "name": "",
+   "url": "https://github.com/fzzyhmstrs/Timefall-Development-Licence-Modified"
+  },
+  "client_side": "required",
+  "server_side": "required",
+  "source_url": "https://github.com/fzzyhmstrs/fconfig"
+ },
+ {
+  "id": "YL57xq9U",
+  "slug": "iris",
+  "title": "Iris Shaders",
+  "license": {
+   "id": "LGPL-3.0-only",
+   "name": "GNU Lesser General Public License v3.0 only",
+   "url": null
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/IrisShaders/Iris"
+ },
+ {
+  "id": "EE4vxUHj",
+  "slug": "greenlight",
+  "title": "Greenlight",
+  "license": {
+   "id": "LGPL-3.0-only",
+   "name": "GNU Lesser General Public License v3.0 only",
+   "url": null
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/FlashyReese/greenlight"
+ },
+ {
+  "id": "9s6osm5g",
+  "slug": "cloth-config",
+  "title": "Cloth Config API",
+  "license": {
+   "id": "LGPL-3.0-only",
+   "name": "GNU Lesser General Public License v3.0 only",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/shedaniel/ClothConfig/"
+ },
+ {
+  "id": "hbSfT032",
+  "slug": "polydium",
+  "title": "Polydium (VulkanMod+)",
+  "license": {
+   "id": "LicenseRef-Polyform-Shield",
+   "name": "",
+   "url": "https://github.com/Polyfrost/Polydium/blob/main/LICENSE.md"
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/Polyfrost/Polydium"
+ },
+ {
+  "id": "Bh37bMuy",
+  "slug": "reeses-sodium-options",
+  "title": "Reese's Sodium Options",
+  "license": {
+   "id": "MIT",
+   "name": "MIT License",
+   "url": null
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/FlashyReese/reeses-sodium-options"
+ },
+ {
+  "id": "mOgUt4GM",
+  "slug": "modmenu",
+  "title": "Mod Menu",
+  "license": {
+   "id": "MIT",
+   "name": "MIT License",
+   "url": null
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/TerraformersMC/ModMenu"
+ },
+ {
+  "id": "AibBIVmj",
+  "slug": "oneconfig",
+  "title": "OneConfig",
+  "license": {
+   "id": "LicenseRef-LGPL-3.0-with-Additional-Terms-Applicable-to-OneConfig",
+   "name": "",
+   "url": "https://raw.githubusercontent.com/Polyfrost/OneConfig/refs/heads/v1/LICENSE"
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/Polyfrost/OneConfig"
+ },
+ {
+  "id": "AANobbMI",
+  "slug": "sodium",
+  "title": "Sodium",
+  "license": {
+   "id": "LicenseRef-Polyform-Shield-1.0.0",
+   "name": "",
+   "url": "https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md"
+  },
+  "client_side": "required",
+  "server_side": "unsupported",
+  "source_url": "https://github.com/CaffeineMC/sodium"
+ },
+ {
+  "id": "P7dR8mSH",
+  "slug": "fabric-api",
+  "title": "Fabric API",
+  "license": {
+   "id": "Apache-2.0",
+   "name": "Apache License 2.0",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/FabricMC/fabric-api"
+ },
+ {
+  "id": "yM94ont6",
+  "slug": "notenoughcrashes",
+  "title": "Not Enough Crashes",
+  "license": {
+   "id": "MIT",
+   "name": "MIT License",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/natanfudge/Not-Enough-Crashes"
+ },
+ {
+  "id": "1eAoo2KR",
+  "slug": "yacl",
+  "title": "YetAnotherConfigLib (YACL)",
+  "license": {
+   "id": "LGPL-3.0-or-later",
+   "name": "GNU Lesser General Public License v3.0 or later",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/isXander/YetAnotherConfigLib"
+ },
+ {
+  "id": "H8CaAYZC",
+  "slug": "starlight",
+  "title": "Starlight (Fabric)",
+  "license": {
+   "id": "LGPL-3.0-only",
+   "name": "GNU Lesser General Public License v3.0 only",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/PaperMC/Starlight"
+ },
+ {
+  "id": "Ha28R6CL",
+  "slug": "fabric-language-kotlin",
+  "title": "Fabric Language Kotlin",
+  "license": {
+   "id": "Apache-2.0",
+   "name": "Apache License 2.0",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/FabricMC/fabric-language-kotlin/"
+ },
+ {
+  "id": "eXts2L7r",
+  "slug": "placeholder-api",
+  "title": "Text Placeholder API",
+  "license": {
+   "id": "LGPL-3.0-only",
+   "name": "GNU Lesser General Public License v3.0 only",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "optional",
+  "source_url": "https://github.com/Patbox/TextPlaceholderAPI"
+ },
+ {
+  "id": "VSNURh3q",
+  "slug": "c2me-fabric",
+  "title": "Concurrent Chunk Management Engine (Fabric)",
+  "license": {
+   "id": "LGPL-3.0-only",
+   "name": "GNU Lesser General Public License v3.0 only",
+   "url": null
+  },
+  "client_side": "optional",
+  "server_side": "required",
+  "source_url": "https://github.com/RelativityMC/C2ME-fabric"
+ }
+]

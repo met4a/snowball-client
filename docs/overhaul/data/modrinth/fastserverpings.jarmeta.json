@@ -1,0 +1,81 @@
+{
+ "26.2": {
+  "versionId": "ULVx1pVA",
+  "fileName": "FastServerPings-1.1.5+26.4.jar",
+  "sha1": "988643a387adbdd5d636afcb38417c91c32eba24",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "fastserverpings",
+   "version": "1.1.5+26.4",
+   "name": "FastServerPings",
+   "description": "Rewritten server ping pipeline using optimized Netty I/O, reduced overhead, and SWR caching for faster server lists on Fabric.",
+   "authors": [
+    "vansen"
+   ],
+   "icon": "assets/icon.png",
+   "contact": {
+    "repo": "https://github.com/vansencool/FastServerPings"
+   },
+   "license": "MIT",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "net.vansen.fastserverpings.FastServerPings"
+    ]
+   },
+   "mixins": [
+    "fastserverpings.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": "*",
+    "minecraft": ">=26.1- <26.5-"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_root project 'FastServerPings'"
+  ],
+  "licenceHeads": {
+   "LICENSE_root project 'FastServerPings'": "The MIT License (MIT)\n\nCopyright (c) 2026 \n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, me"
+  }
+ },
+ "1.21.11": {
+  "versionId": "2BvcoPHo",
+  "fileName": "FastServerPings-1.1.4+1.21.11.jar",
+  "sha1": "6bbe2b1395699b1739f680bc0a57b766102db786",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "fastserverpings",
+   "version": "1.1.4+1.21.11",
+   "name": "FastServerPings",
+   "description": "Rewritten server ping pipeline using optimized Netty I/O, reduced overhead, and SWR caching for faster server lists on Fabric.",
+   "authors": [
+    "vansencool"
+   ],
+   "icon": "assets/icon.png",
+   "contact": {
+    "repo": "https://github.com/vansencool/FastServerPings"
+   },
+   "license": "MIT",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "net.vansen.fastserverpings.FastServerPings"
+    ]
+   },
+   "mixins": [
+    "fastserverpings.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": "*",
+    "fabric": "*",
+    "minecraft": "1.21.11"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_root project 'FastServerPings'"
+  ],
+  "licenceHeads": {
+   "LICENSE_root project 'FastServerPings'": "The MIT License (MIT)\n\nCopyright (c) 2026 \n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, me"
+  }
+ }
+}

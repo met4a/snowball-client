@@ -1,0 +1,91 @@
+{
+ "26.2": {
+  "versionId": "4HgtdJ7f",
+  "fileName": "fism+26.2-1.0.4.jar",
+  "sha1": "91daf226c77ddd078fd8ce17ff7371f443829d8d",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "fism",
+   "version": "1.0.4",
+   "name": "Faster Iris Shadow Mapper",
+   "description": "Makes Iris shadow mapping process faster",
+   "authors": [
+    "maDU59_"
+   ],
+   "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+   },
+   "license": "MIT",
+   "icon": "assets/fism/icon.png",
+   "environment": "*",
+   "entrypoints": {},
+   "mixins": [
+    {
+     "config": "fism.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "depends": {
+    "fabricloader": ">=0.19",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_fism"
+  ],
+  "licenceHeads": {
+   "LICENSE_fism": "MIT License\r\n\r\nCopyright (c) <year> <copyright holders>\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, c"
+  }
+ },
+ "1.21.11": {
+  "versionId": "9ek39DRZ",
+  "fileName": "fism+1.21.11-1.0.2.jar",
+  "sha1": "2d3304575766008462d1e1474c673fcde0ff06f1",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "fism",
+   "version": "1.0.2",
+   "name": "Faster Iris Shadow Mapper",
+   "description": "Makes Iris shadow mapping process faster",
+   "authors": [
+    "maDU59_"
+   ],
+   "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+   },
+   "license": "MIT",
+   "icon": "assets/fism/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "fr.madu59.fism.FasterIrisShadowMapper"
+    ],
+    "client": [
+     "fr.madu59.fism.client.FasterIrisShadowMapperClient"
+    ]
+   },
+   "mixins": [
+    {
+     "config": "fism.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_fism"
+  ],
+  "licenceHeads": {
+   "LICENSE_fism": "MIT License\r\n\r\nCopyright (c) <year> <copyright holders>\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, c"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "26.2": {
+  "versionId": "HvWbv5xG",
+  "fileName": "vmp-fabric-mc26.2-0.2.0+beta.7.237-all.jar",
+  "sha1": "cb8bb53e94dcc87b18f738e5b1149dda5fe2631b",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "vmp",
+   "version": "0.2.0+beta.7.237+26.2",
+   "name": "Very Many Players",
+   "description": "A Fabric mod designed to improve server performance at high playercounts",
+   "authors": [
+    "ishland"
+   ],
+   "contact": {
+    "sources": "https://github.com/ishlandbukkit/VMP-fabric",
+    "issues": "https://github.com/ishlandbukkit/VMP-fabric/issues"
+   },
+   "license": "MIT",
+   "icon": "assets/vmp/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "com.ishland.vmp.VMPMod"
+    ]
+   },
+   "mixins": [
+    "vmp.mixins.json"
+   ],
+   "accessWidener": "vmp.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.14.13",
+    "minecraft": ">=1.20.2-beta.2",
+    "java": ">=17"
+   },
+   "breaks": {
+    "optifabric": "*"
+   },
+   "custom": {
+    "lithium:options": {}
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/asyncutil-0.1.0.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "The MIT License (MIT)\n\nCopyright (c) 2021-2025 ishland\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy"
+  }
+ },
+ "1.21.11": {
+  "versionId": "UewvbtTL",
+  "fileName": "vmp-fabric-mc1.21.11-0.2.0+beta.7.228-all.jar",
+  "sha1": "ab7db9f5fed2238045ab1a979b7b7634376bd9b2",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "vmp",
+   "version": "0.2.0+beta.7.228+1.21.11",
+   "name": "Very Many Players",
+   "description": "A Fabric mod designed to improve server performance at high playercounts",
+   "authors": [
+    "ishland"
+   ],
+   "contact": {
+    "sources": "https://github.com/ishlandbukkit/VMP-fabric",
+    "issues": "https://github.com/ishlandbukkit/VMP-fabric/issues"
+   },
+   "license": "MIT",
+   "icon": "assets/vmp/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "com.ishland.vmp.VMPMod"
+    ]
+   },
+   "mixins": [
+    "vmp.mixins.json"
+   ],
+   "accessWidener": "vmp.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.14.13",
+    "minecraft": ">=1.20.2-beta.2",
+    "java": ">=17"
+   },
+   "breaks": {
+    "optifabric": "*"
+   },
+   "custom": {
+    "lithium:options": {}
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/asyncutil-0.1.0.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "The MIT License (MIT)\n\nCopyright (c) 2021-2025 ishland\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy"
+  }
+ }
+}

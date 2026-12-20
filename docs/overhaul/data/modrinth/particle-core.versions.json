@@ -1,0 +1,338 @@
+[
+ {
+  "game_versions": [
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "NPLw1nMG",
+  "project_id": "RSeLon5O",
+  "author_id": "ANKRvkxl",
+  "featured": false,
+  "name": "Particle Core 0.3.3+fix1+26.2",
+  "version_number": "0.3.3+fix1+26.2",
+  "changelog_url": null,
+  "date_published": "2026-10-10T14:39:38.082322Z",
+  "downloads": 604321,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "pcZQvaUH",
+    "hashes": {
+     "sha1": "1e04e1a40ea29c704c5ce008a8e737938a53a7f5",
+     "sha512": "7818227221913c2be92f7ef2882abfa85629e126fdd86c5715772df27334c1774aa30a87e88cd373d7d65cebdde2576592b10767ac62fcb5de2cf54d41a8bca5"
+    },
+    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/NPLw1nMG/particle_core-0.3.3%2Bfix1%2B26.2.jar",
+    "filename": "particle_core-0.3.3+fix1+26.2.jar",
+    "primary": true,
+    "size": 141191,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "Ha28R6CL",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hYykXjDp",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "VFv6uQKM",
+  "project_id": "RSeLon5O",
+  "author_id": "ANKRvkxl",
+  "featured": false,
+  "name": "particle_core-0.3.3+26.2",
+  "version_number": "0.3.3+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-08T00:39:26.924860Z",
+  "downloads": 926707,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "jMWSKpAK",
+    "hashes": {
+     "sha1": "47c472f02c4f9eebc22e1590c02549b6be921292",
+     "sha512": "75467791b669b8cb0450b31766afd0ebfb734c0cdff020c0f1f9e95491440260823fa507d3515f347cb913143e4600feb88400174fc3d84b098ee3126fb91f48"
+    },
+    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/VFv6uQKM/particle_core-0.3.3%2B26.2.jar",
+    "filename": "particle_core-0.3.3+26.2.jar",
+    "primary": true,
+    "size": 141246,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "Ha28R6CL",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hYykXjDp",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "kIlv5noY",
+  "project_id": "RSeLon5O",
+  "author_id": "ANKRvkxl",
+  "featured": false,
+  "name": "particle_core-0.3.2+1.21.11",
+  "version_number": "0.3.2+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-02-05T20:55:42.798126Z",
+  "downloads": 2384403,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "BBhSrNVY",
+    "hashes": {
+     "sha512": "a31cfc8cdf8be7f4a7a6351b3c8e48c6576334436c7bcd07db998fd84ca8aa65c061bd4480884fa866d9c4705890a20d7d007cbdc034361fc8c0fd83a3ff944e",
+     "sha1": "9d5b466bd0eabcf49564c760b9e88d781cbe0feb"
+    },
+    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/kIlv5noY/particle_core-0.3.2%2B1.21.11.jar",
+    "filename": "particle_core-0.3.2+1.21.11.jar",
+    "primary": true,
+    "size": 141221,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hYykXjDp",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "Ha28R6CL",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "PnFj7vDC",
+  "project_id": "RSeLon5O",
+  "author_id": "ANKRvkxl",
+  "featured": false,
+  "name": "particle_core-0.3.2+1.21.11",
+  "version_number": "0.3.2+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-25T16:17:04.495524Z",
+  "downloads": 74492,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Fa4vQgdQ",
+    "hashes": {
+     "sha512": "84a85327f9217e93ed6f0f04c6966204ffcefe92b4fa1658263d78cc9cf1dee311af9435e4b777c9ee0d8f2b18016f170130c1b9bbc8951787da8afcc88ecf8f",
+     "sha1": "f0a056de47381a6def62ae3ab52c76a01a32705b"
+    },
+    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/PnFj7vDC/particle_core-0.3.2%2B1.21.11.jar",
+    "filename": "particle_core-0.3.2+1.21.11.jar",
+    "primary": true,
+    "size": 141588,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hYykXjDp",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "Ha28R6CL",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "W3cr4exx",
+  "project_id": "RSeLon5O",
+  "author_id": "ANKRvkxl",
+  "featured": false,
+  "name": "particle_core-0.3.1+1.21.11",
+  "version_number": "0.3.1+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-22T01:29:51.859652Z",
+  "downloads": 71958,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Fwkn8zO4",
+    "hashes": {
+     "sha512": "41126750bc38d7496aa16e97be71f7ad6856d52e0877a26d2d9ff0cf8c78fbea2603d5ca2f8c55360baa1b0826d64d9627a2d851100eabccf977f13e1d86ff1c",
+     "sha1": "9ee5e1f8476704b8a7c2abef9481d3ede6697eb9"
+    },
+    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/W3cr4exx/particle_core-0.3.1%2B1.21.11.jar",
+    "filename": "particle_core-0.3.1+1.21.11.jar",
+    "primary": true,
+    "size": 138653,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "Ha28R6CL",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hYykXjDp",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "OPRpSdiL",
+  "project_id": "RSeLon5O",
+  "author_id": "ANKRvkxl",
+  "featured": false,
+  "name": "particle_core-0.3.0+1.21.11",
+  "version_number": "0.3.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-21T04:15:10.503321Z",
+  "downloads": 9413,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bWV277DL",
+    "hashes": {
+     "sha1": "2b04a198b5e99a6458fa82e9b8511c2b208cf964",
+     "sha512": "ae86ea62a1102dbc1cf0e4abdb146d79db8e8f1530546a9399f5ee97023374588d6276e688251005e460ed315548e1009ed8102142a1052a1d028047f6d09aff"
+    },
+    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/OPRpSdiL/particle_core-0.3.0%2B1.21.11.jar",
+    "filename": "particle_core-0.3.0+1.21.11.jar",
+    "primary": true,
+    "size": 135487,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "Ha28R6CL",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hYykXjDp",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

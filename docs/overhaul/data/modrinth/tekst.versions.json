@@ -1,0 +1,552 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "uD9vBrd5",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.4.0+26.2",
+  "version_number": "2.4.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-17T05:14:09.235209Z",
+  "downloads": 13758,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "SzK5fpkd",
+    "hashes": {
+     "sha512": "17553f829df46129120b9c0e5fb3ef8b361b67811751292a708a808e93bb5d569ea1d2204235b4ecc57fcb6305ed6c9e5e4853308f4826d67ca2c2cc0582c6ac",
+     "sha1": "40637ed5ea97a148d71eb20e669a9d24aca64fd9"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/uD9vBrd5/tekst-2.4.0%2B26.2.jar",
+    "filename": "tekst-2.4.0+26.2.jar",
+    "primary": true,
+    "size": 96920,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "9HcF2FqT",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.4.0+1.21.11",
+  "version_number": "2.4.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-12-17T05:13:59.437718Z",
+  "downloads": 47883,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "GxIvYs9K",
+    "hashes": {
+     "sha1": "2a23e43ed6c2a8fd9dfe59fa2389ea1ac22e1220",
+     "sha512": "70a448c725bca571dfed1607ca16bf041a2eddef7500f23524ab6216ab62af50d11070b19d785f122b536464ae64f6942c82915eabcb0f759dbb548c5dcc312c"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/9HcF2FqT/tekst-2.4.0%2B1.21.11.jar",
+    "filename": "tekst-2.4.0+1.21.11.jar",
+    "primary": true,
+    "size": 98614,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "lWRZX4bD",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.3.0+26.2",
+  "version_number": "2.3.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-12T01:59:50.365182Z",
+  "downloads": 17365,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "V6v50EOO",
+    "hashes": {
+     "sha512": "96b00c6015dbbcf05001011a07654dbc054b240fb546b3d4a55305a0e229154f9b8a309d8881bf45556ef1d25e099d26d6d59e656dede3bdabe431fb0d410631",
+     "sha1": "40dc12154db225d6f53d2dd8492e49619c129188"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/lWRZX4bD/tekst-2.3.0%2B26.2.jar",
+    "filename": "tekst-2.3.0+26.2.jar",
+    "primary": true,
+    "size": 95729,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "OXFIjPZL",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.3.0+1.21.11",
+  "version_number": "2.3.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-12-12T01:59:37.750700Z",
+  "downloads": 58530,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8LdwpngR",
+    "hashes": {
+     "sha512": "53211e40026754c413109d987502a8f0f812a7da517b6a14d03926941d3d6fd531b1ea45ffad33ca8e999fd61e809ae4d0615ed276b3a43212479cff39264806",
+     "sha1": "ad68267bb3e1dec4fe7e9fef2f375ee618e029ad"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/OXFIjPZL/tekst-2.3.0%2B1.21.11.jar",
+    "filename": "tekst-2.3.0+1.21.11.jar",
+    "primary": true,
+    "size": 94361,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "315C5NbY",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.2.0+26.2",
+  "version_number": "2.2.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-06T03:41:41.953111Z",
+  "downloads": 14846,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wF80eJhq",
+    "hashes": {
+     "sha1": "3c52cd33f90fbfa67489b7bc31c9429cfe3b1db1",
+     "sha512": "dd3e6e058eb01bd20c55e64ad1c316331a42513050c8560b50ad8806d60e4693f061279c182b6d917a829533eca528c3bc2ce5751b91e3883a87afe6ac1d4210"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/315C5NbY/tekst-2.2.0%2B26.2.jar",
+    "filename": "tekst-2.2.0+26.2.jar",
+    "primary": true,
+    "size": 92291,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "hfVduk3f",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.2.0+1.21.11",
+  "version_number": "2.2.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-12-06T03:41:31.750250Z",
+  "downloads": 47960,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ag4oIdMO",
+    "hashes": {
+     "sha1": "64496be3996b2ea12aaf0f8db7cdc5b48afe6569",
+     "sha512": "8ebc1bbdcd05c7cfdf4fc5d42a510d30e2715858a4a46c8d2f521acd980213e5d9afadb17ecddd9ef56b1f6e948a0a06c8c796bf4daf99cc5508ece8f52ba4a0"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/hfVduk3f/tekst-2.2.0%2B1.21.11.jar",
+    "filename": "tekst-2.2.0+1.21.11.jar",
+    "primary": true,
+    "size": 90760,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "lo9kBGte",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.1.0+26.2",
+  "version_number": "2.1.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-04T01:44:46.997038Z",
+  "downloads": 9133,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "19dBBrzT",
+    "hashes": {
+     "sha1": "b033198d3140e7cd822d95b3e487ecc22f72946c",
+     "sha512": "0216e4549215d97ea35a093c200558f963d2dcd91e7b1298a0f4bd8b144e7116ecf4f05821cee58b0670d0f850a174df54a7a04b3907eef96ce8ae004745c3a5"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/lo9kBGte/tekst-2.1.0%2B26.2.jar",
+    "filename": "tekst-2.1.0+26.2.jar",
+    "primary": true,
+    "size": 90279,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "sjyGVRlG",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.1.0+1.21.11",
+  "version_number": "2.1.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-12-04T01:44:33.192036Z",
+  "downloads": 26403,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "CiqdzsEw",
+    "hashes": {
+     "sha1": "92d325d411b7d5aa69bc4546b0d4b3b99b52b772",
+     "sha512": "38a5a5f02097a38b6a187c5fbce4301c7476b6270a42e4a1d89ad3a368d354215b1a4c53d1d336fb134bf3a5ddd99c4bd5c0341a90c05eae42a061592106ffda"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/sjyGVRlG/tekst-2.1.0%2B1.21.11.jar",
+    "filename": "tekst-2.1.0+1.21.11.jar",
+    "primary": true,
+    "size": 88798,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "k4HTUvaL",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.0.0+26.2",
+  "version_number": "2.0.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-12-04T00:28:23.680859Z",
+  "downloads": 966,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "A312jxnu",
+    "hashes": {
+     "sha1": "c590e1188c7ea34a3129cd0ee83b3ac70eb17028",
+     "sha512": "c38cc3e900ccf9a68e4469791ee88aa807f66fb3a636f57dc5153d4dad1221cef2c39f69a954f8a53b288c5bd1cddf72ee4e2f9539112254d538c344444cc719"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/k4HTUvaL/tekst-2.0.0%2B26.2.jar",
+    "filename": "tekst-2.0.0+26.2.jar",
+    "primary": true,
+    "size": 90299,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "zJWLYgSb",
+  "project_id": "FpA7WWnj",
+  "author_id": "wxU1N9HY",
+  "featured": false,
+  "name": "Tekst 2.0.0+1.21.11",
+  "version_number": "2.0.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-12-04T00:26:44.830534Z",
+  "downloads": 3388,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "OD8BbGnt",
+    "hashes": {
+     "sha512": "35a5db272398751fb5672468eb12985ecacc0b31609176c9d4ee35a6d4d0e41f9d3b2235fb881972a79cc9def8616768fccf170d2376ba2c5f405404c5542367",
+     "sha1": "d242a08ab40c0d3d0584a1d0259a289b93c08d9a"
+    },
+    "url": "https://cdn.modrinth.com/data/FpA7WWnj/versions/zJWLYgSb/tekst-2.0.0%2B1.21.11.jar",
+    "filename": "tekst-2.0.0+1.21.11.jar",
+    "primary": true,
+    "size": 88821,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "hbSfT032",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AibBIVmj",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

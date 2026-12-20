@@ -1,0 +1,1007 @@
+[
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.4",
+   "26.4.1"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "3Klv7aWV",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.3+26.1.2-fabric",
+  "version_number": "2.2.3+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-14T14:32:34.179243Z",
+  "downloads": 479401,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "qfBLVRjK",
+    "hashes": {
+     "sha1": "d578e9e067c8f598bb5eee60b8a1d575edbbcfdf",
+     "sha512": "b35428bb1c687d2884d92e5a69b6e29653a1ade8bbe91e709a06083214e7c90d6ce49ed6a980a1a98f5673f358eeed252f62137d7d7eef879a1c729392df8bc7"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/3Klv7aWV/asynclogger-2.2.3%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.2.3+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 584418,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "P5wu4rZ2",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.3+1.21.11-fabric",
+  "version_number": "2.2.3+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-14T14:32:32.641339Z",
+  "downloads": 163444,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "4910VCeK",
+    "hashes": {
+     "sha1": "1514721244703f0c0b8710a999e79b5599596bee",
+     "sha512": "c85dca36e9f58981bac003f33e20c5d7dae425cbcb0a3f8af691cfd32f94e11905d50bae631a3d04c77a473dc22f489c6b4920394eb7c556e28996685a28cbf7"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/P5wu4rZ2/asynclogger-2.2.3%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.2.3+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 596178,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "Ert0LmWj",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.2+26.1.2-fabric",
+  "version_number": "2.2.2+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-12T08:59:31.683483Z",
+  "downloads": 494916,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8ea9d7rd",
+    "hashes": {
+     "sha1": "d1affbf48c50f60ae59e6b66fb78b1e6427bfddf",
+     "sha512": "2775a667b13ade2e2596a5de0662abef41c837c5cb33152b305beb59eacbfe671f2fc0853f50f86c162d96ff78b7f9f59cf4ba654e6a9d3685b6d73709b05253"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/Ert0LmWj/asynclogger-2.2.2%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.2.2+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 584150,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "jVrQSTSp",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.2+1.21.11-fabric",
+  "version_number": "2.2.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-12T08:59:26.843235Z",
+  "downloads": 65343,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "UimSGGza",
+    "hashes": {
+     "sha1": "bdc43be82d390207185c3f5ff7b152937c73c069",
+     "sha512": "88df926e56b43aeb65b55dbac6853dde5f216d3489355b37bdf4763b7c0397de72b8d30160776a9ef2e8db3b424f5c7736e609d77ab960886fb3dd7a28da9bcb"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/jVrQSTSp/asynclogger-2.2.2%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.2.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 595909,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3-snapshot-1",
+   "26.3-snapshot-2",
+   "26.3-snapshot-3",
+   "26.3-snapshot-4",
+   "26.3-snapshot-5"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "MiNRI6LE",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.1+26.1.2-fabric",
+  "version_number": "2.2.1+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-25T01:49:42.132498Z",
+  "downloads": 153130,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "miMuS5dP",
+    "hashes": {
+     "sha1": "e5efc67b67907cbd157e6895a81bc7555c24f5cf",
+     "sha512": "959b0d8dda88bc0200a5b4c48f77d42dfde99ed974e7dc8170e766930c32bd2ad52033ebd74da46a6bd2a04aa795b64921fb67c92fe88c4528c4c90e26d75406"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/MiNRI6LE/asynclogger-2.2.1%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.2.1+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 584144,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "KgE1azbw",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.1+1.21.11-fabric",
+  "version_number": "2.2.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-25T01:49:40.816371Z",
+  "downloads": 18520,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "gScFJrJM",
+    "hashes": {
+     "sha1": "54fc5efbb0310c7ad4a19fc0bd728d7738b4ceb7",
+     "sha512": "c0f5e4bb1730290ecdbb6236922eb541ff787906d2284ca4574515e656c789946fb3a460aaa4ffff7cae26adfa723a4e1df7173a88706cb3d9877e67c41234f3"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/KgE1azbw/asynclogger-2.2.1%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.2.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 595899,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "iXKHoD6e",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.0+26.1.2-fabric",
+  "version_number": "2.2.0+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-21T13:09:10.108713Z",
+  "downloads": 1840,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "plIZJIXf",
+    "hashes": {
+     "sha1": "b6a9ec0789c09ee5d8272d34fb21461c07720337",
+     "sha512": "7b24a49ca239bf9e4bb6333fd37f00c37869d2c08b094196dd3d2a8b8343375a860bc64969dbe0116b95f43dcf86bfc8d668d9cba9ec2d314860ed980a971d1a"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/iXKHoD6e/asynclogger-2.2.0%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.2.0+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 584143,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "LWjBiYWq",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.2.0+1.21.11-fabric",
+  "version_number": "2.2.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-21T13:09:08.225381Z",
+  "downloads": 431,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "n1WvgoJt",
+    "hashes": {
+     "sha1": "1bd225d40cda569c2f11070ed02b3ff31df1048d",
+     "sha512": "0d2ccf3260daf0becfb62696037a0d01aa8ccf33484969c84e884472eb2ee5d8b9500b3d114f045e4803bd3f145f23f5327175a35ecf0e0bee7671f753d7bf59"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/LWjBiYWq/asynclogger-2.2.0%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.2.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 595899,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "MCoxIcu9",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.1.2+26.1.2-fabric",
+  "version_number": "2.1.2+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-02T13:30:59.370196Z",
+  "downloads": 148449,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "WxitmfZE",
+    "hashes": {
+     "sha512": "6e1a796f0fdffe9f02d61f0b27b68aac22fbc0f28c963c47cdbf55fedd5f9aa6a22bcea3a9a93b4885f2f819e219e05f45672f8205673f4c74058f3284a476ef",
+     "sha1": "a8bdcca229399792d33eb5de3bd1fc8c1bb95f2e"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/MCoxIcu9/asynclogger-2.1.2%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.1.2+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 579647,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "mLWTXnnM",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.1.2+1.21.11-fabric",
+  "version_number": "2.1.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-02T13:30:57.783348Z",
+  "downloads": 3451,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mGQsm7OO",
+    "hashes": {
+     "sha1": "9c9f738223b41b2dbffd07a3edf50e6d41d37c63",
+     "sha512": "ff784557f3eed838d4e17f24192dc2dd28792937c1bf102ea7168a4e6ec4a63b2b747ea66e9bea215e01ef49fdf04aa4820829cfadcb2fa6df4a42fdd061789e"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/mLWTXnnM/asynclogger-2.1.2%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.1.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 591379,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "2x8WhwAw",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.1.1+26.1.2-fabric",
+  "version_number": "2.1.1+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-29T13:44:35.461884Z",
+  "downloads": 1411,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "QlRXLZjp",
+    "hashes": {
+     "sha512": "afc03a5c2a82dea5b395460b9b4e64259159d0b7d0fc968e344792d7c570697445bd199d5b1dbfcc43f38fbb7af00d6d7170d0312f45f280ae2bbfb35a8e2842",
+     "sha1": "ef73661219cf694a3baff047ebaa26bbc5b76bb9"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/2x8WhwAw/asynclogger-2.1.1%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.1.1+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 579132,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "RuhVVzw1",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.1.1+1.21.11-fabric",
+  "version_number": "2.1.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-29T13:44:32.846447Z",
+  "downloads": 340,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ud5EBHfu",
+    "hashes": {
+     "sha512": "5dc42aac75616ae9c7915540a6c7a12f04f7bb2a98ff5f9cb7d2d42061978a271ba3863c66652a488b6b1fe58331faa1f2b1609e8d7d9d1d20c5a078c5f63287",
+     "sha1": "cb34ebedfac7b29db0cde76fc5e9b917465fcf70"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/RuhVVzw1/asynclogger-2.1.1%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.1.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 590873,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "Nesh2zZw",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.1.0+26.1.2-fabric",
+  "version_number": "2.1.0+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-28T10:50:27.048713Z",
+  "downloads": 19534,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "IMMC4C7k",
+    "hashes": {
+     "sha512": "2412f7d4d8c447e07e4caaf591f216cd87aea64dc53a725f7cf788f44b3a77e97b2569b5bdd9641c8360b1f792320951f517f866e8b9888ee9d3925340e21cd3",
+     "sha1": "8a3e463b67b6e4a7763e8b6acd01e25f7dc338a7"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/Nesh2zZw/asynclogger-2.1.0%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.1.0+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 579088,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "YzpPHq0u",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.1.0+1.21.11-fabric",
+  "version_number": "2.1.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-28T10:50:24.643627Z",
+  "downloads": 169,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "tLeUwxsK",
+    "hashes": {
+     "sha512": "2e5cba43da82fc898df77bc16f0cf4fbcb4aa0082e18ae4e96eca9a19a3b725c6e72ff3645edebd25db6f3d047eb6802d6b89a6962b96c5fe046456c7550d075",
+     "sha1": "14cc6684d3a84aa34e37b077868c77899020cd75"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/YzpPHq0u/asynclogger-2.1.0%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.1.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 590831,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "HTJRvzlX",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.0.1+26.1.2-fabric",
+  "version_number": "2.0.1+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-27T09:00:07.005054Z",
+  "downloads": 574,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "SE0YBW9N",
+    "hashes": {
+     "sha512": "4a53004479c6f85a341a530d80bdb5f6de5ba090edbbec3bfdaaa2eb7e253c1ee7fe8f0c355cb2fc7f0e4c279c49c6b13a1584a9512e474f7c8b0f3ef8dce089",
+     "sha1": "0da035c62649743a211866a5136d567755a4a99a"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/HTJRvzlX/asynclogger-2.0.1%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.0.1+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 574736,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "rgmJdFj8",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.0.1+1.21.11-fabric",
+  "version_number": "2.0.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-27T09:00:03.327103Z",
+  "downloads": 136,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "xYkYMdmS",
+    "hashes": {
+     "sha1": "55cf448866c1f47c9966777f2b4afc3424f30b8e",
+     "sha512": "eb6f6ec331576b63ed7168e9ab77d38e35e2d9104ba3f1eb8c197f8febd88fa1613b58b3b1dad9277dbbdcfdb546e193c0e01ea30d161644e1e78f7db9d6a0a1"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/rgmJdFj8/asynclogger-2.0.1%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.0.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 586457,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "DVKXJXfL",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.0.0+26.1.2-fabric",
+  "version_number": "2.0.0+26.1.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-26T23:21:29.802443Z",
+  "downloads": 140,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "VzQDWwGv",
+    "hashes": {
+     "sha1": "45034f7e9008649d0d1c7f757cad37a920ed41e1",
+     "sha512": "ad2efc6eee70bae08fa8f71ef83e944509ca48e1f612fa0c5393b25765130ec863505d0d4d3ae642dec030c511221704bf480e35b798633ce05a217f345c2244"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/DVKXJXfL/asynclogger-2.0.0%2B26.1.2-fabric.jar",
+    "filename": "asynclogger-2.0.0+26.1.2-fabric.jar",
+    "primary": true,
+    "size": 574749,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "elyyTyS0",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 2.0.0+1.21.11-fabric",
+  "version_number": "2.0.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-26T23:21:25.776076Z",
+  "downloads": 85,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "RorW4TqP",
+    "hashes": {
+     "sha512": "926300c38f73fc809c3f2037d2e5552257998af5aba6325cc3ef5648ca61e765554acfbccfbc3e5860c7cf278a6ad26de29d54fb6cf5074eab5c499087fb30d4",
+     "sha1": "b68eacab77dd65049fcaa23328f5da38bb0dd894"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/elyyTyS0/asynclogger-2.0.0%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-2.0.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 586469,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "THjg0VgO",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.1.4+26.1.1-fabric",
+  "version_number": "1.1.4+26.1.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-12T12:46:17.235400Z",
+  "downloads": 18086,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "WYGNxAXl",
+    "hashes": {
+     "sha1": "a71e5d1e52584796ce1c5a26323816216d2bd5b8",
+     "sha512": "01470881030f3c402ca2a68a8d0f7ba31089c52cd7e7e547ed1a85d1e22bb984622a004486d3e6453f8d2302016d373b116db850b74034ebd03bebc3ff7ae522"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/THjg0VgO/asynclogger-1.1.4%2B26.1.1-fabric.jar",
+    "filename": "asynclogger-1.1.4+26.1.1-fabric.jar",
+    "primary": true,
+    "size": 564700,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "gOjnKRwE",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.1.4+1.21.11-fabric",
+  "version_number": "1.1.4+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-12T12:46:13.868325Z",
+  "downloads": 1163,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "a0OIpHbN",
+    "hashes": {
+     "sha512": "882eae678d08cae7bc466de383dc812821d95c8091bd49259f5ce7d5045d78e6d50f1965fca2c4ebcf1921fa44e342c0dbe6d6063bc335a3a69de685dd6ccf18",
+     "sha1": "dc9ffacabf14cfbeb8c131b81493d7aabe55fb6a"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/gOjnKRwE/asynclogger-1.1.4%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-1.1.4+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 576154,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "EVdiTcv0",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.1.3+1.21.11-fabric",
+  "version_number": "1.1.3+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-12T09:14:50.795151Z",
+  "downloads": 44,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "4OUXNyzp",
+    "hashes": {
+     "sha1": "bcd7baeecd44f2eeb7b6a56be9c83823c5644409",
+     "sha512": "8c31e7fc563b90bc2cd631c25568d448072c4508a555da1b47b0b333bceee40c8f793f4aca527f5e24395e8144df62c3f964d4efaf4d26b3ff1ef912b1271174"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/EVdiTcv0/asynclogger-1.1.3%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-1.1.3+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 576154,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "ycLDFxU2",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.1.2+1.21.11-fabric",
+  "version_number": "1.1.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-15T06:46:19.278554Z",
+  "downloads": 963,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "IVSzCS27",
+    "hashes": {
+     "sha1": "23e4b8f56f002df197ef46a4747d08f35e5b5ff9",
+     "sha512": "3ef47485a5d7b8774144e564472e1e6a198cad6c1668d4bf61794cf19e3da438b0df5eae533c949e7674d6580acacc05d3ce623fbea85481323e39a0292a1a13"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/ycLDFxU2/asynclogger-1.1.2%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-1.1.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 575726,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "5RyR2YxJ",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.1.1+1.21.11-fabric",
+  "version_number": "1.1.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-18T09:46:39.391033Z",
+  "downloads": 154,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8cJkiJ8b",
+    "hashes": {
+     "sha1": "bf66eeef2493eddba3ce8c398c9a853e7310bf28",
+     "sha512": "63bd2018d910e4f7433214e4efb0f05fb919633a204141b36016cdd70e90f90bf64eaf8b357e348bc232680e330e7f674adcf9161633ec0b68683686c086e9be"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/5RyR2YxJ/asynclogger-1.1.1%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-1.1.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 575707,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "dKbrD64w",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.1.0+1.21.11-fabric",
+  "version_number": "1.1.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-05T01:21:02.574368Z",
+  "downloads": 23,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8hSADxwH",
+    "hashes": {
+     "sha512": "990aa751a10fd646822f77f3716f38a65afd18c8fd8f0c866e5d16cdce7ebc8b8e34f9e6dc51a32a70c47a2455fce81ae372fa3da8bb2658b95ddfe4628160c4",
+     "sha1": "52fad232fdba7a046197c4c8be4fa0cfc88d8b85"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/dKbrD64w/asynclogger-1.1.0%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-1.1.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 575708,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "cGotwPHn",
+  "project_id": "zvNzKfGF",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Async Logger 1.0.0+1.21.11-fabric",
+  "version_number": "1.0.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-21T04:22:37.557528Z",
+  "downloads": 27,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "XIx6OKgU",
+    "hashes": {
+     "sha512": "ab1fe35cb107905d73ed604b0b92a8d5612a507ec926bc54e37b78d32c735aafac3826372c8b555177edaa82b3709ceb54ab0344b434071bfa1ee9e563d02e97",
+     "sha1": "e13d767182dfb1302bfdc7db89ddc509e0320263"
+    },
+    "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/cGotwPHn/asynclogger-1.0.0%2B1.21.11-fabric.jar",
+    "filename": "asynclogger-1.0.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 566152,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

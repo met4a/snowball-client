@@ -1,0 +1,58 @@
+{
+ "26.2": {
+  "versionId": "lO79NMOH",
+  "fileName": "slipstream-26.3-fabric-0.2.0.jar",
+  "sha1": "bf57f4324e20be1f195f02a2b45e063cf4aff0e2",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "slipstream",
+   "version": "0.2.0",
+   "name": "Slipstream",
+   "description": "Optimized frame presentation",
+   "icon": "slipstream.png",
+   "authors": [
+    "rdh"
+   ],
+   "license": "MIT",
+   "environment": "client",
+   "mixins": [
+    "slipstream.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.1",
+    "java": ">=25"
+   }
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "o9u5V6ii",
+  "fileName": "slipstream-1.21.11-fabric-0.2.0.jar",
+  "sha1": "cd8df1335435a560edf37f8b8afeb6ca082f0add",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "slipstream",
+   "version": "0.2.0",
+   "name": "Slipstream",
+   "description": "Optimized frame presentation",
+   "icon": "slipstream.png",
+   "authors": [
+    "rdh"
+   ],
+   "license": "MIT",
+   "environment": "client",
+   "mixins": [
+    "slipstream.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=1.21.5 <=1.21.11",
+    "java": ">=21"
+   }
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

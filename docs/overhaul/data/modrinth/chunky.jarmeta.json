@@ -1,0 +1,98 @@
+{
+ "26.2": {
+  "versionId": "4TTPJJVn",
+  "fileName": "Chunky-Fabric-1.5.116.jar",
+  "sha1": "01d379fb671fbb58c74f9e622716b6e39a534cfe",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "chunky",
+   "version": "1.5.116",
+   "name": "Chunky",
+   "description": "Pre-generates chunks, quickly, efficiently, and safely",
+   "authors": [
+    "pop4959"
+   ],
+   "contact": {
+    "website": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "repo": "https://github.com/pop4959/Chunky",
+    "sources": "https://github.com/pop4959/Chunky",
+    "issues": "https://github.com/pop4959/Chunky/issues"
+   },
+   "license": "GPLv3",
+   "icon": "assets/chunky/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "org.popcraft.chunky.ChunkyFabric"
+    ]
+   },
+   "mixins": [
+    "chunky.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": ">=0.150.0",
+    "minecraft": ">=26.1",
+    "java": ">=25"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/ZwVJukcNQG"
+     }
+    }
+   }
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "1CpEkmcD",
+  "fileName": "Chunky-Fabric-1.4.55.jar",
+  "sha1": "19c34a23a5c1b2f6c73117b8eb4524b521e1926b",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "chunky",
+   "version": "1.4.55",
+   "name": "Chunky",
+   "description": "Pre-generates chunks, quickly, efficiently, and safely",
+   "authors": [
+    "pop4959"
+   ],
+   "contact": {
+    "website": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "repo": "https://github.com/pop4959/Chunky",
+    "sources": "https://github.com/pop4959/Chunky",
+    "issues": "https://github.com/pop4959/Chunky/issues"
+   },
+   "license": "GPLv3",
+   "icon": "assets/chunky/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "org.popcraft.chunky.ChunkyFabric"
+    ]
+   },
+   "mixins": [
+    "chunky.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric": "*",
+    "minecraft": ">=1.21.11",
+    "java": ">=21"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/ZwVJukcNQG"
+     }
+    }
+   }
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

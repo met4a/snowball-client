@@ -1,0 +1,543 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "Sv2umZQf",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.11",
+  "version_number": "3.11.11",
+  "changelog_url": null,
+  "date_published": "2026-12-08T16:27:01.006649Z",
+  "downloads": 53379,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "MRvNECLJ",
+    "hashes": {
+     "sha1": "9da23813071eb74d1a15519d8ce5a9d1e0421005",
+     "sha512": "bbd98e33eec00923313e84205462b9891b183cda4badfc1299be47d90f49b870fa361470535931a411c2f5119e0f91929e145e40404ff6886ea857c74d352d37"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Sv2umZQf/dynamic-fps-3.11.11%2Bminecraft-26.2.0-fabric.jar",
+    "filename": "dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar",
+    "primary": true,
+    "size": 190167,
+    "file_type": null
+   },
+   {
+    "id": "5ACC6I9M",
+    "hashes": {
+     "sha512": "c92fe5863eb7756bdefa29254d46f29fa35e662d0e82d297338ec28c707ce8d0eb05b7e05a2a36810676e78ec23ab336a45b356938bef9ab3dc853cb6a2fc418",
+     "sha1": "8a74a76b499e86a38b34a9360a52acc8f2f6890d"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Sv2umZQf/dynamic-fps-3.11.11%2Bminecraft-26.2.0-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.11+minecraft-26.2.0-fabric-sources.jar",
+    "primary": false,
+    "size": 14303,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "pC2JjFw1",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.9",
+  "version_number": "3.11.9",
+  "changelog_url": null,
+  "date_published": "2026-06-16T16:00:18.345659Z",
+  "downloads": 4693911,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wA1uf35d",
+    "hashes": {
+     "sha512": "79b13548d7e9de9abfa23e062724a885e5341f371c500d6570056ecea7db00c2f7ace5a7288179ad8baec575b4aa992b91dccbc940c584cb5cddf0bc7aeb892f",
+     "sha1": "e8cd9e4fbc6d42091faffc873b0801f1189ed6a5"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/pC2JjFw1/dynamic-fps-3.11.9%2Bminecraft-26.2.0-fabric.jar",
+    "filename": "dynamic-fps-3.11.9+minecraft-26.2.0-fabric.jar",
+    "primary": true,
+    "size": 188740,
+    "file_type": null
+   },
+   {
+    "id": "ViO7UnKi",
+    "hashes": {
+     "sha512": "c92fe5863eb7756bdefa29254d46f29fa35e662d0e82d297338ec28c707ce8d0eb05b7e05a2a36810676e78ec23ab336a45b356938bef9ab3dc853cb6a2fc418",
+     "sha1": "8a74a76b499e86a38b34a9360a52acc8f2f6890d"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/pC2JjFw1/dynamic-fps-3.11.9%2Bminecraft-26.2.0-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.9+minecraft-26.2.0-fabric-sources.jar",
+    "primary": false,
+    "size": 14303,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "tDptM9tq",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.8",
+  "version_number": "3.11.8",
+  "changelog_url": null,
+  "date_published": "2026-06-16T15:13:37.344863Z",
+  "downloads": 2057,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "hHsyIeXO",
+    "hashes": {
+     "sha1": "2a421faaac87555ad2a3c7a992adb16db912bf87",
+     "sha512": "4a4d44e0967503962f834e7298593b94bdef1720ce41a28775dc00e1af60e0e60d4252101a9b1743955309c336aab05318eba84da1674f0126a4a21125e92f0b"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/tDptM9tq/dynamic-fps-3.11.8%2Bminecraft-26.2.0-fabric.jar",
+    "filename": "dynamic-fps-3.11.8+minecraft-26.2.0-fabric.jar",
+    "primary": true,
+    "size": 188624,
+    "file_type": null
+   },
+   {
+    "id": "W8Jic2Cl",
+    "hashes": {
+     "sha1": "8a74a76b499e86a38b34a9360a52acc8f2f6890d",
+     "sha512": "c92fe5863eb7756bdefa29254d46f29fa35e662d0e82d297338ec28c707ce8d0eb05b7e05a2a36810676e78ec23ab336a45b356938bef9ab3dc853cb6a2fc418"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/tDptM9tq/dynamic-fps-3.11.8%2Bminecraft-26.2.0-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.8+minecraft-26.2.0-fabric-sources.jar",
+    "primary": false,
+    "size": 14303,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "Fab7e5Th",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.6",
+  "version_number": "3.11.6",
+  "changelog_url": null,
+  "date_published": "2026-04-05T17:50:12.031346Z",
+  "downloads": 4196332,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "1RIZ76DQ",
+    "hashes": {
+     "sha512": "c45652252e2176cb8e2c44dfd9032c617135a100dcf161b9e6e6717803c14d1359d0f940fa10dc1aa6ad80669983f4b9c5636c0c2953d3314e06f893f0cdc736",
+     "sha1": "2e5ab45e69b43812491cfa34f8f7a4ce7623c233"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Fab7e5Th/dynamic-fps-3.11.6%2Bminecraft-1.21.11-fabric.jar",
+    "filename": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
+    "primary": true,
+    "size": 219961,
+    "file_type": null
+   },
+   {
+    "id": "WPBmGmbe",
+    "hashes": {
+     "sha1": "ffe6f0c6db5e011b7873c9bc68dd15c53d422ba8",
+     "sha512": "e268f62d2f029528648ba7238d95c97f0cd939ddd2178a77c6d6eec4a6be4b00ea4280e8addd3ea0d08411948bc4172aa2f73e6fc71af6d1cddb92aebdd5fd00"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/Fab7e5Th/dynamic-fps-3.11.6%2Bminecraft-1.21.11-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 130215,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "PUe5Asxs",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.4",
+  "version_number": "3.11.4",
+  "changelog_url": null,
+  "date_published": "2026-01-29T18:28:04.776531Z",
+  "downloads": 3399611,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "GZqjf1Ir",
+    "hashes": {
+     "sha1": "966c7f4018ef34f469bbf54d7e6b64b686a727ab",
+     "sha512": "e52e4f2aa21bd3d2276499eb60c7ef582147c178119648a8e08fe031371e0145475547dce5e62dc6459d4fba84277f1cf8585a269f80d2490630aae868c892b5"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/PUe5Asxs/dynamic-fps-3.11.4%2Bminecraft-1.21.11-fabric.jar",
+    "filename": "dynamic-fps-3.11.4+minecraft-1.21.11-fabric.jar",
+    "primary": true,
+    "size": 218843,
+    "file_type": null
+   },
+   {
+    "id": "1PfF3EO2",
+    "hashes": {
+     "sha512": "fbfc05473213e902ed4d824bc881ca55cebd574318419c8ec1c01638e9df53aadab9b5757c6b66cf409d6aa74150d4324f3d330020c2c004a2679ca28abcab29",
+     "sha1": "81b6e5a3dff191670c7cac3781c789dbdb3f14d0"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/PUe5Asxs/dynamic-fps-3.11.4%2Bminecraft-1.21.11-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.4+minecraft-1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 129547,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "K05lAbNd",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.3",
+  "version_number": "3.11.3",
+  "changelog_url": null,
+  "date_published": "2026-01-03T16:45:54.638669Z",
+  "downloads": 1027288,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "2NMc4tbH",
+    "hashes": {
+     "sha1": "46b4caf95aa6f3fc9376f4e69bbe014cd3a7fb74",
+     "sha512": "ad30e0fcaf7eddf55aad7bdbc38550fb5fc731e6b93c871e2de04a6254609d9bd896e3aeb5eadb085971df5c097f369e2e59ef9a2d42a1bc782b71b5df551013"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/K05lAbNd/dynamic-fps-3.11.3%2Bminecraft-1.21.11-fabric.jar",
+    "filename": "dynamic-fps-3.11.3+minecraft-1.21.11-fabric.jar",
+    "primary": true,
+    "size": 218707,
+    "file_type": null
+   },
+   {
+    "id": "BIDSmmkf",
+    "hashes": {
+     "sha512": "73d4fa94a848d79858bc31a37a338cb2c35f9a074b663b5ddcda4714ab5d76756ed36df8b8df43cb5a940ed4fcdc45a3c0f9d5b13c9e1b78d2fe6c78a40498e3",
+     "sha1": "0778a7b1c5dfe3e3fcdb6700bd49a5088ddfc3a7"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/K05lAbNd/dynamic-fps-3.11.3%2Bminecraft-1.21.11-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.3+minecraft-1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 129466,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "CpRI4yBz",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.2",
+  "version_number": "3.11.2",
+  "changelog_url": null,
+  "date_published": "2025-12-26T08:34:10.244107Z",
+  "downloads": 405241,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bwYqvKoj",
+    "hashes": {
+     "sha512": "a2abb855b22fe41746d5cf073aaa6dec2f44fb55651d8b7edc8d3b30980d9438aa54b0133628c9b521392427f234622c9bf84e88be2850342eb016d51db6db59",
+     "sha1": "1d6fd8e2f203de652877db6fb794f0d4efc636cd"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/CpRI4yBz/dynamic-fps-3.11.2%2Bminecraft-1.21.11-fabric.jar",
+    "filename": "dynamic-fps-3.11.2+minecraft-1.21.11-fabric.jar",
+    "primary": true,
+    "size": 195474,
+    "file_type": null
+   },
+   {
+    "id": "m3XdeD7j",
+    "hashes": {
+     "sha1": "a2557371709bed2dda524b2aea47f99ea299a500",
+     "sha512": "47ac6ba949bea6c7b6cf556798630450e2ddd6313a49d4ec3077450c1c95881d44301ffd06690c289fe65b0af8ed312d70552c98a5dcbd9b50686f4ac2e1cb28"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/CpRI4yBz/dynamic-fps-3.11.2%2Bminecraft-1.21.11-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.2+minecraft-1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 119238,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "WfSXh637",
+  "project_id": "LQ3K71Q1",
+  "author_id": "HXiopoLj",
+  "featured": false,
+  "name": "v3.11.0",
+  "version_number": "3.11.0",
+  "changelog_url": null,
+  "date_published": "2025-12-09T17:15:49.870130Z",
+  "downloads": 1284843,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "CYmHUIlZ",
+    "hashes": {
+     "sha512": "d3ae9410b9093f28dff14dea9c46b81067d7037708dc0c43040482d7ab857b117e7900994216b21b251e8f35190b4d686d700771d2e609a2fec39d642c16f9ba",
+     "sha1": "5bd00a15edb9e11e918e381fc5326a796d0dc90c"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/WfSXh637/dynamic-fps-3.11.0%2Bminecraft-1.21.9-fabric.jar",
+    "filename": "dynamic-fps-3.11.0+minecraft-1.21.9-fabric.jar",
+    "primary": true,
+    "size": 196562,
+    "file_type": null
+   },
+   {
+    "id": "6Tr30UhE",
+    "hashes": {
+     "sha512": "2bcff20b2a3695cd4e9a4f1d8c70e70ddd1358dff58a02dca164300b05a0d827f67697bfae2bbd9e3f920f2d6539b8f0db951e118acd0e8d6bbea4966520cefd",
+     "sha1": "a23a5733c870374f3b10e09f5bff108134b85ca2"
+    },
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/WfSXh637/dynamic-fps-3.11.0%2Bminecraft-1.21.9-fabric-sources.jar",
+    "filename": "dynamic-fps-3.11.0+minecraft-1.21.9-fabric-sources.jar",
+    "primary": false,
+    "size": 119257,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "9s6osm5g",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ }
+]

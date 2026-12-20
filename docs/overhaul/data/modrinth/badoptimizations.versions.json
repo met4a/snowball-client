@@ -1,0 +1,277 @@
+[
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.4",
+   "26.4.1"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "environment": "client_only",
+  "id": "Yvs8Kmgr",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": false,
+  "name": "3.0.2 (26.1-26.4)",
+  "version_number": "3.0.2",
+  "changelog_url": null,
+  "date_published": "2026-12-08T22:36:57.097604Z",
+  "downloads": 227421,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "hq9epHZX",
+    "hashes": {
+     "sha512": "717e0f5c2ff2cad37a796c08e3907e47ffb0ee936570bab5999a8b24e12c44323d00281c6070c0f363ebcdebd71627549fe80cf148e803669c78626409a30dc0",
+     "sha1": "074b20e416206e11713fd98ede0e770bf3530146"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+    "filename": "BadOptimizations-3.0.2-26.1-4.jar",
+    "primary": true,
+    "size": 75769,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.4-pre-2"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "environment": "client_only",
+  "id": "J0NMnnFn",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": false,
+  "name": "3.0.1 (26.1-26.4)",
+  "version_number": "3.0.1",
+  "changelog_url": null,
+  "date_published": "2026-11-28T00:22:55.519199Z",
+  "downloads": 169669,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "w2zt2hxX",
+    "hashes": {
+     "sha1": "709abbafb29a26a1e5672c286e0bcd27df046e28",
+     "sha512": "e3a467a36337421a54a94c6eee8fcde6a833ee25610861501bcf82742c82d5d1750b08d06d4b95152076e18adf1064cbad187be7c7928b761c0b8805a8cd6a86"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/J0NMnnFn/BadOptimizations-3.0.1-26.1-4.jar",
+    "filename": "BadOptimizations-3.0.1-26.1-4.jar",
+    "primary": true,
+    "size": 76190,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "environment": "client_only",
+  "id": "v0MMPMmh",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": false,
+  "name": "3.0.1 (1.21.10/1.21.11)",
+  "version_number": "3.0.1",
+  "changelog_url": null,
+  "date_published": "2026-11-28T00:22:46.441089Z",
+  "downloads": 200261,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "GYGmRuh9",
+    "hashes": {
+     "sha512": "e1161262f2e71f5c0a951fc9a95c72e960710f59ae89f5732351a7268fd83ac8315a5448241852fcbd2796e114a9b21473e72e72b6e94a98fe7d5262cd09d02b",
+     "sha1": "e446f18ea34fe5ac43287fcfd612b4afa77d20c9"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/v0MMPMmh/BadOptimizations-3.0.1-1.21.10-11.jar",
+    "filename": "BadOptimizations-3.0.1-1.21.10-11.jar",
+    "primary": true,
+    "size": 130191,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.2",
+   "26.3",
+   "26.1.1",
+   "26.1.2"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "environment": "client_only",
+  "id": "zdHCx8em",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": false,
+  "name": "3.0.0 (26.1-26.3)",
+  "version_number": "3.0.0",
+  "changelog_url": null,
+  "date_published": "2026-11-26T22:46:56.709257Z",
+  "downloads": 12478,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "oXP24OHV",
+    "hashes": {
+     "sha512": "049d6b2fb2a3fde07ef8461770923d276b325a9bfb1112b304fea1292f60c6f4aff846f1e44711b05cff00ae2a9b4a3c4aacdd9825ad8761dea473d096a1b854",
+     "sha1": "7246658439db2c69b137894ea23c58aa395d4ead"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/zdHCx8em/BadOptimizations-3.0.0-26.1-3.jar",
+    "filename": "BadOptimizations-3.0.0-26.1-3.jar",
+    "primary": true,
+    "size": 72896,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "environment": "client_only",
+  "id": "iHCQTlob",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": false,
+  "name": "3.0.0 (1.21.10/1.21.11)",
+  "version_number": "3.0.0",
+  "changelog_url": null,
+  "date_published": "2026-11-26T22:46:46.162885Z",
+  "downloads": 3180,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "SmiyUKTI",
+    "hashes": {
+     "sha1": "97f9abf680ac7e71f4f315cd45b45fa423d681df",
+     "sha512": "da5cdb67e8f74d644106d9cc21ff31dae9f786a74b65670023936cba63302b28ac443fff17acaa7f570d3a5f232f12d512511a385229f2d4a902b8dec427ab0d"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/iHCQTlob/BadOptimizations-3.0.0-1.21.10-11.jar",
+    "filename": "BadOptimizations-3.0.0-1.21.10-11.jar",
+    "primary": true,
+    "size": 130055,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "JmPs4Wie",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": false,
+  "name": "2.4.1 (26.2/fabric)",
+  "version_number": "2.4.1",
+  "changelog_url": null,
+  "date_published": "2026-06-16T19:06:36.516381Z",
+  "downloads": 1765122,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "895bplRI",
+    "hashes": {
+     "sha1": "b36b001f869d04245523807d9ccb26a085f243b4",
+     "sha512": "f91c409d4ce68d027ac0a11b6d2828c5f6d057e749ff0ce596f3a84a65fc1e3905b08f4d97a21a7302e2bfaf4ff865907272bd9c7ffa8487701b22e40dfe2f97"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/JmPs4Wie/BadOptimizations-2.4.1-26.2-fabric.jar",
+    "filename": "BadOptimizations-2.4.1-26.2-fabric.jar",
+    "primary": true,
+    "size": 60709,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge"
+  ],
+  "environment": "client_only",
+  "id": "Q3Dusz2j",
+  "project_id": "g96Z4WVZ",
+  "author_id": "MtdsrsRk",
+  "featured": true,
+  "name": "2.4.1 (1.21.11)",
+  "version_number": "2.4.1",
+  "changelog_url": null,
+  "date_published": "2025-12-16T00:48:30.169161Z",
+  "downloads": 5547909,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "NsBtgVNd",
+    "hashes": {
+     "sha1": "70fa28d5a7a1fdd61dd804ca6ac411750da1473f",
+     "sha512": "ff91f1866f21a13a32d379080b8efb5d4e07577591228c1d307b34d052696c9bdcbaf7706208dfbac56abc2c29482a15edcbf11f69fc0a01e459c4c20a5c2c28"
+    },
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Q3Dusz2j/BadOptimizations-2.4.1-1.21.11.jar",
+    "filename": "BadOptimizations-2.4.1-1.21.11.jar",
+    "primary": true,
+    "size": 269545,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

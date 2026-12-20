@@ -1,0 +1,141 @@
+{
+ "26.2": {
+  "versionId": "i9qer0In",
+  "fileName": "cull-fewer-leaves-1.1.3+26.1-fabric.jar",
+  "sha1": "9dec64b499fa598b4e324224c02786eb436e0a3e",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "cull-fewer-leaves",
+   "version": "1.1.3",
+   "name": "Cull Fewer Leaves",
+   "description": "Cull Leaves whilst looking hot!",
+   "authors": [
+    "isXander",
+    "Microcontrollers"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/cull-fewer-leaves",
+    "sources": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves",
+    "issues": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves/issues"
+   },
+   "license": "LGPLv3",
+   "icon": "assets/cull-fewer-leaves/icon.png",
+   "environment": "client",
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.1",
+    "java": ">=25",
+    "sodium": "*"
+   },
+   "breaks": {
+    "moreculling": "*",
+    "ichor": "*",
+    "dawn": "*"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.kofi": "https://ko-fi.com/microcontrollers",
+      "modmenu.discord": "https://discord.gg/rejfv9kFJj",
+      "modmenu.modrinth": "https://modrinth.com/mod/cull-fewer-leaves",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/cull-fewer-leaves"
+     },
+     "update_checker": true
+    },
+    "firmament:hide_from_modlist": true
+   },
+   "entrypoints": {
+    "client": [
+     "dev.microcontrollers.cullfewerleaves.CullFewerLeaves"
+    ],
+    "sodium:config_api_user": [
+     "dev.microcontrollers.cullfewerleaves.config.CullFewerLeavesSodiumConfig"
+    ]
+   },
+   "mixins": [
+    "cull-fewer-leaves.mixins.json"
+   ],
+   "jars": [
+    {
+     "file": "META-INF/jars/kaleido-config-0.3.3+1.3.2.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinconstraints-1.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.3.3.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "wV9V8Iww",
+  "fileName": "cull-fewer-leaves-1.1.2+1.21.11-fabric.jar",
+  "sha1": "de9ddf108622b1b517f575dff5d7ebbd152cf47b",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "cull-fewer-leaves",
+   "version": "1.1.2",
+   "name": "Cull Fewer Leaves",
+   "description": "Cull Leaves whilst looking hot!",
+   "authors": [
+    "isXander",
+    "Microcontrollers"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/cull-fewer-leaves",
+    "sources": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves",
+    "issues": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves/issues"
+   },
+   "license": "LGPLv3",
+   "icon": "assets/cull-fewer-leaves/icon.png",
+   "environment": "client",
+   "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "sodium": "*"
+   },
+   "breaks": {
+    "moreculling": "*"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.kofi": "https://ko-fi.com/microcontrollers",
+      "modmenu.discord": "https://discord.gg/rejfv9kFJj",
+      "modmenu.modrinth": "https://modrinth.com/mod/cull-fewer-leaves",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/cull-fewer-leaves"
+     },
+     "update_checker": true
+    }
+   },
+   "entrypoints": {
+    "sodium:config_api_user": [
+     "dev.microcontrollers.cullfewerleaves.compat.sodium.CullFewerLeavesSodiumConfig"
+    ],
+    "client": [
+     "dev.microcontrollers.cullfewerleaves.CullFewerLeaves"
+    ]
+   },
+   "mixins": [
+    "cull-fewer-leaves.mixins.json"
+   ],
+   "jars": [
+    {
+     "file": "META-INF/jars/kaleido-config-0.3.3+1.3.2.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinconstraints-1.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.3.3.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

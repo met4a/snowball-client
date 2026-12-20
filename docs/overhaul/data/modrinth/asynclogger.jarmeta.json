@@ -1,0 +1,102 @@
+{
+ "26.2": {
+  "versionId": "3Klv7aWV",
+  "fileName": "asynclogger-2.2.3+26.1.2-fabric.jar",
+  "sha1": "d578e9e067c8f598bb5eee60b8a1d575edbbcfdf",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "asynclogger",
+   "version": "2.2.3+26.1.2-fabric",
+   "name": "Async Logger",
+   "description": "Asynchronous logging and efficient filtering - performance improvements and utility for keeping your logs clean",
+   "authors": [
+    "decce"
+   ],
+   "contributors": [
+    "Asbestosstar",
+    "Aresky"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/asynclogger",
+    "sources": "https://github.com/decce6/asynclogger",
+    "issues": "https://github.com/decce6/asynclogger/issues"
+   },
+   "license": "LGPL-3.0-only",
+   "icon": "asynclogger.png",
+   "entrypoints": {
+    "preLaunch": [
+     "me.decce.asynclogger.service.fabric.FabricPreLaunchEntrypoint"
+    ],
+    "main": [
+     "me.decce.asynclogger.fabric.FabricEntrypoint"
+    ]
+   },
+   "languageAdapters": {
+    "asynclogger": "me.decce.asynclogger.service.fabric.FabricLanguageAdapter"
+   },
+   "depends": {
+    "minecraft": ">=26.1",
+    "fabricloader": ">=0.16.0"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE",
+   "LICENSE_NightConfig",
+   "LICENSE_disruptor"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This",
+   "LICENSE_NightConfig": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This "
+  }
+ },
+ "1.21.11": {
+  "versionId": "P5wu4rZ2",
+  "fileName": "asynclogger-2.2.3+1.21.11-fabric.jar",
+  "sha1": "1514721244703f0c0b8710a999e79b5599596bee",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "asynclogger",
+   "version": "2.2.3+1.21.11-fabric",
+   "name": "Async Logger",
+   "description": "Asynchronous logging and efficient filtering - performance improvements and utility for keeping your logs clean",
+   "authors": [
+    "decce"
+   ],
+   "contributors": [
+    "Asbestosstar",
+    "Aresky"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/asynclogger",
+    "sources": "https://github.com/decce6/asynclogger",
+    "issues": "https://github.com/decce6/asynclogger/issues"
+   },
+   "license": "LGPL-3.0-only",
+   "icon": "asynclogger.png",
+   "entrypoints": {
+    "preLaunch": [
+     "me.decce.asynclogger.service.fabric.FabricPreLaunchEntrypoint"
+    ],
+    "main": [
+     "me.decce.asynclogger.fabric.FabricEntrypoint"
+    ]
+   },
+   "languageAdapters": {
+    "asynclogger": "me.decce.asynclogger.service.fabric.FabricLanguageAdapter"
+   },
+   "depends": {
+    "minecraft": ">=1.21.8 <=1.21.11",
+    "fabricloader": ">=0.16.0"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE",
+   "LICENSE_NightConfig",
+   "LICENSE_disruptor"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This",
+   "LICENSE_NightConfig": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This "
+  }
+ }
+}

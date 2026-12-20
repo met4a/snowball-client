@@ -1,0 +1,229 @@
+[
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "4TTPJJVn",
+  "project_id": "fALzjamp",
+  "author_id": "nfBsvT1J",
+  "featured": false,
+  "name": "Chunky 1.5.116",
+  "version_number": "1.5.116",
+  "changelog_url": null,
+  "date_published": "2026-12-12T08:46:12.865999Z",
+  "downloads": 45854,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Ye2fUnLv",
+    "hashes": {
+     "sha1": "01d379fb671fbb58c74f9e622716b6e39a534cfe",
+     "sha512": "63d783de4a623302d058c246a9e4c73ad4272554283d97a2f6e3c0c9e6d65cf680f01922120846f4a0a5ef1d2650e43e26292c33d225651e0dc8c66f42a5a44e"
+    },
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4TTPJJVn/Chunky-Fabric-1.5.116.jar",
+    "filename": "Chunky-Fabric-1.5.116.jar",
+    "primary": true,
+    "size": 450648,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "86FKD9qx",
+  "project_id": "fALzjamp",
+  "author_id": "nfBsvT1J",
+  "featured": false,
+  "name": "Chunky 1.5.66",
+  "version_number": "1.5.66",
+  "changelog_url": null,
+  "date_published": "2026-11-04T03:02:04.095140Z",
+  "downloads": 250821,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "JhZhRQlb",
+    "hashes": {
+     "sha1": "f78eca46c3882ee637d3ba3982da217776f55fc7",
+     "sha512": "6f0323daa69d61bd3b3fbe9d8b713664d9b7c69182183f8dcff6362b43783639778a96e32215dbfd329588f06b60a5d93656dbb1d391c660db203482aa972d5e"
+    },
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/86FKD9qx/Chunky-Fabric-1.5.66.jar",
+    "filename": "Chunky-Fabric-1.5.66.jar",
+    "primary": true,
+    "size": 442176,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "4Eotm6ov",
+  "project_id": "fALzjamp",
+  "author_id": "nfBsvT1J",
+  "featured": false,
+  "name": "Chunky 1.5.3",
+  "version_number": "1.5.3",
+  "changelog_url": null,
+  "date_published": "2026-05-04T05:47:16.215347Z",
+  "downloads": 1241021,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "1H7wRpeN",
+    "hashes": {
+     "sha1": "fc1f2f374c5c82117599071ed18b6ef9bba2c7fb",
+     "sha512": "b83bfe7b218d0aa6232af977ae741dc1f82b10e50cd12bb759f65cf416b8b62beccb543e587ef0b9670abe03815660f8e091bc6823624d65cf07300571573516"
+    },
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4Eotm6ov/Chunky-Fabric-1.5.3.jar",
+    "filename": "Chunky-Fabric-1.5.3.jar",
+    "primary": true,
+    "size": 354095,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "1CpEkmcD",
+  "project_id": "fALzjamp",
+  "author_id": "nfBsvT1J",
+  "featured": false,
+  "name": "Chunky 1.4.55",
+  "version_number": "1.4.55",
+  "changelog_url": null,
+  "date_published": "2025-12-22T10:43:31.045916Z",
+  "downloads": 2089433,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "jglYvIgn",
+    "hashes": {
+     "sha1": "19c34a23a5c1b2f6c73117b8eb4524b521e1926b",
+     "sha512": "3be0e049e3dea6256b395ccb1f7dccc9c6b23cb7b1f6a717a7cd1ca55f9dbda489679df32868c72664ebb28ca05f2c366590d1e1a11f0dc5f69f947903bad833"
+    },
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/1CpEkmcD/Chunky-Fabric-1.4.55.jar",
+    "filename": "Chunky-Fabric-1.4.55.jar",
+    "primary": true,
+    "size": 355288,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "bk9YUabA",
+  "project_id": "fALzjamp",
+  "author_id": "nfBsvT1J",
+  "featured": false,
+  "name": "Chunky 1.4.54",
+  "version_number": "1.4.54",
+  "changelog_url": null,
+  "date_published": "2025-12-10T09:46:52.350448Z",
+  "downloads": 78413,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "o2fAP96i",
+    "hashes": {
+     "sha512": "bf15fdb0c0e204c294766c6b92f0dc89d96e94ce4f70b98ac42eaa46b87802af56cfeb6548778f4945b1fdc2fe561a25477f711937dbf390e20b94c1bd006cae",
+     "sha1": "425bb155280d43304180467b5d4f7ce454263ccc"
+    },
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/bk9YUabA/Chunky-Fabric-1.4.54.jar",
+    "filename": "Chunky-Fabric-1.4.54.jar",
+    "primary": true,
+    "size": 355288,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

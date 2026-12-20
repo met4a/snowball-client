@@ -1,0 +1,286 @@
+{
+ "26.2": {
+  "versionId": "hfq4dPFH",
+  "fileName": "c2me-fabric-mc26.2-0.4.1-beta.1.0.jar",
+  "sha1": "284370db4ccf66653de0d250f4b990f4ed41fe1f",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "c2me",
+   "version": "0.4.1-beta.1.0+26.2",
+   "name": "Concurrent Chunk Management Engine",
+   "description": "A Fabric mod designed to improve the chunk performance of Minecraft.",
+   "authors": [
+    "RelativityMC",
+    "ishland"
+   ],
+   "contact": {
+    "sources": "https://github.com/RelativityMC/C2ME-fabric",
+    "issues": "https://github.com/RelativityMC/C2ME-fabric/issues",
+    "discord": "https://discord.gg/Kdy8NM5HW4",
+    "homepage": "https://modrinth.com/mod/c2me-fabric"
+   },
+   "license": "MIT",
+   "icon": "assets/c2me/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "com.ishland.c2me.C2MEMod"
+    ],
+    "preLaunch": [
+     "com.ishland.c2me.PreLaunchHandler"
+    ]
+   },
+   "depends": {
+    "fabricloader": ">=0.18.3",
+    "java": ">=25",
+    "minecraft": ">1.21.11",
+    "c2me-base": "*"
+   },
+   "conflicts": {
+    "dynview": "*",
+    "betterchunkloading": "*"
+   },
+   "breaks": {
+    "tic_tacs": "*",
+    "optifabric": "*"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/asyncutil-0.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-base-mc26.2-0.4.1-beta.1.0-all.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-client-uncapvd-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-fixes-chunkio-threading-issues-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-fixes-general-threading-issues-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-fixes-worldgen-threading-issues-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-fixes-worldgen-vanilla-bugs-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-notickvd-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-allocs-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-chunkio-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-dfc-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-math-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-natives-math-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-scheduling-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-worldgen-general-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-opts-worldgen-vanilla-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-rewrites-chunk-serializer-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-rewrites-chunk-system-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-rewrites-chunkio-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-server-utils-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fabric-threading-lighting-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/caffeine-3.2.1.jar"
+    },
+    {
+     "file": "META-INF/jars/core-3.6.5.jar"
+    },
+    {
+     "file": "META-INF/jars/exp4j-0.4.8.jar"
+    },
+    {
+     "file": "META-INF/jars/jctools-core-4.0.5.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.3.7-beta.1.jar"
+    },
+    {
+     "file": "META-INF/jars/reactive-streams-1.0.4.jar"
+    },
+    {
+     "file": "META-INF/jars/rxjava-3.1.12.jar"
+    },
+    {
+     "file": "META-INF/jars/tests-mc26.2-0.4.1-beta.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/toml-3.6.5.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE-MIT.txt"
+  ],
+  "licenceHeads": {
+   "LICENSE-MIT.txt": "The MIT License (MIT)\n\nCopyright (c) 2021-2026 ishland\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy"
+  }
+ },
+ "1.21.11": {
+  "versionId": "olrVZpJd",
+  "fileName": "c2me-fabric-mc1.21.11-0.3.6.0.0.jar",
+  "sha1": "587f9a3d9e4591e8e1a1c3eda61ed2f7bfa5dc46",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "c2me",
+   "version": "0.3.6.0.0+1.21.11",
+   "name": "Concurrent Chunk Management Engine",
+   "description": "A Fabric mod designed to improve the chunk performance of Minecraft.",
+   "authors": [
+    "RelativityMC",
+    "ishland"
+   ],
+   "contact": {
+    "sources": "https://github.com/RelativityMC/C2ME-fabric",
+    "issues": "https://github.com/RelativityMC/C2ME-fabric/issues",
+    "discord": "https://discord.gg/Kdy8NM5HW4",
+    "homepage": "https://modrinth.com/mod/c2me-fabric"
+   },
+   "license": "MIT",
+   "icon": "assets/c2me/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "com.ishland.c2me.C2MEMod"
+    ],
+    "preLaunch": [
+     "com.ishland.c2me.PreLaunchHandler"
+    ]
+   },
+   "depends": {
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "minecraft": ">=1.21.6-rc.1",
+    "c2me-base": "*"
+   },
+   "conflicts": {
+    "dynview": "*",
+    "betterchunkloading": "*"
+   },
+   "breaks": {
+    "tic_tacs": "*",
+    "optifabric": "*"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/asyncutil-0.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-base-mc1.21.11-0.3.6.0.0-all.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-client-uncapvd-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fixes-chunkio-threading-issues-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fixes-general-threading-issues-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fixes-worldgen-threading-issues-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-fixes-worldgen-vanilla-bugs-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-notickvd-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-allocs-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-chunkio-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-dfc-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-math-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-natives-math-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-scheduling-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-worldgen-general-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-opts-worldgen-vanilla-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-rewrites-chunk-serializer-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-rewrites-chunk-system-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-rewrites-chunkio-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-server-utils-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/c2me-threading-lighting-mc1.21.11-0.3.6.0.0.jar"
+    },
+    {
+     "file": "META-INF/jars/core-3.6.5.jar"
+    },
+    {
+     "file": "META-INF/jars/exp4j-0.4.8.jar"
+    },
+    {
+     "file": "META-INF/jars/jctools-core-4.0.5.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.2.0-beta.6.jar"
+    },
+    {
+     "file": "META-INF/jars/reactive-streams-1.0.4.jar"
+    },
+    {
+     "file": "META-INF/jars/rxjava-3.1.12.jar"
+    },
+    {
+     "file": "META-INF/jars/toml-3.6.5.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "The MIT License (MIT)\n\nCopyright (c) 2021-2025 ishland\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy"
+  }
+ }
+}

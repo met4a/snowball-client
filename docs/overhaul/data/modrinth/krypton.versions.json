@@ -1,0 +1,76 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "5WeL0Nkz",
+  "project_id": "fQEb0iXm",
+  "author_id": "y0WF9UR5",
+  "featured": false,
+  "name": "Krypton 0.3.1",
+  "version_number": "0.3.1",
+  "changelog_url": null,
+  "date_published": "2026-07-14T22:10:35.227152Z",
+  "downloads": 1006588,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "3QBb7bkV",
+    "hashes": {
+     "sha1": "c83ed92c0f9f8523d7e6096151e74222fea91e96",
+     "sha512": "b8d9af34cd0050493afb8a6232cb8f785daa9d8887b7045f6e6a53c6bb9b5ffc4318fd9b0347a940eacfeba4773f10cb80ae0be1e79ce4c1888f96eda21e564e"
+    },
+    "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/5WeL0Nkz/krypton-0.3.1.jar",
+    "filename": "krypton-0.3.1.jar",
+    "primary": true,
+    "size": 268842,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "O9LmWYR7",
+  "project_id": "fQEb0iXm",
+  "author_id": "y0WF9UR5",
+  "featured": false,
+  "name": "Krypton 0.2.10",
+  "version_number": "0.2.10",
+  "changelog_url": null,
+  "date_published": "2025-10-05T19:06:22.210926Z",
+  "downloads": 6428158,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "A4Z6SNVC",
+    "hashes": {
+     "sha1": "94ddaeeae6ca7fecc79e54a0aa02a5438a775a99",
+     "sha512": "4dcd7228d1890ddfc78c99ff284b45f9cf40aae77ef6359308e26d06fa0d938365255696af4cc12d524c46c4886cdcd19268c165a2bf0a2835202fe857da5cab"
+    },
+    "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/O9LmWYR7/krypton-0.2.10.jar",
+    "filename": "krypton-0.2.10.jar",
+    "primary": true,
+    "size": 270195,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

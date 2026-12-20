@@ -1,0 +1,122 @@
+{
+ "26.2": {
+  "versionId": "Ninn8CgH",
+  "fileName": "entityculling-fabric-1.12.3-mc26.2.jar",
+  "sha1": "008e317e7bc5a022540b3bd99a51ed211c19c32f",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "entityculling",
+   "version": "1.12.3",
+   "name": "EntityCulling",
+   "description": "This mod uses async path-tracing to hide Tiles/Entities that are not visible.",
+   "authors": [
+    "tr7zw"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/entityculling",
+    "sources": "https://github.com/tr7zw/EntityCulling"
+   },
+   "license": "tr7zw Protective License",
+   "icon": "icon.png",
+   "entrypoints": {
+    "client": [
+     "dev.tr7zw.entityculling.EntityCullingMod"
+    ],
+    "modmenu": [
+     "dev.tr7zw.entityculling.config.EntityCullingModMenu"
+    ]
+   },
+   "mixins": [
+    "entityculling.mixins.json"
+   ],
+   "depends": {
+    "minecraft": "~26.2",
+    "fabric-api": "*"
+   },
+   "breaks": {
+    "tlskincape": "*"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/UdfNaDtbwb"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/TRansition-1.0.29-26.2-fabric-SNAPSHOT.jar"
+    },
+    {
+     "file": "META-INF/jars/TRender-1.0.18-26.2-fabric-SNAPSHOT.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE-EntityCulling"
+  ],
+  "licenceHeads": {
+   "LICENSE-EntityCulling": "tr7zw Protective License\n\nCopyright (c) tr7zw, 2021\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software (in source or binary form) and associated documentation files\n(the \"Software\"), to use, modify and compile the Software, subject to the\nfollowing conditi"
+  }
+ },
+ "1.21.11": {
+  "versionId": "TEVSrwME",
+  "fileName": "entityculling-fabric-1.12.3-mc1.21.11.jar",
+  "sha1": "05bc7ea2e52c1481228027a7fbea527e2d3ffecb",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "entityculling",
+   "version": "1.12.3",
+   "name": "EntityCulling",
+   "description": "This mod uses async path-tracing to hide Tiles/Entities that are not visible.",
+   "authors": [
+    "tr7zw"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/entityculling",
+    "sources": "https://github.com/tr7zw/EntityCulling"
+   },
+   "license": "tr7zw Protective License",
+   "icon": "icon.png",
+   "entrypoints": {
+    "client": [
+     "dev.tr7zw.entityculling.EntityCullingMod"
+    ],
+    "modmenu": [
+     "dev.tr7zw.entityculling.config.EntityCullingModMenu"
+    ]
+   },
+   "mixins": [
+    "entityculling.mixins.json"
+   ],
+   "depends": {
+    "minecraft": "1.21.x",
+    "fabric-api": "*"
+   },
+   "breaks": {
+    "tlskincape": "*"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/UdfNaDtbwb"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/TRansition-1.0.29-1.21.11-fabric-SNAPSHOT.jar"
+    },
+    {
+     "file": "META-INF/jars/TRender-1.0.18-1.21.11-fabric-SNAPSHOT.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE-EntityCulling"
+  ],
+  "licenceHeads": {
+   "LICENSE-EntityCulling": "tr7zw Protective License\n\nCopyright (c) tr7zw, 2021\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software (in source or binary form) and associated documentation files\n(the \"Software\"), to use, modify and compile the Software, subject to the\nfollowing conditi"
+  }
+ }
+}

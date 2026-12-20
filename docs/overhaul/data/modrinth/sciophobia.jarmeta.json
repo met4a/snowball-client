@@ -1,0 +1,134 @@
+{
+ "26.2": {
+  "versionId": "NPhooHoA",
+  "fileName": "sciophobia-2.0.2+26.3-fabric.jar",
+  "sha1": "69b8f3eba5d91659b1e1faeba1a898aaecf51455",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "sciophobia",
+   "version": "2.0.2",
+   "name": "Sciophobia",
+   "description": "Customize Minecraft's text shadow!",
+   "authors": [
+    "Microcontrollers",
+    "Wyvest"
+   ],
+   "contributors": [
+    "Trollbot"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/sciophobia",
+    "sources": "https://codeberg.org/MicrocontrollersDev/Sciophobia",
+    "issues": "https://codeberg.org/MicrocontrollersDev/Sciophobia/issues"
+   },
+   "license": "LGPL-3.0",
+   "icon": "assets/sciophobia/icon.png",
+   "environment": "client",
+   "accessWidener": "sciophobia.classtweaker",
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.1",
+    "java": ">=25"
+   },
+   "breaks": {},
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.kofi": "https://ko-fi.com/microcontrollers",
+      "modmenu.discord": "https://discord.gg/rejfv9kFJj",
+      "modmenu.modrinth": "https://modrinth.com/mod/sciophobia"
+     },
+     "update_checker": true
+    },
+    "firmament:hide_from_modlist": true
+   },
+   "entrypoints": {
+    "main": [
+     "dev.microcontrollers.sciophobia.Sciophobia"
+    ],
+    "sodium:config_api_user": [
+     "dev.microcontrollers.sciophobia.compat.sodium.SciophobiaSodiumConfig"
+    ]
+   },
+   "mixins": [
+    "sciophobia.mixins.json"
+   ],
+   "jars": [
+    {
+     "file": "META-INF/jars/kaleido-config-0.3.3+1.3.2.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "kYotWaB4",
+  "fileName": "sciophobia-1.2.5+1.21.11-fabric.jar",
+  "sha1": "3cd7a96b3ba721e6d088f333d79cb8a2a39186cc",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "sciophobia",
+   "version": "1.2.5",
+   "name": "Sciophobia",
+   "description": "Customize Minecraft's text shadow!",
+   "authors": [
+    "Microcontrollers",
+    "Wyvest"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/sciophobia",
+    "sources": "https://codeberg.org/MicrocontrollersDev/Sciophobia",
+    "issues": "https://codeberg.org/MicrocontrollersDev/Sciophobia/issues"
+   },
+   "license": "LGPL-3.0",
+   "icon": "assets/sciophobia/icon.png",
+   "environment": "client",
+   "accessWidener": "sciophobia.classtweaker",
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "yet_another_config_lib_v3": "*"
+   },
+   "breaks": {
+    "feather": "*",
+    "labymod": "*",
+    "ichor": "*"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.kofi": "https://ko-fi.com/microcontrollers",
+      "modmenu.discord": "https://discord.gg/rejfv9kFJj",
+      "modmenu.modrinth": "https://modrinth.com/mod/sciophobia",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/sciophobia"
+     },
+     "update_checker": true
+    }
+   },
+   "entrypoints": {
+    "main": [
+     "dev.microcontrollers.sciophobia.Sciophobia"
+    ],
+    "modmenu": [
+     "dev.microcontrollers.sciophobia.config.ModMenuIntegration"
+    ]
+   },
+   "mixins": [
+    "sciophobia.mixins.json"
+   ],
+   "jars": [
+    {
+     "file": "META-INF/jars/mixinconstraints-1.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.3.3.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

@@ -1,0 +1,474 @@
+[
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.4"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "i9qer0In",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.1.3",
+  "version_number": "1.1.3",
+  "changelog_url": null,
+  "date_published": "2026-11-28T03:07:43.044329Z",
+  "downloads": 215527,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "FSUW31hl",
+    "hashes": {
+     "sha512": "0d6ad02b7d8e4a6a6c9eff0a1fe9987f14c1fe85c29da61d9ea03ae6f1d36d4d907686ee6055543e6bd296d649c4f5155f0cd88d4147262c4eb37da038e2a610",
+     "sha1": "9dec64b499fa598b4e324224c02786eb436e0a3e"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/i9qer0In/cull-fewer-leaves-1.1.3%2B26.1-fabric.jar",
+    "filename": "cull-fewer-leaves-1.1.3+26.1-fabric.jar",
+    "primary": true,
+    "size": 408514,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "d5rsqtXC",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.1.3",
+  "version_number": "1.1.3",
+  "changelog_url": null,
+  "date_published": "2026-11-28T03:02:30.208131Z",
+  "downloads": 263,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "B5R5TloP",
+    "hashes": {
+     "sha512": "2d34cb4463bf63c9c5d02515a4a05576f392926058a9b639de81fef0d20ac0b8498808e95ae186f70df35a0c295834f784843ce2ccd74ea86f881b643674d069",
+     "sha1": "e2c7c564edde0823f1c535ff47f5bfdf984729ea"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/d5rsqtXC/cull-fewer-leaves-1.1.3%2B26.1-fabric.jar",
+    "filename": "cull-fewer-leaves-1.1.3+26.1-fabric.jar",
+    "primary": true,
+    "size": 408514,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "wV9V8Iww",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.1.2",
+  "version_number": "1.1.2",
+  "changelog_url": null,
+  "date_published": "2026-03-27T22:12:55.595406Z",
+  "downloads": 328566,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "StGeYjTG",
+    "hashes": {
+     "sha512": "e49739f3615b38b69b4d6e21842c095a10d9e64e314515e881f25cef1d47470733588277a8fdb565db059229c6234eb40970d77e8a50fe33864aa73c513fb8e7",
+     "sha1": "de9ddf108622b1b517f575dff5d7ebbd152cf47b"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/wV9V8Iww/cull-fewer-leaves-1.1.2%2B1.21.11-fabric.jar",
+    "filename": "cull-fewer-leaves-1.1.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 410006,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "jIEsEM7M",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.1.2",
+  "version_number": "1.1.2",
+  "changelog_url": null,
+  "date_published": "2026-03-27T22:04:34.000317Z",
+  "downloads": 607307,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "HskcHERO",
+    "hashes": {
+     "sha1": "0b603a240e2b1f424ef37562ebbe830b07008b30",
+     "sha512": "80e1763a3e0f2746aaa27da4d20837f62f5bea22fff326a6b7cecff43923ba1de91c6c5d4d8e5125bc263f35464cc858b556aa8ce8f1118e612677341d96d5d2"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/jIEsEM7M/cull-fewer-leaves-1.1.2%2B26.1-fabric.jar",
+    "filename": "cull-fewer-leaves-1.1.2+26.1-fabric.jar",
+    "primary": true,
+    "size": 409798,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "EBd2Z4mi",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.1.1",
+  "version_number": "1.1.1",
+  "changelog_url": null,
+  "date_published": "2026-02-16T04:20:49.480942Z",
+  "downloads": 45444,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "rrEJjfSy",
+    "hashes": {
+     "sha1": "7108e3b05672af14cbd72138e2354960bf2e5876",
+     "sha512": "6eba34f8840222226482ac20412a712703f769ec1530bead152734bfa9102b477a560d9c7b17a32e2e87273295f513b15c710675222f1a34e1e3cd7a016f746a"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/EBd2Z4mi/cull-fewer-leaves-1.1.1%2B1.21.11-fabric.jar",
+    "filename": "cull-fewer-leaves-1.1.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 409988,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "HO2bC22W",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.1.0",
+  "version_number": "1.1.0",
+  "changelog_url": null,
+  "date_published": "2026-02-08T07:23:15.049900Z",
+  "downloads": 1317,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "NfgGLKKx",
+    "hashes": {
+     "sha1": "9bf375614731b653fd4a6d24b5226e0100c2a040",
+     "sha512": "899a4ab7d37cdf55b1e6fb77c44ee57c78bfd9014fbf638ad8708968baf639f36e8e8752d25aa7bbfeada925bf61838a6baf0985bfc323fb68780a6586ed8632"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/HO2bC22W/cull-fewer-leaves-1.1.0%2B1.21.11-fabric.jar",
+    "filename": "cull-fewer-leaves-1.1.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 409966,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "IlLlrijG",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.0.2",
+  "version_number": "1.0.2",
+  "changelog_url": null,
+  "date_published": "2026-01-04T09:13:12.178492Z",
+  "downloads": 10725,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "65rzS5Om",
+    "hashes": {
+     "sha512": "f4a80f8f5c72e89f777ad250f55fe95aa240ce3e13a9f44c2780a32233cb3f0414238308f9e13ed24433c0bfdcae896b892ab6eaf70b476128244ca425483763",
+     "sha1": "b0568a1f11050d8f99299a0cc3c1d5c3e66275b1"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/IlLlrijG/cull-fewer-leaves-1.0.2%2B1.21.11-fabric.jar",
+    "filename": "cull-fewer-leaves-1.0.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 142504,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "6TTtwITB",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.0.1",
+  "version_number": "1.0.1",
+  "changelog_url": null,
+  "date_published": "2025-12-29T22:53:48.859216Z",
+  "downloads": 237,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "r4MzemdS",
+    "hashes": {
+     "sha1": "076744ae743720f16515c9d020e42b7151d71796",
+     "sha512": "3bc2336dbf81d95495aefb4820a4582f4adde6b5e2de667a36bc74e7fd9b1d418c46cfa7cdcb26ff03100d778ff47fc45eaef85fd6f469bbf873ed78c5b8e4a9"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/6TTtwITB/cull-fewer-leaves-1.0.1%2B1.21.11-fabric.jar",
+    "filename": "cull-fewer-leaves-1.0.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 142407,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "7SZwvxN5",
+  "project_id": "alhWWxax",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Cull Fewer Leaves 1.0.0",
+  "version_number": "1.0.0",
+  "changelog_url": null,
+  "date_published": "2025-12-29T07:29:29.690613Z",
+  "downloads": 394,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "MIBv5v2I",
+    "hashes": {
+     "sha512": "59c3898582b320ad86d9ea31a5f32c1ac0af303a39c7ce2cc46e700f569695bd9ce922d27fe3b9d66fc74f43c42d6f00edf492c70931f08c35218fdc2ea7bd5e",
+     "sha1": "b1b188242f5ea86b5c011ec5d93beee0e90a9ced"
+    },
+    "url": "https://cdn.modrinth.com/data/alhWWxax/versions/7SZwvxN5/cull-fewer-leaves-1.0.0%2B1.21.11-fabric.jar",
+    "filename": "cull-fewer-leaves-1.0.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 142404,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

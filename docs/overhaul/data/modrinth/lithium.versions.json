@@ -1,0 +1,335 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "f7vZ0VWU",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.25.3 for Fabric",
+  "version_number": "mc26.2-0.25.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-29T12:19:55.348704Z",
+  "downloads": 5367775,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "75u2PAbb",
+    "hashes": {
+     "sha1": "435ad0289209bb72195e7a423756a03f5dfa5a9a",
+     "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar",
+    "filename": "lithium-fabric-0.25.3+mc26.2.jar",
+    "primary": true,
+    "size": 912850,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "UPNexAfy",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.25.2 for Fabric",
+  "version_number": "mc26.2-0.25.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-10T23:19:27.551039Z",
+  "downloads": 1988377,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "NwYmNajw",
+    "hashes": {
+     "sha512": "db676376c05b7e912cdae5aad9e51f125adc1554ae2b204599ccb598751921aedbac98e97b9cba0333b6b52488c6b75c915a7dbd50436f97800387fe1aad1c50",
+     "sha1": "3bcc94183d7068395de08915fd5fce8d199aaa50"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/UPNexAfy/lithium-fabric-0.25.2%2Bmc26.2.jar",
+    "filename": "lithium-fabric-0.25.2+mc26.2.jar",
+    "primary": true,
+    "size": 911988,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "vy3clWg7",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.25.1 for Fabric",
+  "version_number": "mc26.2-0.25.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-27T17:13:54.562612Z",
+  "downloads": 917339,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "jxCaPnkI",
+    "hashes": {
+     "sha1": "7307306a67fcbb8b4bb324387074425e5df753cc",
+     "sha512": "165320d63464bf45676ff6b4437111e63547ac7f752d7b19a19cdf90083c4c941062ba82dd1dc80ba539a07a97dc08e7db81405fd3ac0998f2a374806d70651a"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/vy3clWg7/lithium-fabric-0.25.1%2Bmc26.2.jar",
+    "filename": "lithium-fabric-0.25.1+mc26.2.jar",
+    "primary": true,
+    "size": 912081,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "x1OEDMlF",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.25.0 for Fabric",
+  "version_number": "mc26.2-0.25.0-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-16T20:58:11.618558Z",
+  "downloads": 1020330,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ANSMBYJL",
+    "hashes": {
+     "sha1": "ee6613921c224097f968a289e8a7b53e036cc6ec",
+     "sha512": "15027c279850999667cee29510e4491c01d17f121604c51dd9736a5b835dee6303183fdde63637b3dd666de3b28082b1818cacd6a047fee35fced49807b5eacf"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/x1OEDMlF/lithium-fabric-0.25.0%2Bmc26.2.jar",
+    "filename": "lithium-fabric-0.25.0+mc26.2.jar",
+    "primary": true,
+    "size": 911462,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "Ow7wA0kG",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.21.4 for Fabric",
+  "version_number": "mc1.21.11-0.21.4-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-11T00:39:03.618667Z",
+  "downloads": 12385183,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "2bf9a5eb",
+    "hashes": {
+     "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
+     "sha512": "f14a5c3d2fad786347ca25083f902139694f618b7c103947f2fd067a7c5ee88a63e1ef8926f7d693ea79ed7d00f57317bae77ef9c2d630bf5ed01ac97a752b94"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar",
+    "filename": "lithium-fabric-0.21.4+mc1.21.11.jar",
+    "primary": true,
+    "size": 900462,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "qvNsoO3l",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.21.3 for Fabric",
+  "version_number": "mc1.21.11-0.21.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-07T01:19:41.863308Z",
+  "downloads": 2693037,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "XM7pSAB0",
+    "hashes": {
+     "sha512": "2883739303f0bb602d3797cc601ed86ce6833e5ec313ddce675f3d6af3ee6a40b9b0a06dafe39d308d919669325e95c0aafd08d78c97acd976efde899c7810fd",
+     "sha1": "7733e091bebe5f68aaa4e13cfb6f1eaf3a192379"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/qvNsoO3l/lithium-fabric-0.21.3%2Bmc1.21.11.jar",
+    "filename": "lithium-fabric-0.21.3+mc1.21.11.jar",
+    "primary": true,
+    "size": 888874,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "gl30uZvp",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.21.2 for Fabric",
+  "version_number": "mc1.21.11-0.21.2-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-24T17:51:37.407231Z",
+  "downloads": 3892492,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "WYAhoURr",
+    "hashes": {
+     "sha1": "c1f8f61d4b2fac28ab083a927c6b1338598255ed",
+     "sha512": "94625510013e0daaf1c2e2b6d8a463c932ff6220f91ba5b0cd5f868658215f046d94d07b3465660f576c4dc27a5aa183dfbdc1c9303f11894b5b25a1dc6c3bb6"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/gl30uZvp/lithium-fabric-0.21.2%2Bmc1.21.11.jar",
+    "filename": "lithium-fabric-0.21.2+mc1.21.11.jar",
+    "primary": true,
+    "size": 858481,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "4DdLmtyz",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.21.1 for Fabric",
+  "version_number": "mc1.21.11-0.21.1-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-12T22:13:18.586782Z",
+  "downloads": 952041,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "igR98JVF",
+    "hashes": {
+     "sha1": "21e19758c0ba258c2a384ec1b77caa415fc482b0",
+     "sha512": "0857d30d063dc704a264b2fe774a7e641926193cfdcde72fe2cd603043d8548045b955e30c05b1b2b96ef7d1c0f85d55269da26f44a0644c984b45623e976794"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/4DdLmtyz/lithium-fabric-0.21.1%2Bmc1.21.11.jar",
+    "filename": "lithium-fabric-0.21.1+mc1.21.11.jar",
+    "primary": true,
+    "size": 858658,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "P4cz15Hh",
+  "project_id": "gvQqBUqZ",
+  "author_id": "uhPSqlnd",
+  "featured": false,
+  "name": "Lithium 0.21.0 for Fabric",
+  "version_number": "mc1.21.11-0.21.0-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-09T20:09:22.091636Z",
+  "downloads": 455961,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "LY4t3jI9",
+    "hashes": {
+     "sha512": "ad9bd67fbe044732b3811fa89bf00d825b124202ed7ef49382239dff457e9797154340b129ef63ab405d4255d845ee628adb3714df471662e7fc3fe34c0c99a8",
+     "sha1": "5a3532ad9d4d710b98eb2e091f8f5c17673b6e9e"
+    },
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/P4cz15Hh/lithium-fabric-0.21.0%2Bmc1.21.11.jar",
+    "filename": "lithium-fabric-0.21.0+mc1.21.11.jar",
+    "primary": true,
+    "size": 860358,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

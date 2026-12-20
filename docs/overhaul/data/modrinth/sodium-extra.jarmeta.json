@@ -1,0 +1,176 @@
+{
+ "26.2": {
+  "versionId": "JLwO95QA",
+  "fileName": "sodium-extra-fabric-0.9.6+mc26.2.jar",
+  "sha1": "b5eaa6f0007473c9fee1c6fad00f7056aed76e98",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "sodium-extra",
+   "version": "0.9.6+mc26.2",
+   "name": "Sodium Extra",
+   "description": "Features that shouldn't be in Sodium.",
+   "authors": [
+    {
+     "name": "FlashyReese",
+     "contact": {
+      "homepage": "https://flashyreese.me"
+     }
+    }
+   ],
+   "contributors": [
+    "AMereBagatelle",
+    "DragonEggBedrockBreaking",
+    "EatMyVenom",
+    "HarvelsX",
+    "Kichura",
+    "Madis0"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/sodium-extra",
+    "sources": "https://github.com/FlashyReese/sodium-extra-fabric",
+    "issues": "https://github.com/FlashyReese/sodium-extra-fabric/issues"
+   },
+   "license": "LGPLv3",
+   "icon": "assets/sodium-extra/textures/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "me.flashyreese.mods.sodiumextra.SodiumExtraFabricClientModInitializer"
+    ],
+    "preLaunch": [
+     "me.flashyreese.mods.sodiumextra.SodiumExtraFabricPreLaunch"
+    ],
+    "sodium:config_api_user": [
+     "me.flashyreese.mods.sodiumextra.client.config.SodiumExtraConfig"
+    ]
+   },
+   "custom": {
+    "modmenu": {
+     "parent": {
+      "id": "sodium"
+     },
+     "links": {
+      "modmenu.crowdin": "https://crowdin.com/project/sodium-extra",
+      "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/sodium-extra",
+      "modmenu.discord": "https://flashyreese.me/discord",
+      "modmenu.donate": "https://ko-fi.com/flashyreese",
+      "modmenu.github_releases": "https://github.com/FlashyReese/sodium-extra-fabric/releases",
+      "modmenu.kofi": "https://ko-fi.com/flashyreese",
+      "modmenu.modrinth": "https://modrinth.com/mod/sodium-extra"
+     }
+    }
+   },
+   "accessWidener": "sodium-extra.accesswidener",
+   "mixins": [
+    "sodium-extra.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.20.1",
+    "sodium": "0.9.4+mc26.2",
+    "minecraft": "26.2"
+   },
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "suggests": {
+    "greenlight": ">=0.1.0",
+    "reeses-sodium-options": ">=2.2.0"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/greenlight-api-0.1.0+mc26.2.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE.txt"
+  ],
+  "licenceHeads": {
+   "LICENSE.txt": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ },
+ "1.21.11": {
+  "versionId": "FHJKuXxl",
+  "fileName": "sodium-extra-fabric-0.9.6+mc1.21.11.jar",
+  "sha1": "10b81b211dd6ffb2b955797e68ef486c7a356254",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "sodium-extra",
+   "version": "0.9.6+mc1.21.11",
+   "name": "Sodium Extra",
+   "description": "Features that shouldn't be in Sodium.",
+   "authors": [
+    {
+     "name": "FlashyReese",
+     "contact": {
+      "homepage": "https://flashyreese.me"
+     }
+    }
+   ],
+   "contributors": [
+    "AMereBagatelle",
+    "DragonEggBedrockBreaking",
+    "EatMyVenom",
+    "HarvelsX",
+    "Kichura",
+    "Madis0"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/sodium-extra",
+    "sources": "https://github.com/FlashyReese/sodium-extra-fabric",
+    "issues": "https://github.com/FlashyReese/sodium-extra-fabric/issues"
+   },
+   "license": "LGPLv3",
+   "icon": "assets/sodium-extra/textures/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "preLaunch": [
+     "me.flashyreese.mods.sodiumextra.SodiumExtraFabricPreLaunch"
+    ],
+    "sodium:config_api_user": [
+     "me.flashyreese.mods.sodiumextra.client.config.SodiumExtraConfig"
+    ]
+   },
+   "custom": {
+    "modmenu": {
+     "parent": {
+      "id": "sodium"
+     },
+     "links": {
+      "modmenu.crowdin": "https://crowdin.com/project/sodium-extra",
+      "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/sodium-extra",
+      "modmenu.discord": "https://flashyreese.me/discord",
+      "modmenu.donate": "https://ko-fi.com/flashyreese",
+      "modmenu.github_releases": "https://github.com/FlashyReese/sodium-extra-fabric/releases",
+      "modmenu.kofi": "https://ko-fi.com/flashyreese",
+      "modmenu.modrinth": "https://modrinth.com/mod/sodium-extra"
+     }
+    }
+   },
+   "accessWidener": "sodium-extra.accesswidener",
+   "mixins": [
+    "sodium-extra.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.20.1",
+    "sodium": "0.8.15+mc1.21.11",
+    "minecraft": "1.21.11"
+   },
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "suggests": {
+    "greenlight": ">=0.1.0",
+    "reeses-sodium-options": ">=2.2.0"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE.txt"
+  ],
+  "licenceHeads": {
+   "LICENSE.txt": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ }
+}

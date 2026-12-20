@@ -1,0 +1,488 @@
+{
+ "sodium-0.9.2": {
+  "schemaVersion": 1,
+  "id": "sodium",
+  "version": "0.9.2+mc26.2",
+  "name": "Sodium",
+  "description": "Sodium is a powerful rendering engine for Minecraft which greatly improves frame rates and micro-stutter, while fixing many graphical issues",
+  "authors": [
+   {
+    "name": "JellySquid (jellysquid3)",
+    "contact": {
+     "email": "jellysquid@pm.me",
+     "homepage": "https://jellysquid.me"
+    }
+   }
+  ],
+  "contributors": [
+   "IMS212",
+   "bytzo",
+   "PepperCode1",
+   "FlashyReese",
+   "altrisi",
+   "Grayray75",
+   "Madis0",
+   "Johni0702",
+   "comp500",
+   "coderbot16",
+   "Moulberry",
+   "MCRcortex",
+   "Altirix",
+   "embeddedt",
+   "pajicadvance",
+   "Kroppeb",
+   "douira",
+   "burgerindividual",
+   "TwistedZero",
+   "Leo40Git",
+   "haykam821",
+   "muzikbike"
+  ],
+  "contact": {
+   "homepage": "https://github.com/CaffeineMC/sodium",
+   "sources": "https://github.com/CaffeineMC/sodium",
+   "issues": "https://github.com/CaffeineMC/sodium/issues"
+  },
+  "license": "Polyform-Shield-1.0.0",
+  "icon": "sodium-icon.png",
+  "environment": "client",
+  "entrypoints": {
+   "client": [
+    "net.caffeinemc.mods.sodium.fabric.SodiumFabricMod"
+   ],
+   "preLaunch": [
+    "net.caffeinemc.mods.sodium.fabric.SodiumPreLaunch"
+   ]
+  },
+  "custom": {
+   "fabric-renderer-api-v1:contains_renderer": true,
+   "modmenu": {
+    "links": {
+     "modmenu.donate": "https://caffeinemc.net/donate",
+     "modmenu.discord": "https://caffeinemc.net/discord",
+     "modmenu.github_releases": "https://github.com/CaffeineMC/sodium/releases",
+     "modmenu.kofi": "https://caffeinemc.net/donate",
+     "modmenu.modrinth": "https://modrinth.com/mod/sodium"
+    }
+   }
+  },
+  "accessWidener": "sodium-fabric.accesswidener",
+  "mixins": [
+   "sodium-common.mixins.json",
+   "sodium-frapi.mixins.json",
+   "sodium-fabric.mixins.json"
+  ],
+  "depends": {
+   "minecraft": "~26.2",
+   "fabricloader": ">=0.16.0",
+   "fabric-block-getter-api-v2": "*",
+   "fabric-rendering-fluids-v1": ">=2.0.0",
+   "fabric-resource-loader-v0": "*"
+  },
+  "breaks": {
+   "embeddium": "*",
+   "optifabric": "*",
+   "canvas": "*",
+   "vulkanmod": "*",
+   "optimalaim": "<2.0.0",
+   "sodium-blendingregistry": "*",
+   "ocrenderfix_sodium": "*",
+   "betterfpsdist": "<=1.21-4.5",
+   "bobby": "<5.2.4",
+   "chunksfadein": "<2.0.2-1.21.2",
+   "cull-less-leaves": "<=1.3.0",
+   "cullleaves": "<=3.4.0-fabric",
+   "custom_hud": "<3.4.2",
+   "farsight": "<=1.21-4.3",
+   "iceberg": "<1.2.7",
+   "iris": "<=1.11.2",
+   "movingelevators": "<=1.4.7",
+   "notenoughcrashes": "<4.4.8",
+   "noxesium": "<2.3.3",
+   "reeses-sodium-options": "<=2.2.0",
+   "fabric-api": "<0.145.1",
+   "sodium-extra": "<0.8.0",
+   "audio_engine_tweaks": "<1.2.12",
+   "sspb": "<6.0.0",
+   "moreculling": "<1.6.0-beta.2",
+   "simply-no-shading": "<7.6.2",
+   "betterend": "<=21.0.11",
+   "enchanteds_sodium_options": "<1.0.1"
+  },
+  "provides": [
+   "indium"
+  ],
+  "jars": [
+   {
+    "file": "META-INF/jars/fabric-api-base-2.0.4+ece063239c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-block-getter-api-v2-2.0.7+ec56b6019c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-lifecycle-events-v1-4.1.3+4575b05f9c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-renderer-api-v1-14.0.1+eec4cc519c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-rendering-fluids-v1-6.0.4+06488ac19c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-rendering-v1-25.1.6+46a6d00c9c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-resource-loader-v0-3.3.20+4fc5413f9c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-resource-loader-v1-2.0.13+9edec1269c.jar"
+   },
+   {
+    "file": "META-INF/jars/fabric-transitive-access-wideners-v1-8.1.3+e098252d9c.jar"
+   }
+  ]
+ },
+ "sodium-extra": [
+  {
+   "versionId": "JLwO95QA",
+   "version": "0.9.6+mc26.2",
+   "type": "release",
+   "date": "2026-12-08T15:50:50.304712Z",
+   "sodium": "0.9.4+mc26.2",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "b5eaa6f0007473c9fee1c6fad00f7056aed76e98"
+  },
+  {
+   "versionId": "o1DhnZrp",
+   "version": "0.9.6-beta.1+mc26.2",
+   "type": "beta",
+   "date": "2026-11-24T23:45:10.691773Z",
+   "sodium": "0.9.4-beta.1+mc26.2",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "0d8a9be8c1bc773c7fe9542a65b048180dc72553"
+  },
+  {
+   "versionId": "GJjGKm2A",
+   "version": "0.9.5+mc26.2",
+   "type": "release",
+   "date": "2026-10-25T16:40:48.161513Z",
+   "sodium": "0.9.2+mc26.2",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "ac099861fd861f5de2b62501f9c3c07ee81c5046"
+  },
+  {
+   "versionId": "kGXOsmfx",
+   "version": "0.9.4+mc26.2",
+   "type": "release",
+   "date": "2026-09-16T02:22:22.518627Z",
+   "sodium": ">=0.9.1+mc26.2",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "e1a6d6af9081898d79eae0921098f8da2fc4f14a"
+  },
+  {
+   "versionId": "Fu02wj4x",
+   "version": "0.9.3+mc26.2",
+   "type": "release",
+   "date": "2026-07-10T05:48:22.219199Z",
+   "sodium": ">=0.9.1+mc26.2",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "e939d4e9760169d83763e373de6d668b1b303321"
+  },
+  {
+   "versionId": "89QZEr2e",
+   "version": "0.9.2+mc26.2",
+   "type": "release",
+   "date": "2026-07-10T01:45:22.489091Z",
+   "sodium": ">=0.9.1+mc26.2",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "6d98f4b0e014839f5549f7ca744774afac588420"
+  },
+  {
+   "versionId": "9M5lqgDj",
+   "version": "0.9.1+mc26.2",
+   "type": "release",
+   "date": "2026-06-29T18:47:58.220362Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "59ee5af514dc6db57bd24e0fc7d799e0c4118179"
+  },
+  {
+   "versionId": "jTvKQbnG",
+   "version": "0.9.0+mc26.2",
+   "type": "release",
+   "date": "2026-06-28T23:23:12.345044Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "7596d12019919751d57c8eeaefdcf46c1cd80be7"
+  },
+  {
+   "versionId": "Yx7JiBit",
+   "version": "0.8.9+mc26.2",
+   "type": "release",
+   "date": "2026-06-18T00:59:30.319877Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "cfc41276b6ba6dd9b70535aea8bea8923905bc1b"
+  },
+  {
+   "versionId": "N8D0N9Xc",
+   "version": "0.8.8+mc26.2",
+   "type": "release",
+   "date": "2026-06-17T12:49:39.026635Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "iris": "<1.7.0",
+    "reeses-sodium-options": "<1.8.4"
+   },
+   "sha1": "00f4568bb24299817e1004823d332401670775ae"
+  }
+ ],
+ "better-block-entities": [
+  {
+   "versionId": "5ybAUsJb",
+   "version": "1.4.0+mc26.2",
+   "type": "release",
+   "date": "2026-12-19T21:36:50.715777Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "optifabric": "*"
+   },
+   "sha1": "855119b2206b57c8162c61519e857fe4bb7af52e"
+  },
+  {
+   "versionId": "n5mL5flA",
+   "version": "1.3.9+mc26.2",
+   "type": "release",
+   "date": "2026-10-23T21:49:54.369049Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "optifabric": "*"
+   },
+   "sha1": "5702ea1a0017c1d8c5da399a4ff333aef9b9720f"
+  },
+  {
+   "versionId": "Sr2VjbpG",
+   "version": "1.3.8-beta.1+mc26.2",
+   "type": "beta",
+   "date": "2026-07-15T23:36:51.657210Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "optifabric": "*"
+   },
+   "sha1": "ec08648cdda68dc05bf8866289c046ddfefb09a2"
+  },
+  {
+   "versionId": "IDqHHWrF",
+   "version": "1.3.7+mc26.2",
+   "type": "release",
+   "date": "2026-07-09T18:13:07.532511Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "optifabric": "*"
+   },
+   "sha1": "0cc5f68db3ebb98540be2dbcbd685d3f912e0fc5"
+  },
+  {
+   "versionId": "27YINEUL",
+   "version": "1.3.6+mc26.2",
+   "type": "release",
+   "date": "2026-06-16T19:39:34.425328Z",
+   "sodium": ">=0.9.0",
+   "breaks": {
+    "optifabric": "*"
+   },
+   "sha1": "df78f239ebbb8ea0e11500e1f37a456c177b1f77"
+  }
+ ],
+ "moreculling": [
+  {
+   "versionId": "raGdCS1A",
+   "version": "1.8.4",
+   "type": "beta",
+   "date": "2026-11-29T08:50:25.849198Z",
+   "sodium": null,
+   "breaks": {
+    "sodium": "<=0.9.3",
+    "fabric-api": "<=0.145.2"
+   },
+   "sha1": "9627df4b290a29aba43b10c4e93b8d27d8c17c7f"
+  },
+  {
+   "versionId": "9YFOUmqW",
+   "version": "1.8.3",
+   "type": "beta",
+   "date": "2026-11-26T09:44:29.271427Z",
+   "sodium": null,
+   "breaks": {
+    "sodium": "<=0.9.3",
+    "fabric-api": "<=0.145.2"
+   },
+   "sha1": "1dec0132542a84313de4db0aa65fb645bf6a87dd"
+  },
+  {
+   "versionId": "Qc7V2eKG",
+   "version": "1.8.2",
+   "type": "release",
+   "date": "2026-11-08T16:12:49.450766Z",
+   "sodium": null,
+   "breaks": {
+    "sodium": "<=0.6.6",
+    "fabric-api": "<=0.145.2"
+   },
+   "sha1": "0c84eb55036d82e34b329658c481fd8b84c6f0e1"
+  },
+  {
+   "versionId": "D5oVCouK",
+   "version": "1.8.1",
+   "type": "release",
+   "date": "2026-08-02T18:57:49.995348Z",
+   "sodium": null,
+   "breaks": {
+    "sodium": "<=0.6.6",
+    "fabric-api": "<=0.145.2"
+   },
+   "sha1": "189d90ef598883df8197ea18b510dba21e69bac4"
+  },
+  {
+   "versionId": "SYFaYeMK",
+   "version": "1.8.0",
+   "type": "release",
+   "date": "2026-07-07T06:21:04.166094Z",
+   "sodium": null,
+   "breaks": {
+    "sodium": "<=0.6.6",
+    "fabric-api": "<=0.145.2"
+   },
+   "sha1": "6a2ae8fa02102f078657f02fd70b2d34c66ae898"
+  },
+  {
+   "versionId": "RwGECWCy",
+   "version": "1.8.0-beta.1",
+   "type": "beta",
+   "date": "2026-06-16T16:02:55.601745Z",
+   "sodium": null,
+   "breaks": {
+    "sodium": "<=0.6.6",
+    "fabric-api": "<=0.145.2"
+   },
+   "sha1": "d26fed5415ee09d503fa941a452fbb4080554f81"
+  }
+ ],
+ "tekst": [
+  {
+   "versionId": "uD9vBrd5",
+   "version": "2.4.0+26.2",
+   "type": "release",
+   "date": "2026-12-17T05:14:09.235209Z",
+   "sodium": "*",
+   "breaks": {
+    "ichor": "*"
+   },
+   "sha1": "40637ed5ea97a148d71eb20e669a9d24aca64fd9"
+  },
+  {
+   "versionId": "lWRZX4bD",
+   "version": "2.3.0+26.2",
+   "type": "release",
+   "date": "2026-12-12T01:59:50.365182Z",
+   "sodium": "*",
+   "breaks": {
+    "ichor": "*"
+   },
+   "sha1": "40dc12154db225d6f53d2dd8492e49619c129188"
+  },
+  {
+   "versionId": "315C5NbY",
+   "version": "2.2.0+26.2",
+   "type": "release",
+   "date": "2026-12-06T03:41:41.953111Z",
+   "sodium": "*",
+   "breaks": null,
+   "sha1": "3c52cd33f90fbfa67489b7bc31c9429cfe3b1db1"
+  },
+  {
+   "versionId": "lo9kBGte",
+   "version": "2.1.0+26.2",
+   "type": "release",
+   "date": "2026-12-04T01:44:46.997038Z",
+   "sodium": "*",
+   "breaks": null,
+   "sha1": "b033198d3140e7cd822d95b3e487ecc22f72946c"
+  },
+  {
+   "versionId": "k4HTUvaL",
+   "version": "2.0.0+26.2",
+   "type": "release",
+   "date": "2026-12-04T00:28:23.680859Z",
+   "sodium": "*",
+   "breaks": null,
+   "sha1": "c590e1188c7ea34a3129cd0ee83b3ac70eb17028"
+  }
+ ],
+ "cull-fewer-leaves": [
+  {
+   "versionId": "i9qer0In",
+   "version": "1.1.3",
+   "type": "release",
+   "date": "2026-11-28T03:07:43.044329Z",
+   "sodium": "*",
+   "breaks": {
+    "moreculling": "*",
+    "ichor": "*",
+    "dawn": "*"
+   },
+   "sha1": "9dec64b499fa598b4e324224c02786eb436e0a3e"
+  },
+  {
+   "versionId": "d5rsqtXC",
+   "version": "1.1.3",
+   "type": "release",
+   "date": "2026-11-28T03:02:30.208131Z",
+   "sodium": "*",
+   "breaks": {
+    "moreculling": "*",
+    "ichor": "*",
+    "dawn": "*"
+   },
+   "sha1": "e2c7c564edde0823f1c535ff47f5bfdf984729ea"
+  },
+  {
+   "versionId": "jIEsEM7M",
+   "version": "1.1.2",
+   "type": "release",
+   "date": "2026-03-27T22:04:34.000317Z",
+   "sodium": "*",
+   "breaks": {
+    "moreculling": "*"
+   },
+   "sha1": "0b603a240e2b1f424ef37562ebbe830b07008b30"
+  }
+ ]
+}

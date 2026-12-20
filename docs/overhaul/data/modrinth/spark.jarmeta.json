@@ -1,0 +1,99 @@
+{
+ "26.2": {
+  "versionId": "9no1HuPN",
+  "fileName": "spark-1.10.199-fabric.jar",
+  "sha1": "2c95e04736646da11e6283335e1272a4e63507c9",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "spark",
+   "name": "spark",
+   "version": "1.10.199",
+   "description": "spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies.",
+   "authors": [
+    "Luck"
+   ],
+   "icon": "assets/spark/icon.png",
+   "contact": {
+    "homepage": "https://spark.lucko.me/",
+    "sources": "https://github.com/lucko/spark",
+    "issues": "https://github.com/lucko/spark/issues"
+   },
+   "license": "GNU General Public License v3.0",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "me.lucko.spark.fabric.FabricSparkMod"
+    ],
+    "client": [
+     "me.lucko.spark.fabric.FabricSparkMod::initializeClient"
+    ]
+   },
+   "mixins": [
+    "spark.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.1",
+    "fabric-api-base": "*",
+    "fabric-command-api-v2": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-permissions-api-v0": "*"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/fabric-permissions-api-0.7.0.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "gonLOAU1",
+  "fileName": "spark-1.10.170-fabric.jar",
+  "sha1": "2a3745baa44e11672c4befe3beeccef758581f80",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "spark",
+   "name": "spark",
+   "version": "1.10.170",
+   "description": "spark is a performance profiling plugin/mod for Minecraft clients, servers and proxies.",
+   "authors": [
+    "Luck"
+   ],
+   "icon": "assets/spark/icon.png",
+   "contact": {
+    "homepage": "https://spark.lucko.me/",
+    "sources": "https://github.com/lucko/spark",
+    "issues": "https://github.com/lucko/spark/issues"
+   },
+   "license": "GNU General Public License v3.0",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "me.lucko.spark.fabric.FabricSparkMod"
+    ],
+    "client": [
+     "me.lucko.spark.fabric.FabricSparkMod::initializeClient"
+    ]
+   },
+   "mixins": [
+    "spark.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.4.0",
+    "fabric-api-base": "*",
+    "fabric-command-api-v2": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-permissions-api-v0": "*"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/fabric-permissions-api-0.6.1.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

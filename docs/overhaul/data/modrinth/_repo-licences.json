@@ -1,0 +1,248 @@
+{
+ "asynclogger": {
+  "source": "https://github.com/decce6/AsyncLogger",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/decce6/AsyncLogger/blob/main/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "badoptimizations": {
+  "source": "https://github.com/imthosea/BadOptimizations/",
+  "spdx": "ISC",
+  "licenceUrl": "https://github.com/imthosea/BadOptimizations/blob/main/LICENSE",
+  "head": "ISC License\n\nCopyright 2026 Thosea (github.com/imthosea)\n\nPermission to use, copy, modify, and/or distribute this software\nfor any purpose with or without fee is hereby granted,\nprovided that the above copyright notice and this permission notice\nappear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL\nWARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES\nOF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY\nSPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER\nRESULTING FROM LOSS OF USE, DATA OR PRO"
+ },
+ "better-block-entities": {
+  "source": "https://github.com/ceeden/betterblockentities",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/EdeenMC/betterblockentities/blob/main/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGene"
+ },
+ "c2me-fabric": {
+  "source": "https://github.com/RelativityMC/C2ME-fabric",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/RelativityMC/C2ME-fabric/blob/dev/26.4.1/LICENSE.md",
+  "head": "This monorepo contains code under **two different licenses**.\n\nUnless otherwise noted below, all files in this monorepo are licensed under [LGPL-3.0-only](licenses/LICENSE-LGPL-3.0-only.txt),\nwith license notice in [HEADER-LGPL-3.0-only.txt](licenses/HEADER-LGPL-3.0-only.txt).\n\nThe following directories contain proprietary code that is licensed under [All Rights Reserved](licenses/LICENSE-ARR.txt)\nand is not subject to the LGPL-3.0-only License:  \n- `c2me-opts-accel-opencl/`\n"
+ },
+ "chunky": {
+  "source": "https://github.com/pop4959/Chunky",
+  "spdx": "GPL-3.0",
+  "licenceUrl": "https://github.com/pop4959/Chunky/blob/master/LICENSE",
+  "head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License "
+ },
+ "cull-fewer-leaves": {
+  "source": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves",
+  "error": "not github"
+ },
+ "cull-less-leaves": {
+  "source": "https://github.com/isXander/CullLessLeaves",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/isXander/CullLessLeaves/blob/trunk/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "debugify": {
+  "source": "https://github.com/isXander/Debugify/",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/isXander/Debugify/blob/main/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "dynamic-fps": {
+  "source": "https://go.lostluma.net/dynamic-fps-source",
+  "error": "not github"
+ },
+ "ebe": {
+  "source": "https://github.com/FoundationGames/EnhancedBlockEntities",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/FoundationGames/EnhancedBlockEntities/blob/1.21.4/LICENSE.txt",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "entityculling": {
+  "source": "https://github.com/tr7zw/EntityCulling",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/tr7zw/EntityCulling/blob/main/LICENSE-EntityCulling",
+  "head": "tr7zw Protective License\n\nCopyright (c) tr7zw, 2021\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software (in source or binary form) and associated documentation files\n(the \"Software\"), to use, modify and compile the Software, subject to the\nfollowing conditions:\n\nThe Software may not be used to get a) a commercial advantage, or b) monetary\ncompensation.\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS O"
+ },
+ "fabric-api": {
+  "source": "https://github.com/FabricMC/fabric-api",
+  "spdx": "Apache-2.0",
+  "licenceUrl": "https://github.com/FabricMC/fabric-api/blob/26.4.1/LICENSE",
+  "head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n     "
+ },
+ "faster-shadow-mapper": {
+  "source": "https://github.com/maDU59/FasterShadowMapper",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/maDU59/FasterShadowMapper/blob/main/LICENSE",
+  "head": "MIT License\n\nCopyright (c) <year> <copyright holders>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions o"
+ },
+ "fastserverpings": {
+  "source": "https://github.com/vansencool/FastServerPings",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/vansencool/FastServerPings/blob/ver/26.1/LICENSE",
+  "head": "The MIT License (MIT)\n\nCopyright (c) 2026 vansencool\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of"
+ },
+ "ferrite-core": {
+  "source": "https://github.com/malte0811/FerriteCore",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/malte0811/FerriteCore/blob/26.1/LICENSE",
+  "head": "MIT License\n\nCopyright (c) 2020 malte0811\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Softwa"
+ },
+ "fism": {
+  "source": "https://github.com/maDU59/FasterIrisShadowMapper",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/maDU59/FasterIrisShadowMapper/blob/main/LICENSE",
+  "head": "MIT License\n\nCopyright (c) <year> <copyright holders>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions o"
+ },
+ "gla": {
+  "source": "https://github.com/rhysdh540/gla",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/rhysdh540/gla/blob/main/LICENSE",
+  "head": "All Rights Reserved"
+ },
+ "gnetum": {
+  "source": "https://github.com/decce6/Gnetum",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/decce6/Gnetum/blob/master/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "immediatelyfast": {
+  "source": "https://github.com/RaphiMC/ImmediatelyFast",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/RaphiMC/ImmediatelyFast/blob/26.4/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "iris": {
+  "source": "https://github.com/IrisShaders/Iris",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/IrisShaders/Iris/blob/26.3-new/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "ixeris": {
+  "source": "https://github.com/decce6/Ixeris",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/decce6/Ixeris/blob/master/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "krypton": {
+  "source": "https://github.com/astei/krypton",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/astei/krypton/blob/master/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "lazydfu": {
+  "source": "https://github.com/astei/lazydfu",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/astei/lazydfu/blob/master/LICENSE",
+  "head": "The MIT License (MIT)\n\nCopyright (c) 2020 Andrew Steinborn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial porti"
+ },
+ "lithium": {
+  "source": "https://github.com/caffeinemc/lithium-fabric",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/CaffeineMC/lithium/blob/develop/LICENSE.md",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "modernfix-mvus": {
+  "source": "https://github.com/coredex-source/ModernFix---mVUS",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/coredex-source/ModernFix---mVUS/blob/fabric/26.4/LICENSE",
+  "head": "Copyright (c) 2022 \n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU Lesser General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU Lesser General Public License\nand a copy of GNU Gener"
+ },
+ "modernfix": {
+  "source": "https://github.com/embeddedt/ModernFix",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/embeddedt/ModernFix/blob/1.20/LICENSE",
+  "head": "Copyright (c) 2022 \n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU Lesser General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU Lesser General Public License\nand a copy of GNU Gener"
+ },
+ "modmenu": {
+  "source": "https://github.com/TerraformersMC/ModMenu",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/TerraformersMC/ModMenu/blob/26.3/LICENSE",
+  "head": "MIT License\n\nCopyright (c) 2018-2020 Prospector\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the "
+ },
+ "moonrise-opt": {
+  "source": "https://github.com/Tuinity/Moonrise",
+  "spdx": "GPL-3.0",
+  "licenceUrl": "https://github.com/Tuinity/Moonrise/blob/mc/26.4/LICENSE.md",
+  "head": "### GNU GENERAL PUBLIC LICENSE\n\nVersion 3, 29 June 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc.\n<https://fsf.org/>\n\nEveryone is permitted to copy and distribute verbatim copies of this\nlicense document, but changing it is not allowed.\n\n### Preamble\n\nThe GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\nThe licenses for most software and other practical works are designed\nto take away your freedom to share and change the works. By contrast,\nthe GNU General Public License is intended to guarantee your freedom\nto share and change all version"
+ },
+ "moreculling": {
+  "source": "https://github.com/fxmorin/moreculling",
+  "spdx": "GPL-3.0",
+  "licenceUrl": "https://github.com/FxMorin/MoreCulling/blob/master/LICENSE",
+  "head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License "
+ },
+ "noisium": {
+  "source": "https://github.com/Steveplays28/noisium",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/Steveplays28/noisium/blob/1.20-1.20.1/LICENSE",
+  "head": "Copyright (c) 2023-present Darion Spaargaren\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU Lesser General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU Lesser General Public Licens"
+ },
+ "obe": {
+  "source": "https://github.com/maDU59/OptimisedBlockEntities",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/maDU59/OptimisedBlockEntities/blob/main/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGene"
+ },
+ "particle-core": {
+  "source": "https://github.com/fzzyhmstrs/pc",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/fzzyhmstrs/pc/blob/master/LICENSE",
+  "head": "MIT License\n\nCopyright (c) 2022 fzzyhmstrs\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Softw"
+ },
+ "scalablelux": {
+  "source": "https://github.com/RelativityMC/ScalableLux",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/RelativityMC/ScalableLux/blob/ver/26.3.0/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "sciophobia": {
+  "source": "https://codeberg.org/MicrocontrollersDev/Sciophobia",
+  "error": "not github"
+ },
+ "slipstream": {
+  "source": "https://github.com/rhysdh540/Slipstream",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/rhysdh540/Slipstream/blob/main/LICENSE",
+  "head": "MIT License\n\nCopyright (c) [year] [fullname]\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Sof"
+ },
+ "sodium-extra": {
+  "source": "https://github.com/FlashyReese/sodium-extra-fabric",
+  "spdx": "LGPL-3.0",
+  "licenceUrl": "https://github.com/FlashyReese/sodium-extra/blob/26.4/dev/LICENSE.txt",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGener"
+ },
+ "sodium": {
+  "source": "https://github.com/CaffeineMC/sodium",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md",
+  "head": "# PolyForm Shield License 1.0.0\n\n<https://polyformproject.org/licenses/shield/1.0.0>\n\n## Acceptance\n\nIn order to get any license under these terms, you must agree\nto them as both strict obligations and conditions to all\nyour licenses.\n\n## Copyright License\n\nThe licensor grants you a copyright license for the\nsoftware to do everything you might do with the software\nthat would otherwise infringe the licensor's copyright\nin it for any permitted purpose.  However, you may\nonly distribute the software according to [Distribution\nLicense](#distribution-license) and make changes or new works\nbased on "
+ },
+ "spark": {
+  "source": "https://github.com/lucko/spark",
+  "spdx": "GPL-3.0",
+  "licenceUrl": "https://github.com/lucko/spark/blob/master/LICENSE.txt",
+  "head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License i"
+ },
+ "starlight": {
+  "source": "https://github.com/PaperMC/Starlight",
+  "spdx": "NOASSERTION",
+  "licenceUrl": "https://github.com/PaperMC/Starlight/blob/fabric/LICENSE",
+  "head": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGenera"
+ },
+ "tekst": {
+  "source": "https://github.com/Tektonikal/Tekst",
+  "spdx": "GPL-3.0",
+  "licenceUrl": "https://github.com/Tektonikal/Tekst/blob/master/LICENSE",
+  "head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License "
+ },
+ "vmp-fabric": {
+  "source": "https://github.com/RelativityMC/VMP-fabric",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/RelativityMC/VMP-fabric/blob/ver/26.4.0/LICENSE",
+  "head": "The MIT License (MIT)\n\nCopyright (c) 2021-2025 ishland\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions "
+ },
+ "windows-priority-boost": {
+  "source": "https://github.com/girlbossdev/MinecraftMMCSS",
+  "spdx": "MIT",
+  "licenceUrl": "https://github.com/arcaneconstructs/MinecraftMMCSS/blob/main/LICENSE",
+  "head": "Copyright © 2026 girlbossdev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFT"
+ }
+}

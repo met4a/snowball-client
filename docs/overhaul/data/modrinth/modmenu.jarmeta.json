@@ -1,0 +1,301 @@
+{
+ "26.2": {
+  "versionId": "tYTaNv6M",
+  "fileName": "modmenu-20.0.5.jar",
+  "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "modmenu",
+   "name": "Mod Menu",
+   "version": "20.0.5",
+   "environment": "client",
+   "license": "MIT",
+   "icon": "assets/modmenu/icon.png",
+   "entrypoints": {
+    "client": [
+     "com.terraformersmc.modmenu.ModMenu"
+    ],
+    "modmenu": [
+     "com.terraformersmc.modmenu.ModMenuModMenuCompat"
+    ]
+   },
+   "contact": {
+    "homepage": "https://modrinth.com/mod/modmenu",
+    "sources": "https://github.com/TerraformersMC/ModMenu",
+    "issues": "https://github.com/TerraformersMC/ModMenu/issues"
+   },
+   "depends": {
+    "fabric-resource-loader-v1": "*",
+    "fabric-screen-api-v1": "*",
+    "fabric-key-mapping-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabricloader": ">=0.19.2",
+    "minecraft": ">=26.2 <26.3-alpha.3"
+   },
+   "authors": [
+    "Prospector",
+    "haykam821",
+    "gniftygnome",
+    "TerraformersMC"
+   ],
+   "contributors": [
+    "shedaniel",
+    "Draylar",
+    "Mordna",
+    "Madis0",
+    "Yanis48",
+    "LemmaEOF",
+    "fewizz",
+    "XuyuEre",
+    "geniiii",
+    "thiagokenis",
+    "Juuxel",
+    "Chloe Dawn",
+    "modmuss50",
+    "Patbox",
+    "Lykrast",
+    "Pyrofab",
+    "UpcraftLP",
+    "swordglowsblue",
+    "hinataaki",
+    "LeonXu98",
+    "magneticflux",
+    "vanja-san",
+    "AlexIIL",
+    "masoncook16",
+    "el97",
+    "Hephaestus-Dev",
+    "zabi94",
+    "dexman545",
+    "dhouck",
+    "Hambaka",
+    "po-stulate",
+    "FlashyReese",
+    "egeesin",
+    "TheGlitch76",
+    "ludg1e",
+    "williambl",
+    "PepperCode1",
+    "ThatTrollzer",
+    "ToffeeMax",
+    "kalucky0",
+    "Maaster",
+    "MartrixX",
+    "NotSteven",
+    "Dolphin 2.1",
+    "ENDERZOMBI102",
+    "anatom3000",
+    "OroArmor",
+    "jackassmc",
+    "Vaerian",
+    "RDKRACZ",
+    "Hulenkius",
+    "XfedeX",
+    "spnda",
+    "Jab125",
+    "SolidBlock",
+    "Tkain",
+    "nfitzen",
+    "DenaryDev",
+    "legenden",
+    "NaiNonTH",
+    "MagnusHJensen",
+    "Benjamin-Norton",
+    "triphora",
+    "Pyrrha",
+    "sakura-ryoko",
+    "lowercasebtw",
+    "tnoctua",
+    "litetex",
+    "Starmoe(Celestia)",
+    "Coredex",
+    "LostLuma"
+   ],
+   "description": "Adds a mod menu to view the list of mods you have installed.",
+   "mixins": [
+    "mixins.modmenu.json"
+   ],
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/jEGF5fb"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/fabric-api-base-2.0.4+ece063239e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-key-mapping-api-v1-2.0.5+e2bdee789e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-lifecycle-events-v1-4.1.3+4575b05f9e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-resource-loader-v1-2.0.13+9edec1269e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-screen-api-v1-5.0.3+086d547a9e.jar"
+    },
+    {
+     "file": "META-INF/jars/placeholder-api-3.1.0-beta.1+26.2.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE_modmenu"
+  ],
+  "licenceHeads": {
+   "LICENSE_modmenu": "MIT License\n\nCopyright (c) 2018-2020 Prospector\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modif"
+  }
+ },
+ "1.21.11": {
+  "versionId": "cLkYaVuL",
+  "fileName": "modmenu-17.0.1.jar",
+  "sha1": "d5612d70bda58e0179b177ca9990e57471e67d19",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "modmenu",
+   "name": "Mod Menu",
+   "version": "17.0.1",
+   "environment": "client",
+   "license": "MIT",
+   "icon": "assets/modmenu/icon.png",
+   "entrypoints": {
+    "client": [
+     "com.terraformersmc.modmenu.ModMenu"
+    ],
+    "modmenu": [
+     "com.terraformersmc.modmenu.ModMenuModMenuCompat"
+    ]
+   },
+   "contact": {
+    "homepage": "https://modrinth.com/mod/modmenu",
+    "sources": "https://github.com/TerraformersMC/ModMenu",
+    "issues": "https://github.com/TerraformersMC/ModMenu/issues"
+   },
+   "depends": {
+    "fabric-resource-loader-v1": "*",
+    "fabric-screen-api-v1": "*",
+    "fabric-key-binding-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabricloader": ">=0.17.2",
+    "minecraft": ">=1.21.11 <26"
+   },
+   "authors": [
+    "Prospector",
+    "haykam821",
+    "TerraformersMC"
+   ],
+   "contributors": [
+    "shedaniel",
+    "Draylar",
+    "Mordna",
+    "Madis0",
+    "Yanis48",
+    "LemmaEOF",
+    "fewizz",
+    "XuyuEre",
+    "geniiii",
+    "thiagokenis",
+    "Juuxel",
+    "Chloe Dawn",
+    "modmuss50",
+    "Patbox",
+    "Lykrast",
+    "Pyrofab",
+    "UpcraftLP",
+    "swordglowsblue",
+    "hinataaki",
+    "LeonXu98",
+    "magneticflux",
+    "vanja-san",
+    "AlexIIL",
+    "masoncook16",
+    "el97",
+    "Hephaestus-Dev",
+    "zabi94",
+    "dexman545",
+    "dhouck",
+    "Hambaka",
+    "po-stulate",
+    "FlashyReese",
+    "egeesin",
+    "TheGlitch76",
+    "ludg1e",
+    "williambl",
+    "PepperCode1",
+    "ThatTrollzer",
+    "ToffeeMax",
+    "kalucky0",
+    "Maaster",
+    "MartrixX",
+    "NotSteven",
+    "Dolphin 2.1",
+    "ENDERZOMBI102",
+    "anatom3000",
+    "OroArmor",
+    "jackassmc",
+    "Vaerian",
+    "RDKRACZ",
+    "Hulenkius",
+    "XfedeX",
+    "spnda",
+    "Jab125",
+    "SolidBlock",
+    "Tkain",
+    "nfitzen",
+    "DenaryDev",
+    "legenden",
+    "NaiNonTH",
+    "MagnusHJensen",
+    "Benjamin-Norton",
+    "triphora",
+    "Pyrrha",
+    "sakura-ryoko",
+    "gniftygnome",
+    "lowercasebtw",
+    "tnoctua",
+    "litetex"
+   ],
+   "description": "Adds a mod menu to view the list of mods you have installed.",
+   "mixins": [
+    "mixins.modmenu.json"
+   ],
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/jEGF5fb"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/fabric-api-base-1.0.5+4ebb5c083e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-key-binding-api-v1-1.1.7+4fc5413f3e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-lifecycle-events-v1-2.6.15+4ebb5c083e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-resource-loader-v1-1.0.10+78c8b4663e.jar"
+    },
+    {
+     "file": "META-INF/jars/fabric-screen-api-v1-3.1.7+4ebb5c083e.jar"
+    },
+    {
+     "file": "META-INF/jars/placeholder-api-2.8.2+1.21.10.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "MIT License\n\nCopyright (c) 2018-2020 Prospector\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modif"
+  }
+ }
+}

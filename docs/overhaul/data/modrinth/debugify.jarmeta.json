@@ -1,0 +1,120 @@
+{
+ "26.2": {
+  "versionId": "p9lCmVmH",
+  "fileName": "debugify-26.2.0.1.jar",
+  "sha1": "6c21e7639c4f6c1a9587dd82f31ff2811289ef87",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "debugify",
+   "version": "26.2.0.1",
+   "entrypoints": {
+    "main": [
+     "dev.isxander.debugify.Debugify::onInitialize"
+    ],
+    "client": [
+     "dev.isxander.debugify.client.DebugifyClient::onInitializeClient"
+    ],
+    "modmenu": [
+     "dev.isxander.debugify.client.integrations.ModMenuIntegration"
+    ]
+   },
+   "mixins": [
+    "debugify.mixins.json",
+    {
+     "config": "debugify.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "depends": {
+    "minecraft": "=26.2",
+    "fabricloader": ">=0.19",
+    "fabric-resource-loader-v0": "*"
+   },
+   "suggests": {
+    "yet_another_config_lib_v3": "*"
+   },
+   "name": "Debugify",
+   "description": "Fixes Minecraft bugs found on the bug tracker\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\n         FlashyReese's Sodium Extra - Code used licensed under LGPLv3\n         Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\n         NoahvdAa's Thorium - Code used licensed under LGPLv3\n         Moulberry's MoulberryTweaks - Code used licensed under MIT",
+   "authors": [
+    "isXander"
+   ],
+   "contact": {
+    "homepage": "https://github.com/isXander/Debugify",
+    "sources": "https://github.com/isXander/Debugify",
+    "issues": "https://github.com/isXander/Debugify/issues"
+   },
+   "license": "LGPL-3.0-or-later",
+   "icon": "debugify.png"
+  },
+  "licenceFiles": [
+   "META-INF/LICENSE"
+  ],
+  "licenceHeads": {
+   "META-INF/LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ },
+ "1.21.11": {
+  "versionId": "eY6cliLn",
+  "fileName": "debugify-1.21.11+1.2.jar",
+  "sha1": "996ddc157481f3350310fde42da3fb89bab067bc",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "debugify",
+   "version": "1.21.11+1.2",
+   "name": "Debugify",
+   "description": "Fixes Minecraft bugs found on the bug tracker\n\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\nFlashyReese's Sodium Extra - Code used licensed under LGPLv3\nAmpflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\nNoahvdAa's Thorium - Code used licensed under LGPLv3\nMoulberry's MoulberryTweaks - Code used licensed under MIT",
+   "authors": [
+    "isXander"
+   ],
+   "contact": {
+    "homepage": "https://isxander.dev",
+    "issues": "https://github.com/isXander/Debugify/issues",
+    "sources": "https://github.com/isXander/Debugify"
+   },
+   "license": "LGPLv3",
+   "environment": "*",
+   "icon": "debugify.png",
+   "entrypoints": {
+    "main": [
+     "dev.isxander.debugify.Debugify::onInitialize"
+    ],
+    "client": [
+     "dev.isxander.debugify.client.DebugifyClient::onInitializeClient"
+    ],
+    "modmenu": [
+     "dev.isxander.debugify.client.integrations.ModMenuIntegration"
+    ]
+   },
+   "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-resource-loader-v0": "*"
+   },
+   "recommends": {
+    "yet_another_config_lib_v3": "*",
+    "modmenu": "*"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "Patched Bugs": "https://github.com/isXander/Debugify/blob/1.21.7/PATCHED.md#unpatched-in-vanilla"
+     }
+    }
+   },
+   "accessWidener": "debugify.ct",
+   "mixins": [
+    {
+     "config": "debugify.mixins.json",
+     "environment": "*"
+    },
+    {
+     "config": "debugify.client.mixins.json",
+     "environment": "client"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

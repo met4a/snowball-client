@@ -1,0 +1,642 @@
+{
+ "26.2": [
+  {
+   "id": "com_ibm_async_asyncutil",
+   "version": "0.1.0",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-base",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-client-uncapvd",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-chunkio-threading-issues",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-general-threading-issues",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-worldgen-threading-issues",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-fixes-general-threading-issues": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-worldgen-vanilla-bugs",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-notickvd",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-rewrites-chunk-system": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-allocs",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-chunkio",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-dfc",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-opts-natives-math": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-math",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-natives-math",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-scheduling",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-worldgen-general",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-worldgen-vanilla",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-opts-worldgen-general": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-rewrites-chunk-serializer",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-rewrites-chunk-system",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-rewrites-chunkio",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-server-utils",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-threading-lighting",
+   "version": "0.4.1-beta.1.0+26.2",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-fixes-general-threading-issues": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "com_github_ben-manes_caffeine_caffeine",
+   "version": "3.2.1",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "com_electronwill_night-config_core",
+   "version": "3.6.5",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "net_objecthunter_exp4j",
+   "version": "0.4.8",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "org_jctools_jctools-core",
+   "version": "4.0.5",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "mixinsquared",
+   "version": "0.3.7-beta.1",
+   "license": "MIT",
+   "depends": {
+    "fabricloader": ">=0.14.11"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "org_reactivestreams_reactive-streams",
+   "version": "1.0.4",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "io_reactivex_rxjava3_rxjava",
+   "version": "3.1.12",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "com_ishland_c2me_tests_tests",
+   "version": "0.4.1-beta.1.0",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "com_electronwill_night-config_toml",
+   "version": "3.6.5",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  }
+ ],
+ "1.21.11": [
+  {
+   "id": "com_ibm_async_asyncutil",
+   "version": "0.1.0",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-base",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-client-uncapvd",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-chunkio-threading-issues",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-general-threading-issues",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-worldgen-threading-issues",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-fixes-general-threading-issues": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-fixes-worldgen-vanilla-bugs",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-notickvd",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-rewrites-chunk-system": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-allocs",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-chunkio",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-dfc",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-math",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-natives-math",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "java": ">=22",
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-scheduling",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-worldgen-general",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-opts-worldgen-vanilla",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-opts-worldgen-general": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-rewrites-chunk-serializer",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-rewrites-chunk-system",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-rewrites-chunkio",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-server-utils",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "c2me-threading-lighting",
+   "version": "0.3.6.0.0+1.21.11",
+   "license": "MIT",
+   "depends": {
+    "minecraft": "*",
+    "fabricloader": "*",
+    "c2me-base": "*",
+    "c2me-fixes-general-threading-issues": "*"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "com_electronwill_night-config_core",
+   "version": "3.6.5",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "net_objecthunter_exp4j",
+   "version": "0.4.8",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "org_jctools_jctools-core",
+   "version": "4.0.5",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "mixinsquared",
+   "version": "0.2.0-beta.6",
+   "license": "MIT",
+   "depends": {
+    "fabricloader": ">=0.14.11"
+   },
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "org_reactivestreams_reactive-streams",
+   "version": "1.0.4",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "io_reactivex_rxjava3_rxjava",
+   "version": "3.1.12",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  },
+  {
+   "id": "com_electronwill_night-config_toml",
+   "version": "3.6.5",
+   "license": null,
+   "depends": null,
+   "breaks": null,
+   "conflicts": null
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "EwqmcYgR",
+  "project_id": "OsnvQwPM",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Shadow Mapper 1.0.2",
+  "version_number": "1.0.2",
+  "changelog_url": null,
+  "date_published": "2026-09-27T13:00:26.792728Z",
+  "downloads": 43390,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Jq8mxc6g",
+    "hashes": {
+     "sha1": "9a987c70267b192b2a132a8118bd90b9bf73897d",
+     "sha512": "d09c11e490409786029a47410fe85e94692dd2353b7644afb1c2142db2f3801b8a1a1ae845fd496c3c352e5f34a0f994e97eea946c6d5f8a84909fc1c26b5508"
+    },
+    "url": "https://cdn.modrinth.com/data/OsnvQwPM/versions/EwqmcYgR/fastershadowmapper%2B1.21.11-1.0.2.jar",
+    "filename": "fastershadowmapper+1.21.11-1.0.2.jar",
+    "primary": true,
+    "size": 22733,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "PQ6EJxIc",
+  "project_id": "OsnvQwPM",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Shadow Mapper 1.0.2",
+  "version_number": "1.0.2",
+  "changelog_url": null,
+  "date_published": "2026-09-25T20:06:36.181411Z",
+  "downloads": 13809,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Utt82X25",
+    "hashes": {
+     "sha1": "8e700b78d4f766167c0dd2c3a4f5d26c98d7d8b4",
+     "sha512": "9d10001cfa29b31b1f62abbc59ec6a67d55ce01f4ee7bfb9a305f72f14877fb742dc4eeea2b9412dda19e92f9296b0bae667f7b1db62abca3415a5dbe633a648"
+    },
+    "url": "https://cdn.modrinth.com/data/OsnvQwPM/versions/PQ6EJxIc/fastershadowmapper%2B26.2-1.0.2.jar",
+    "filename": "fastershadowmapper+26.2-1.0.2.jar",
+    "primary": true,
+    "size": 22744,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "RIUqiiZK",
+  "project_id": "OsnvQwPM",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Shadow Mapper 1.0.1",
+  "version_number": "1.0.1",
+  "changelog_url": null,
+  "date_published": "2026-09-20T09:16:52.061509Z",
+  "downloads": 8,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "PpLSfwsw",
+    "hashes": {
+     "sha512": "47420bed9326a3cce52f2e4e198b89b5edde5259cd5b9aa55aa01ba41f2479ac86db0c2cd23c04cf962d730b60b9bb026cb2d22e597d3a0b5893246c4f6fc41f",
+     "sha1": "a73c2448634541b82ec1ed81220bd08ed60d654c"
+    },
+    "url": "https://cdn.modrinth.com/data/OsnvQwPM/versions/RIUqiiZK/fastershadowmapper%2B1.21.11-1.0.1.jar",
+    "filename": "fastershadowmapper+1.21.11-1.0.1.jar",
+    "primary": true,
+    "size": 22950,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "9IyGew4P",
+  "project_id": "OsnvQwPM",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Shadow Mapper 1.0.1",
+  "version_number": "1.0.1",
+  "changelog_url": null,
+  "date_published": "2026-09-20T09:15:06.415552Z",
+  "downloads": 10,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "A4btTtlD",
+    "hashes": {
+     "sha1": "5838f43c781696ca4e89cb889dce7fb9ae4c74c7",
+     "sha512": "9c22fe5f7b4fba51be55d8ba6fb995042fbfe0d0f5186703f2990980fb9566280f9c431f478a5038f624d964207460c1e01e9154636fef5069b016a2506f30b8"
+    },
+    "url": "https://cdn.modrinth.com/data/OsnvQwPM/versions/9IyGew4P/fastershadowmapper%2B26.2-1.0.1.jar",
+    "filename": "fastershadowmapper+26.2-1.0.1.jar",
+    "primary": true,
+    "size": 22970,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "QgnqlKQJ",
+  "project_id": "OsnvQwPM",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Shadow Mapper 1.0.0",
+  "version_number": "1.0.0",
+  "changelog_url": null,
+  "date_published": "2026-09-12T19:48:36.169628Z",
+  "downloads": 7,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "LPcTyCob",
+    "hashes": {
+     "sha512": "cd01f0cc29b69e192e2e0829985405fda0f8f7176c7836dd71bdf5da806cb8b429c7db3123adfa8750eba516ab38c9dc8574cc2193564831c6d120ff37c83334",
+     "sha1": "feb5d60698902cd3d54f44e329595950afcc5d4c"
+    },
+    "url": "https://cdn.modrinth.com/data/OsnvQwPM/versions/QgnqlKQJ/fastershadowmapper%2B1.21.11-1.0.0.jar",
+    "filename": "fastershadowmapper+1.21.11-1.0.0.jar",
+    "primary": true,
+    "size": 22797,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "6lSLhrMr",
+  "project_id": "OsnvQwPM",
+  "author_id": "78XeZCoF",
+  "featured": false,
+  "name": "Faster Shadow Mapper 1.0.0",
+  "version_number": "1.0.0",
+  "changelog_url": null,
+  "date_published": "2026-09-12T12:11:36.605936Z",
+  "downloads": 12,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "5fP7Zhym",
+    "hashes": {
+     "sha512": "7cf39a0565438deae357eacfd7d039335f8f6a6a0c3a40b4b3e6662a4481fa0510156acff27debd23b559f17daf5bd4016f6480165c8d52740261fd342f6148d",
+     "sha1": "71cd74da48effbd9afd29450abaf6eef6f5e7c4f"
+    },
+    "url": "https://cdn.modrinth.com/data/OsnvQwPM/versions/6lSLhrMr/fastershadowmapper%2B26.2-1.0.0.jar",
+    "filename": "fastershadowmapper+26.2-1.0.0.jar",
+    "primary": true,
+    "size": 22822,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

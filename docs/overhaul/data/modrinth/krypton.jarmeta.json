@@ -1,0 +1,106 @@
+{
+ "26.2": {
+  "versionId": "5WeL0Nkz",
+  "fileName": "krypton-0.3.1.jar",
+  "sha1": "c83ed92c0f9f8523d7e6096151e74222fea91e96",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "krypton",
+   "version": "0.3.1",
+   "name": "Krypton",
+   "description": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+   "authors": [
+    "tuxed"
+   ],
+   "contact": {
+    "website": "https://github.com/astei/krypton",
+    "repo": "https://github.com/astei/krypton"
+   },
+   "license": "LGPL-3.0",
+   "icon": "assets/krypton/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "client": [
+     "me.steinborn.krypton.mod.client.KryptonClientInitializer"
+    ],
+    "server": [
+     "me.steinborn.krypton.mod.server.KryptonServerInitializer"
+    ],
+    "main": [
+     "me.steinborn.krypton.mod.shared.KryptonSharedInitializer"
+    ]
+   },
+   "mixins": [
+    "krypton.mixins.json"
+   ],
+   "accessWidener": "krypton.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.2"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/velocity-native-3.4.0-SNAPSHOT.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ },
+ "1.21.11": {
+  "versionId": "O9LmWYR7",
+  "fileName": "krypton-0.2.10.jar",
+  "sha1": "94ddaeeae6ca7fecc79e54a0aa02a5438a775a99",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "krypton",
+   "version": "0.2.10",
+   "name": "Krypton",
+   "description": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+   "authors": [
+    "tuxed"
+   ],
+   "contact": {
+    "website": "https://github.com/astei/krypton",
+    "repo": "https://github.com/astei/krypton"
+   },
+   "license": "LGPL-3.0",
+   "icon": "assets/krypton/icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "client": [
+     "me.steinborn.krypton.mod.client.KryptonClientInitializer"
+    ],
+    "server": [
+     "me.steinborn.krypton.mod.server.KryptonServerInitializer"
+    ],
+    "main": [
+     "me.steinborn.krypton.mod.shared.KryptonSharedInitializer"
+    ]
+   },
+   "mixins": [
+    "krypton.mixins.json"
+   ],
+   "accessWidener": "krypton.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.11.3",
+    "minecraft": ">=1.21"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/velocity-native-3.4.0-SNAPSHOT.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE"
+  ],
+  "licenceHeads": {
+   "LICENSE": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ }
+}

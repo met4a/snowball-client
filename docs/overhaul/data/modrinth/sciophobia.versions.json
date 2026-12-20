@@ -1,0 +1,313 @@
+[
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.4"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "NPhooHoA",
+  "project_id": "UlfKEvQE",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Sciophobia 2.0.2",
+  "version_number": "2.0.2",
+  "changelog_url": null,
+  "date_published": "2026-11-07T22:34:30.490735Z",
+  "downloads": 221737,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "tKY7JhF8",
+    "hashes": {
+     "sha1": "69b8f3eba5d91659b1e1faeba1a898aaecf51455",
+     "sha512": "dd9380b3486f5084c6f9ac1cc7eedf0c2ecbe56cbf7c77964cbcfd0e4fc616a09e6b4d655ffb2af95442a39152dfe0465bbec4a47b77bf8c8dce1e300d2ad958"
+    },
+    "url": "https://cdn.modrinth.com/data/UlfKEvQE/versions/NPhooHoA/sciophobia-2.0.2%2B26.3-fabric.jar",
+    "filename": "sciophobia-2.0.2+26.3-fabric.jar",
+    "primary": true,
+    "size": 303055,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "FsXIcnwX",
+  "project_id": "UlfKEvQE",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Sciophobia 2.0.1",
+  "version_number": "2.0.1",
+  "changelog_url": null,
+  "date_published": "2026-09-23T02:55:31.995428Z",
+  "downloads": 61100,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "3fqhQtdg",
+    "hashes": {
+     "sha512": "2752d24608093337f6945b846c9b4e2b127a171725355e71c13c1052e9e3faa789f5b18b7fdff637d150c2df168fd34818e1eb5bae6ef3fa4d336dae4319b99f",
+     "sha1": "a42184316609ec4bdbfdb0c31e3da8ed71516a4f"
+    },
+    "url": "https://cdn.modrinth.com/data/UlfKEvQE/versions/FsXIcnwX/sciophobia-2.0.1%2B26.3-fabric.jar",
+    "filename": "sciophobia-2.0.1+26.3-fabric.jar",
+    "primary": true,
+    "size": 303044,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "rWdBqFMZ",
+  "project_id": "UlfKEvQE",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Sciophobia 2.0.0",
+  "version_number": "2.0.0",
+  "changelog_url": null,
+  "date_published": "2026-09-23T02:03:12.343059Z",
+  "downloads": 79,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mgsLLfDv",
+    "hashes": {
+     "sha1": "8056280559a6325a18871e51cf43e11cfd6df770",
+     "sha512": "d7d5630508de4b9d538bb66856de375f6568072d9d06ffde61762d6568a9f05d5ddfb3e0dbabc2a2e6211a3616e9e6caff4d96ffb34eb04eec462b6cd97c96d1"
+    },
+    "url": "https://cdn.modrinth.com/data/UlfKEvQE/versions/rWdBqFMZ/sciophobia-2.0.0%2B26.3-fabric.jar",
+    "filename": "sciophobia-2.0.0+26.3-fabric.jar",
+    "primary": true,
+    "size": 302879,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "AANobbMI",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "6tAtLATu",
+  "project_id": "UlfKEvQE",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Sciophobia 1.2.6",
+  "version_number": "1.2.6",
+  "changelog_url": null,
+  "date_published": "2026-04-06T23:20:50.254711Z",
+  "downloads": 70894,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "826kQtY8",
+    "hashes": {
+     "sha1": "eebd87b72ca815500bc1ca6301021b4b785eb94e",
+     "sha512": "e8700044eb0012dc6eed31e2131b8f8f7adc41c5e4b4705c1bfd36175f03ebd8942f73aa6ddf8cd9305a9fcaf4425c472e0ffbf17c9ddbd6f3c6770089403928"
+    },
+    "url": "https://cdn.modrinth.com/data/UlfKEvQE/versions/6tAtLATu/sciophobia-1.2.6%2B26.1.1-fabric.jar",
+    "filename": "sciophobia-1.2.6+26.1.1-fabric.jar",
+    "primary": true,
+    "size": 148010,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "kYotWaB4",
+  "project_id": "UlfKEvQE",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Sciophobia 1.2.5",
+  "version_number": "1.2.5",
+  "changelog_url": null,
+  "date_published": "2026-01-25T01:47:49.599991Z",
+  "downloads": 307702,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "lwiT8IO5",
+    "hashes": {
+     "sha1": "3cd7a96b3ba721e6d088f333d79cb8a2a39186cc",
+     "sha512": "e6da8fa5c4ba29c88ff9c5cd1fdeda8201eb628574ad438853170b665ac3ad5b18dfb9ad2479955007189bf486e23b7da0b969f2220156d8a398d85054dc4943"
+    },
+    "url": "https://cdn.modrinth.com/data/UlfKEvQE/versions/kYotWaB4/sciophobia-1.2.5%2B1.21.11-fabric.jar",
+    "filename": "sciophobia-1.2.5+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 148325,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "hrEBLLaX",
+  "project_id": "UlfKEvQE",
+  "author_id": "SYQiqSzO",
+  "featured": false,
+  "name": "Sciophobia 1.2.4",
+  "version_number": "1.2.4",
+  "changelog_url": null,
+  "date_published": "2025-12-17T05:17:32.180833Z",
+  "downloads": 7742,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "E7WSALeV",
+    "hashes": {
+     "sha1": "f2bf2932e7d5fd8db8c7541673446322cd28629f",
+     "sha512": "d8128bf414b1b882f2e4d300bc2c50b27e96882f0490ba7b795861143689b6050d86f6b7226674d4c3a7c34199fcfad07c4e107244784dee182bc8038a069251"
+    },
+    "url": "https://cdn.modrinth.com/data/UlfKEvQE/versions/hrEBLLaX/sciophobia-1.2.4%2B1.21.11-fabric.jar",
+    "filename": "sciophobia-1.2.4+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 148822,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

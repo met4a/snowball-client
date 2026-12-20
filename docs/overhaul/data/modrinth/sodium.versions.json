@@ -1,0 +1,1262 @@
+[
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "YDluZZCl",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.15 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.15-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-08T00:29:59.348192Z",
+  "downloads": 713473,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "4xA0GlmN",
+    "hashes": {
+     "sha512": "3b1b7f8616e65abeff433f7f104b58aa23ae8dc600452bbf44fc31fa384732a5d006df332dfb9784cf2a2eac220fc48ebc7547c023ad564f404a034b4b20fdb5",
+     "sha1": "16491ddd2d516aef2d1c59a018630883911e3ff4"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.15+mc1.21.11.jar",
+    "primary": true,
+    "size": 1915377,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "ptevCkYt",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.4 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.4-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-08T00:22:24.417245Z",
+  "downloads": 228364,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "z1NDQ2ZE",
+    "hashes": {
+     "sha512": "2785909f8c834ea867084af1b5b172be770e59e015dacacff9cf3ba36b152fc80646353f5a93cadd03ab23833d3093c8be520267545dac8b6abc0addc57da40a",
+     "sha1": "194d95478968b87588c45621b9c3ba4e8cadb40b"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.4+mc26.2.jar",
+    "primary": true,
+    "size": 1919209,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "UzQrEoZh",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.15-beta.2 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.15-beta.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-11-25T00:08:28.061746Z",
+  "downloads": 190303,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "PYYCxrZr",
+    "hashes": {
+     "sha1": "7a6a01301d2ead55fff656da616c1083195e3a81",
+     "sha512": "dd67a3a4afb904bb0eda557e34b13289497d57bd27127e9c044ff02e83ac330b5979d95d1be7deaa64536d31725cc9aca1fbd4a5f1be33eab1cf6833f74a52e7"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/UzQrEoZh/sodium-fabric-0.8.15-beta.2%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.15-beta.2+mc1.21.11.jar",
+    "primary": true,
+    "size": 1915380,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "Ql1mFeyg",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.4-beta.1 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.4-beta.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-11-24T21:25:38.899828Z",
+  "downloads": 98731,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "lxvfJ5dr",
+    "hashes": {
+     "sha512": "2f5c69b7b31283ffe6c85c93964e763ffd72886e77ef76b0689e346f3a3cdeb7c4166d51bd811f80e247716d2276fd4099c2b3b9569ab6d1c522109590ac025c",
+     "sha1": "9cffb29a9b1799ebee2fdbca4b893bb458729fef"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Ql1mFeyg/sodium-fabric-0.9.4-beta.1%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.4-beta.1+mc26.2.jar",
+    "primary": true,
+    "size": 1919212,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "RB7CDjTS",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.15-beta.1 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.15-beta.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-20T21:25:58.390320Z",
+  "downloads": 1082900,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "LuTpGchA",
+    "hashes": {
+     "sha1": "5469cef6f5dddd72a1216d9a15393c90d8eb5f33",
+     "sha512": "9d4270f5cff0a128bcadbf74f272c2de53fbe30389f307273bbcbaafdc30618ab30eea5f51b8bb7f95c0a17066c3f14c9323a7082cc809afd14994c7767534fa"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/RB7CDjTS/sodium-fabric-0.8.15-beta.1%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.15-beta.1+mc1.21.11.jar",
+    "primary": true,
+    "size": 1914874,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "xJZxADzI",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.2 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-11T18:08:28.513893Z",
+  "downloads": 3812283,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "EopjrBke",
+    "hashes": {
+     "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323",
+     "sha512": "9b7a7aade8824543ce2a804fddfd04e37f57d1f91c00574e7dc87e554eb1835d888313ee6f715a7599bd729840cf01fd74e02aeae87b4e5a3c10c34a016e407c"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.2+mc26.2.jar",
+    "primary": true,
+    "size": 1885572,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "A0IzDzaH",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.2-beta.1 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.2-beta.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-02T16:13:20.435990Z",
+  "downloads": 420182,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "q5gnWpoZ",
+    "hashes": {
+     "sha512": "014955b3b72193d473b4469b7b4d0b4b8efc24eddd0037a5caf5c1d4c85dc444328c5f1b64ecf63572d9afd96a16a6e276b671730dacb8578d1d9bdee71f3faa",
+     "sha1": "b45a5ea31bc6333b5851f34ba48bbf25be652628"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/A0IzDzaH/sodium-fabric-0.9.2-beta.1%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.2-beta.1+mc26.2.jar",
+    "primary": true,
+    "size": 1885574,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "rkdTcxoT",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.14 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.14-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-28T21:00:18.180077Z",
+  "downloads": 3666693,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bLpytwga",
+    "hashes": {
+     "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9",
+     "sha1": "4a8733fe544168068d12fa94b2ab03e6c0c7bf91"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.14+mc1.21.11.jar",
+    "primary": true,
+    "size": 1909150,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "vqUoGREs",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.14-beta.2 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.14-beta.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-07T00:57:36.935722Z",
+  "downloads": 810596,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "6sm08gyj",
+    "hashes": {
+     "sha512": "44330d0a51aa640abda8d86c4b0d6df390e9f9f96f5c9d4e89230e98da4f03f28049eb9723d1d2d8632dc4c59968ec9eaacc3cfad41cea87062c8b9121a3c183",
+     "sha1": "240a84b7b1a9a0d2b69d89f32614e5d509de830b"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/vqUoGREs/sodium-fabric-0.8.14-beta.2%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.14-beta.2+mc1.21.11.jar",
+    "primary": true,
+    "size": 1909153,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "a9YZH3ip",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.2-alpha.4 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.2-alpha.4-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-07T00:44:20.437948Z",
+  "downloads": 1480328,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "RTOBtekl",
+    "hashes": {
+     "sha1": "795ab0a8dce0c19c4f21089fd521c112d1749143",
+     "sha512": "2c7a548616e6a9ecc9a0aaeb3f192bf75be424fa965e7ac248e958535330ccee8059026cc3bab9fc481e09055446d684bc07c57bc82f91fb966a52d7142be472"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/a9YZH3ip/sodium-fabric-0.9.2-alpha.4%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.2-alpha.4+mc26.2.jar",
+    "primary": true,
+    "size": 1880490,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "StFfQ110",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.2-alpha.3 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.2-alpha.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-01T00:28:03.776913Z",
+  "downloads": 435947,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "HF0JefJA",
+    "hashes": {
+     "sha512": "f393afc12818434da20d3506462a41632ebc39f0849902a3a444896e8881dcd9f96fd62009265b992db2edf184ed0c9433035d3f187cf1cc03a49369cba2e41a",
+     "sha1": "1ab279207695910a7f252bbc1d3109097deae39c"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/StFfQ110/sodium-fabric-0.9.2-alpha.3%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.2-alpha.3+mc26.2.jar",
+    "primary": true,
+    "size": 1879700,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "7R6RLnxd",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.2-alpha.2 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.2-alpha.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-31T14:00:08.023365Z",
+  "downloads": 40928,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "u1QrCoBG",
+    "hashes": {
+     "sha512": "c40bd1effbe75517c24a88ea5b6d0fa3498e4320fae6c637dc339007761cbe9997cf317da88ef25e165894cae2b4453c3b824443c3d1d046e6fd7283b97388a0",
+     "sha1": "9a721f7627315b0b466dcd5997616ab54b6a7121"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/7R6RLnxd/sodium-fabric-0.9.2-alpha.2%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.2-alpha.2+mc26.2.jar",
+    "primary": true,
+    "size": 1879734,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "TWu15sHW",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.14-beta.1 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.14-beta.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-30T00:36:08.466161Z",
+  "downloads": 415582,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "rWq61k9V",
+    "hashes": {
+     "sha512": "f5ffa32b4ea30de370bfe3251da5235b9705e223b06f65c61f728ca761d1f15df55233d96c495faa8568f721976225b6c488507cb18da64b7784be2d8e5f2417",
+     "sha1": "42ae1fe9bb2451b50c3c1b9acc05f1176472a025"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/TWu15sHW/sodium-fabric-0.8.14-beta.1%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.14-beta.1+mc1.21.11.jar",
+    "primary": true,
+    "size": 1908310,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "UWnjjQpJ",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.2-alpha.1 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.2-alpha.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-30T00:31:51.637913Z",
+  "downloads": 111885,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "R6jIcp8p",
+    "hashes": {
+     "sha512": "46f0dd9e4c7ca381e414239ebaab616654fd6a6946a455cfa95187d1ebdc2104635cf889cb3eb21463212602317ff39352d53b192cdd6b76df2e31a5907a81f9",
+     "sha1": "4dfc9646c07f4bec7a564280645543b7dd55de72"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/UWnjjQpJ/sodium-fabric-0.9.2-alpha.1%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.2-alpha.1+mc26.2.jar",
+    "primary": true,
+    "size": 1879722,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "2Yom1N68",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.1 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-08T20:58:18.553231Z",
+  "downloads": 8521390,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "unQhiKkL",
+    "hashes": {
+     "sha512": "627fbf9625a4b94693c789c84a0686ffe558c0b1ecbeccf2602a903caafa9e126548b644282aa9c391dc798930d378724a383bea6b4397c5294d59ba5c0a6936",
+     "sha1": "14f3388694fa77f870d28262f74562de67eabcbe"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/2Yom1N68/sodium-fabric-0.9.1%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.1+mc26.2.jar",
+    "primary": true,
+    "size": 1834384,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "Ny3XyYle",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.13 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.13-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-06T17:55:24.245453Z",
+  "downloads": 2592749,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "xdMicoE7",
+    "hashes": {
+     "sha1": "e757883c4959582bed8b057c1f830cb84f325567",
+     "sha512": "6e96ed8e547ea7a8c32273a1152cf02cb26246b3a605c4ed782dc84a52cfbc16d07313c2ea7e1e5e5377784e3e9cbc599b0f2dd139d9fe4c9cbe3381f0dc30f0"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Ny3XyYle/sodium-fabric-0.8.13%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.13+mc1.21.11.jar",
+    "primary": true,
+    "size": 1907864,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "HWi9uk6d",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.1-beta.4 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.1-beta.4-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-05T23:52:09.274672Z",
+  "downloads": 204468,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "vEpABvxA",
+    "hashes": {
+     "sha1": "68683994a182162878a12058fe5bf7698f0d84f7",
+     "sha512": "e80ef5f3f10cfa262bc297b57eca0a6e951c0f8acaa7f10bb14e04424a4a56fd7987c73e8d7e525bdf9ece3ad2e98491c261d07ade36e6db678bbd3b058344b9"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/HWi9uk6d/sodium-fabric-0.9.1-beta.4%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.1-beta.4+mc26.2.jar",
+    "primary": true,
+    "size": 1834386,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "al82slgf",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.13-beta.3 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.13-beta.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-05T23:49:25.589133Z",
+  "downloads": 98389,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "GvWoUNrx",
+    "hashes": {
+     "sha512": "ff387f71e06959d10471abcc47973c14552cc493de39df40e653679bb3035e36782c69323d42f2f05979b0ca1da4a0f802247282354fd9a9e9e35744805b7124",
+     "sha1": "472c32534e600fba07e2c2a60f195d5b3d9593cc"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/al82slgf/sodium-fabric-0.8.13-beta.3%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.13-beta.3+mc1.21.11.jar",
+    "primary": true,
+    "size": 1907867,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "jvfEutyx",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.1-beta.3 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.1-beta.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-01T01:41:42.042148Z",
+  "downloads": 371832,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "UXyTgUoP",
+    "hashes": {
+     "sha1": "221dcf961af1d834a54819c744c64d48aa3c6610",
+     "sha512": "152d6cba917d6adcbb4940a8aebabe2f05a5a20b2496f22d8032b85c6ca8879e60355fe103a248335ab5ce7a5aaec7c5a7339bd17d26949e3ddba67bb6d3d334"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/jvfEutyx/sodium-fabric-0.9.1-beta.3%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.1-beta.3+mc26.2.jar",
+    "primary": true,
+    "size": 1833818,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "paat5Nz2",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.13-beta.2 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.13-beta.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-24T15:48:13.674489Z",
+  "downloads": 517225,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "4RCZ5HcP",
+    "hashes": {
+     "sha512": "5f7402367cc5df216c86e3c76c787d2684a32893419197476817dc737b271ba6bcc21c281e739374b436c8c86f6cf113a866ae69270cffe3342b37937fe932e9",
+     "sha1": "983fa4e669b67b877f9e35921b1dcad3c773e2fe"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/paat5Nz2/sodium-fabric-0.8.13-beta.2%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.13-beta.2+mc1.21.11.jar",
+    "primary": true,
+    "size": 1907880,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "wpTNXtBM",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.1-beta.2 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.1-beta.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-24T15:13:18.632206Z",
+  "downloads": 345779,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "T7cubmrI",
+    "hashes": {
+     "sha512": "408f2c12667c2d72a4003e2313eeffc36a4f52ea388e8d0b1948809055a3403139a0a50d583dbad07d90f76276d541c5d9ac4b20934dcc1857794ee5b4e56e53",
+     "sha1": "b1b963d4ea218dc8cbc1e569893dfe042403c8eb"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/wpTNXtBM/sodium-fabric-0.9.1-beta.2%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.1-beta.2+mc26.2.jar",
+    "primary": true,
+    "size": 1836925,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "3QgJXuSK",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.9.0 for Fabric 26.2",
+  "version_number": "mc26.2-0.9.0-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-16T16:48:58.826896Z",
+  "downloads": 3546660,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "eEeeX3eQ",
+    "hashes": {
+     "sha1": "924dc2b779b7b7cd2d1d2464b863b00aa9fea797",
+     "sha512": "cff27e97d179ec1d3bcbcfc49820ec62b04fd101c98c2922cbcf426a3a0d3b32cd73e2d4cbefe0e291c9074484fbfdfa9d53b8cf0dc8783b015f33b2e21126a3"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/3QgJXuSK/sodium-fabric-0.9.0%2Bmc26.2.jar",
+    "filename": "sodium-fabric-0.9.0+mc26.2.jar",
+    "primary": true,
+    "size": 1830648,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "1Zzoi12t",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.13-beta.1 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.13-beta.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-15T18:55:38.620190Z",
+  "downloads": 582696,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ZaeB5mLa",
+    "hashes": {
+     "sha512": "deb7f132920926c6052bb2ecad44861d99501b299de685260408e9c83593ceac6a2787c4b0e7550ff101dd8f2aeff836509b3007e236ae7fb61905c2ea3fbe36",
+     "sha1": "6bb09cfd07a8b143c557b9c549f0e2162b174dc1"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/1Zzoi12t/sodium-fabric-0.8.13-beta.1%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.13-beta.1+mc1.21.11.jar",
+    "primary": true,
+    "size": 1907837,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "NFkjnzWE",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.12 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.12-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-18T22:12:48.468154Z",
+  "downloads": 5413253,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "L7S5goDg",
+    "hashes": {
+     "sha512": "17fdb8240670d069e9bb4d00cd3d17afe28ea3f7ea7daf27fd32844f302516e7a889686429db81f2c7b73ad4afce703cac8963a8c3943cfebf45d2c570bd8256",
+     "sha1": "4d80592bef36674e7469ae2737a7704b826289ae"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/NFkjnzWE/sodium-fabric-0.8.12%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.12+mc1.21.11.jar",
+    "primary": true,
+    "size": 1905890,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "x0XUezGL",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.12-beta.3 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.12-beta.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-14T00:07:47.169126Z",
+  "downloads": 348893,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "t0kWO9nr",
+    "hashes": {
+     "sha1": "97b252509ee8dd06eb176403d965ec2a34c62468",
+     "sha512": "e48966f2209ed750fd70b8fec3d2e19fd47b4cc60f435e21719d92f9918371e68f602a49a5fdcaa5e421e61c9db52848847b393ae58175fa9f97be3632ca3199"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/x0XUezGL/sodium-fabric-0.8.12-beta.3%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.12-beta.3+mc1.21.11.jar",
+    "primary": true,
+    "size": 1905525,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "hjgWF0Ll",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.12-beta.2 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.12-beta.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-11T00:24:24.714777Z",
+  "downloads": 232110,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "7zfviS92",
+    "hashes": {
+     "sha512": "b28a41d13f0ee6936d15007368d9eb7dfac600066dc4229f000165ea3ad1fd78a922f1594e241db6f1b8d89066faf199b09f7f974a51b968839d8930b66a24bd",
+     "sha1": "98fbd6657835d47d0100d091c837caf72e406371"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/hjgWF0Ll/sodium-fabric-0.8.12-beta.2%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.12-beta.2+mc1.21.11.jar",
+    "primary": true,
+    "size": 1906669,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "UXLJGXZx",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.12-beta.1 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.12-beta.1-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-08T23:01:18.240832Z",
+  "downloads": 139361,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "hulPa7mV",
+    "hashes": {
+     "sha1": "7ff51f2bd79a0e2fa0db6cb295e12c3a29c84b3f",
+     "sha512": "4940b6689696c3ce1444eb3f4755f017304a44c6a41e29a7b51a14c6db81a07de5abf31235463342520fd78228a737a079cd9be9338308a461e33f5070ee6140"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/UXLJGXZx/sodium-fabric-0.8.12-beta.1%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.12-beta.1+mc1.21.11.jar",
+    "primary": true,
+    "size": 1905797,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "CL53p97Z",
+  "project_id": "AANobbMI",
+  "author_id": "TEZXhE2U",
+  "featured": false,
+  "name": "Sodium 0.8.11 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-04T16:50:33.741057Z",
+  "downloads": 756324,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "8LFVkzm5",
+    "hashes": {
+     "sha1": "3735e0249b11b4df88aa79e08311c475025c0c13",
+     "sha512": "a4f5535c3f6762c5f545b5d97069d8a07a1f7479d6e3cffe0eb65922878bf4a579c7e081e2536c6009a80fca8717f46451893f253045e4c247cf14de9dda6644"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/CL53p97Z/sodium-fabric-0.8.11%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.11+mc1.21.11.jar",
+    "primary": true,
+    "size": 1893184,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "UddlN6L4",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.7 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.7-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-24T16:30:41.342552Z",
+  "downloads": 5259139,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "W2eCIW5M",
+    "hashes": {
+     "sha1": "e8865210ba9a926fc206ab9e73f9d4988a81ff69",
+     "sha512": "d7f035d6112eaac92cf0f11e4426db631fca5a7115dd355c2126efee4255b648a0102552bbf7b22a7eae9203d08f8740435842bfddcd94e2434f51b57ee9c641"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/UddlN6L4/sodium-fabric-0.8.7%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.7+mc1.21.11.jar",
+    "primary": true,
+    "size": 1870358,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "ZPWbiWXz",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.6 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.6-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-23T22:50:04.696529Z",
+  "downloads": 3747345,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "VbIDhnyj",
+    "hashes": {
+     "sha1": "fa686304c63efea0456af91a0b6352f032e61e66",
+     "sha512": "55b5ade20dc70e8c9a0f7b6a8ba835d49efd3c4f8360869d6551f13e3a016c44dd78c5ecad638903172898154187726d429ad34a14cea30abfa8bd6d61eb6287"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ZPWbiWXz/sodium-fabric-0.8.6%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.6+mc1.21.11.jar",
+    "primary": true,
+    "size": 1869752,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "1OWNgWVR",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.4 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.4-fabric",
+  "changelog_url": null,
+  "date_published": "2026-01-25T23:00:51.098766Z",
+  "downloads": 3867178,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "3a4V3Pkp",
+    "hashes": {
+     "sha512": "c882e07f09ccc04b6258e79979a8e1429018de5b09da5fccea189d0a5de60ea5475f1884fc724f4d3ababc8abe730b9856d5e4864c3e418b21871dbaed21f0c3",
+     "sha1": "c0a8ac43af978f8d8245bf033670944eb90d7b2e"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/1OWNgWVR/sodium-fabric-0.8.4%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.4+mc1.21.11.jar",
+    "primary": true,
+    "size": 1867803,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "3PnHeviJ",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.3 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-01-25T16:01:03.632561Z",
+  "downloads": 249039,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "qV8MjMKO",
+    "hashes": {
+     "sha1": "64c3e5a7710fdbdcc1bcf32333c9833b03bc4dcf",
+     "sha512": "dca7862194c1fe6382f953d14bd8e096f1f773ce591ce6bda00844fef08dcf113e302ec36922ce2db5969b2a4060dea58c37b7289b214dd6e707b65c0d5c0cd2"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/3PnHeviJ/sodium-fabric-0.8.3%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.3+mc1.21.11.jar",
+    "primary": true,
+    "size": 1868185,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "59wygFUQ",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.2 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.2-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-22T20:35:06.214284Z",
+  "downloads": 10490812,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "frF2juM8",
+    "hashes": {
+     "sha512": "0ab706031f954e4acfc0897536dcd182aaced35b912ee05f00a4c79609064c22d4249d7c1399b3359af974b258520664bbeb079d46f2e167f9f4d12ed86aeb37",
+     "sha1": "eaae2b226d76079e56ae6f5d4f5dc96214bd49d3"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/59wygFUQ/sodium-fabric-0.8.2%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.2+mc1.21.11.jar",
+    "primary": true,
+    "size": 1876396,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "2IxKzI1o",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.1 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.1-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-18T03:16:30.884738Z",
+  "downloads": 959396,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "uC2pwkXs",
+    "hashes": {
+     "sha512": "9dfa77348883425c8507be0e788f93dfbd87fd0f258f658898ef0d28a3e5d2ac05e98bd9f494c9981c85c33d6c4082c5b82811869d24a15bfea4898c714a0c11",
+     "sha1": "bc3718523f0a94d0043b0cb83b4d240ef82e2871"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/2IxKzI1o/sodium-fabric-0.8.1%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.1+mc1.21.11.jar",
+    "primary": true,
+    "size": 1875665,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "MLXdfyIk",
+  "project_id": "AANobbMI",
+  "author_id": "DzLrfrbK",
+  "featured": false,
+  "name": "Sodium 0.8.0 for Fabric 1.21.11",
+  "version_number": "mc1.21.11-0.8.0-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-09T17:11:11.360476Z",
+  "downloads": 1528032,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "5Aqp8e68",
+    "hashes": {
+     "sha512": "1740608c6301ee82065c29d902a2d18289c33ed73bd39d4643529e81eecda82bdd9d8e8d1923ff1fea11469f2bb2b8a9f33f0400d021e69533135c930c281638",
+     "sha1": "331e5f5b6f6b9b471e39a2879dac32801018b8c0"
+    },
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/MLXdfyIk/sodium-fabric-0.8.0%2Bmc1.21.11.jar",
+    "filename": "sodium-fabric-0.8.0+mc1.21.11.jar",
+    "primary": true,
+    "size": 1697685,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

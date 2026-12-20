@@ -1,0 +1,74 @@
+{
+ "client_side": "required",
+ "server_side": "unsupported",
+ "game_versions": [
+  "1.18.2",
+  "1.19",
+  "1.19.1",
+  "1.19.2",
+  "1.19.3",
+  "1.19.4",
+  "1.20",
+  "1.20.1",
+  "1.20.2",
+  "1.20.3",
+  "1.20.4",
+  "1.20.5",
+  "1.20.6",
+  "1.21",
+  "1.21.1"
+ ],
+ "environment": [
+  "client_only"
+ ],
+ "id": "iG6ZHsUV",
+ "slug": "cull-less-leaves",
+ "project_type": "mod",
+ "team": "1ux5WYVX",
+ "organization": null,
+ "title": "Cull Less Leaves",
+ "description": "Cull leaves while looking hot!",
+ "published": "2022-05-01T15:47:57.776756Z",
+ "updated": "2024-10-25T15:26:45.094323Z",
+ "approved": "2022-05-01T15:47:57.776756Z",
+ "queued": null,
+ "status": "approved",
+ "requested_status": "approved",
+ "license": {
+  "id": "LGPL-3.0-only",
+  "name": "GNU Lesser General Public License v3.0 only",
+  "url": null
+ },
+ "downloads": 7951101,
+ "followers": 1471,
+ "categories": [
+  "optimization"
+ ],
+ "additional_categories": [],
+ "loaders": [
+  "fabric",
+  "quilt"
+ ],
+ "versions": [
+  "ml8Zv0AV",
+  "ndxl1iq4",
+  "ZQdsbWvg",
+  "vwRTWnAM",
+  "npgMY1Bo",
+  "9MlXQrkw",
+  "H9oZ7N6p",
+  "BxA1B1tp",
+  "mafk58Fm",
+  "TFvkv8XK",
+  "sfHibQK2",
+  "OsbXrC8A",
+  "4sXZok62"
+ ],
+ "issues_url": "https://github.com/isXander/CullLessLeaves/issues",
+ "source_url": "https://github.com/isXander/CullLessLeaves",
+ "wiki_url": null,
+ "discord_url": "https://discord.gg/AJv5ZnNT8q",
+ "color": 4494412,
+ "thread_id": "iG6ZHsUV",
+ "monetization_status": "monetized"
+}

@@ -1,0 +1,96 @@
+{
+ "26.2": {
+  "versionId": "f7vZ0VWU",
+  "fileName": "lithium-fabric-0.25.3+mc26.2.jar",
+  "sha1": "435ad0289209bb72195e7a423756a03f5dfa5a9a",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "lithium",
+   "version": "0.25.3+mc26.2",
+   "name": "Lithium",
+   "description": "Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance improvements to the game.",
+   "authors": [
+    "JellySquid",
+    "2No2Name"
+   ],
+   "contact": {
+    "homepage": "https://jellysquid.me/projects/",
+    "sources": "https://github.com/CaffeineMC/lithium-fabric",
+    "issues": "https://github.com/CaffeineMC/lithium-fabric/issues"
+   },
+   "license": "LGPL-3.0-only",
+   "icon": "assets/lithium/lithium-icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "net.caffeinemc.mods.lithium.fabric.LithiumFabricMod"
+    ]
+   },
+   "mixins": [
+    "lithium.mixins.json",
+    "lithium-fabric.mixins.json"
+   ],
+   "accessWidener": "lithium.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.15.1",
+    "minecraft": "~26.2"
+   },
+   "breaks": {
+    "optifabric": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE.md"
+  ],
+  "licenceHeads": {
+   "LICENSE.md": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ },
+ "1.21.11": {
+  "versionId": "Ow7wA0kG",
+  "fileName": "lithium-fabric-0.21.4+mc1.21.11.jar",
+  "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "lithium",
+   "version": "0.21.4+mc1.21.11",
+   "name": "Lithium",
+   "description": "Lithium is a free and open-source optimization mod for Minecraft which makes a wide range of performance improvements to the game.",
+   "authors": [
+    "JellySquid",
+    "2No2Name"
+   ],
+   "contact": {
+    "homepage": "https://jellysquid.me/projects/",
+    "sources": "https://github.com/CaffeineMC/lithium-fabric",
+    "issues": "https://github.com/CaffeineMC/lithium-fabric/issues"
+   },
+   "license": "LGPL-3.0-only",
+   "icon": "assets/lithium/lithium-icon.png",
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "net.caffeinemc.mods.lithium.fabric.LithiumFabricMod"
+    ]
+   },
+   "mixins": [
+    "lithium.mixins.json",
+    "lithium-fabric.mixins.json"
+   ],
+   "accessWidener": "lithium.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.15.1",
+    "minecraft": "1.21.11"
+   },
+   "breaks": {
+    "optifabric": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE.md"
+  ],
+  "licenceHeads": {
+   "LICENSE.md": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This"
+  }
+ }
+}

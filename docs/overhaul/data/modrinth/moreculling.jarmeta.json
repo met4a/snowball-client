@@ -1,0 +1,140 @@
+{
+ "26.2": {
+  "versionId": "Qc7V2eKG",
+  "fileName": "moreculling-fabric-26.2-1.8.2.jar",
+  "sha1": "0c84eb55036d82e34b329658c481fd8b84c6f0e1",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "moreculling",
+   "version": "1.8.2",
+   "name": "More Culling",
+   "description": "Processes main resources.",
+   "authors": [
+    "FX - PR0CESS, 1Foxy2"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/moreculling",
+    "sources": "https://github.com/fxmorin/moreculling",
+    "issues": "https://github.com/fxmorin/moreculling/issues"
+   },
+   "icon": "assets/moreculling/MoreCulling.png",
+   "license": "GPL-3.0-only",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "ca.fxco.moreculling.MoreCullingFabric"
+    ],
+    "modmenu": [
+     "ca.fxco.moreculling.config.ModMenuCompat"
+    ],
+    "sodium:config_api_user": [
+     "ca.fxco.moreculling.config.sodium.MoreCullingSodiumConfigBuilder"
+    ]
+   },
+   "mixins": [
+    "moreculling.mixins.json",
+    "moreculling.fabric.mixins.json"
+   ],
+   "accessWidener": "moreculling.classTweaker",
+   "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "cloth-config": ">=16.0.0"
+   },
+   "suggests": {
+    "sodium": ">=0.6.7",
+    "fabric-api": ">=0.145.3"
+   },
+   "breaks": {
+    "sodium": "<=0.6.6",
+    "fabric-api": "<=0.145.2"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/SGFDrvA"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/conditional-mixin-fabric-0.6.3.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.2.0.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "wOzykoLV",
+  "fileName": "moreculling-fabric-1.21.11-1.6.2.jar",
+  "sha1": "11a929de62650cc536244d4c2ba889fa84c1c0f2",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "moreculling",
+   "version": "1.6.2",
+   "name": "More Culling",
+   "description": "Processes main resources.",
+   "authors": [
+    "FX - PR0CESS, 1Foxy2"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/moreculling",
+    "sources": "https://github.com/fxmorin/moreculling",
+    "issues": "https://github.com/fxmorin/moreculling/issues"
+   },
+   "icon": "assets/moreculling/MoreCulling.png",
+   "license": "GPL-3.0-only",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "ca.fxco.moreculling.MoreCullingFabric"
+    ],
+    "modmenu": [
+     "ca.fxco.moreculling.config.ModMenuCompat"
+    ],
+    "sodium:config_api_user": [
+     "ca.fxco.moreculling.config.sodium.MoreCullingSodiumConfigBuilder"
+    ]
+   },
+   "mixins": [
+    "moreculling.mixins.json",
+    "moreculling.fabric.mixins.json"
+   ],
+   "accessWidener": "moreculling.accesswidener",
+   "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21",
+    "java": ">=21",
+    "cloth-config": ">=16.0.0"
+   },
+   "suggests": {
+    "sodium": ">=0.6.7"
+   },
+   "breaks": {
+    "sodium": "<=0.6.6"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://discord.gg/SGFDrvA"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/conditional-mixin-fabric-0.6.3.jar"
+    },
+    {
+     "file": "META-INF/jars/mixinsquared-fabric-0.2.0.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

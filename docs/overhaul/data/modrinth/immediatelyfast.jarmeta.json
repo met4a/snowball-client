@@ -1,0 +1,119 @@
+{
+ "26.2": {
+  "versionId": "PzdmDwx6",
+  "fileName": "ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+  "sha1": "6b38eaad1e168843c278ced01b9b12ba60509dec",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "immediatelyfast",
+   "version": "1.16.6+26.2",
+   "name": "ImmediatelyFast",
+   "description": "Speed up and optimize immediate mode rendering in Minecraft",
+   "authors": [
+    {
+     "name": "RK_01",
+     "contact": {
+      "homepage": "https://github.com/RaphiMC"
+     }
+    }
+   ],
+   "contact": {
+    "homepage": "https://github.com/RaphiMC/ImmediatelyFast",
+    "sources": "https://github.com/RaphiMC/ImmediatelyFast",
+    "issues": "https://github.com/RaphiMC/ImmediatelyFast/issues"
+   },
+   "license": "LGPL-3.0-or-later",
+   "icon": "assets/immediatelyfast/icon.png",
+   "environment": "client",
+   "mixins": [
+    "immediatelyfast-common.mixins.json",
+    "immediatelyfast-fabric.mixins.json"
+   ],
+   "accessWidener": "immediatelyfast.classtweaker",
+   "depends": {
+    "java": ">=25",
+    "minecraft": "26.2.x",
+    "fabricloader": ">=0.19.0"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://raphimc.net/discord",
+      "modmenu.donate": "https://raphimc.net/donate",
+      "modmenu.kofi": "https://ko-fi.com/rk_01",
+      "modmenu.github_releases": "https://github.com/RaphiMC/ImmediatelyFast/releases",
+      "modmenu.modrinth": "https://modrinth.com/mod/immediatelyfast",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast"
+     }
+    }
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_ImmediatelyFast"
+  ],
+  "licenceHeads": {
+   "LICENSE_ImmediatelyFast": "                   GNU LESSER GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n"
+  }
+ },
+ "1.21.11": {
+  "versionId": "H6kGSQ5g",
+  "fileName": "ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
+  "sha1": "f8b73455a14b575fb6627076a4a422140844895e",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "immediatelyfast",
+   "version": "1.14.4+1.21.11",
+   "name": "ImmediatelyFast",
+   "description": "Speed up and optimize immediate mode rendering in Minecraft",
+   "authors": [
+    {
+     "name": "RK_01",
+     "contact": {
+      "homepage": "https://github.com/RaphiMC"
+     }
+    }
+   ],
+   "contact": {
+    "homepage": "https://github.com/RaphiMC/ImmediatelyFast",
+    "sources": "https://github.com/RaphiMC/ImmediatelyFast",
+    "issues": "https://github.com/RaphiMC/ImmediatelyFast/issues"
+   },
+   "license": "LGPL-3.0-or-later",
+   "icon": "assets/immediatelyfast/icon.png",
+   "environment": "client",
+   "mixins": [
+    "immediatelyfast-common.mixins.json",
+    "immediatelyfast-fabric.mixins.json"
+   ],
+   "accessWidener": "immediatelyfast.classtweaker",
+   "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.0"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.discord": "https://raphimc.net/discord",
+      "modmenu.donate": "https://raphimc.net/donate",
+      "modmenu.kofi": "https://ko-fi.com/rk_01",
+      "modmenu.github_releases": "https://github.com/RaphiMC/ImmediatelyFast/releases",
+      "modmenu.modrinth": "https://modrinth.com/mod/immediatelyfast",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast"
+     }
+    }
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/Reflect-1.6.2.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE_ImmediatelyFast"
+  ],
+  "licenceHeads": {
+   "LICENSE_ImmediatelyFast": "                   GNU LESSER GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n"
+  }
+ }
+}

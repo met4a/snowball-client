@@ -1,0 +1,227 @@
+{
+ "26.2": {
+  "versionId": "Sv2umZQf",
+  "fileName": "dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar",
+  "sha1": "9da23813071eb74d1a15519d8ce5a9d1e0421005",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "dynamic_fps",
+   "version": "3.11.11",
+   "name": "Dynamic FPS",
+   "description": "Reduce resource usage while Minecraft is in the background or idle.",
+   "authors": [
+    "juliand665",
+    "LostLuma"
+   ],
+   "contributors": [
+    "AC19970",
+    "Alexander317",
+    "AlphaKR93",
+    "Altegar",
+    "altrisi",
+    "atroniax",
+    "BurrConnie",
+    "DecafDawren",
+    "DenaryDev",
+    "dima-dencep",
+    "egeesin",
+    "Energobro",
+    "EuropaYou",
+    "Felix14-v2",
+    "FITFC",
+    "godkyo98",
+    "GuNanOvO",
+    "Hubry",
+    "ImVietnam",
+    "ishi-sama",
+    "kau19an",
+    "kyrtion",
+    "Lucanoria",
+    "LotuxPunk",
+    "Madis0",
+    "mpustovoi",
+    "N4TH4NOT",
+    "notlin4",
+    "parly",
+    "pilahito",
+    "Pixaurora",
+    "Q2297045667",
+    "raspberrygitq",
+    "Rhbarber",
+    "RinixGG",
+    "Samekichi",
+    "Setadokalo",
+    "Shihyeon",
+    "Siphalor",
+    "sisby-folk",
+    "StarmanMine142",
+    "stijnvdkolk",
+    "Taarek",
+    "TheBossMagnus",
+    "TheLegendofSaram",
+    "triphora",
+    "wicivo",
+    "XfedeX",
+    "yichifauzi"
+   ],
+   "contact": {
+    "homepage": "https://dapprgames.com/mods",
+    "issues": "https://github.com/juliand665/Dynamic-FPS/issues",
+    "sources": "https://github.com/juliand665/Dynamic-FPS"
+   },
+   "license": "MIT",
+   "icon": "assets/dynamic_fps/textures/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "net.lostluma.dynamic_fps.impl.fabric.compat.FREX"
+    ],
+    "modmenu": [
+     "net.lostluma.dynamic_fps.impl.fabric.compat.ModMenu"
+    ]
+   },
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.2.0-",
+    "fabric-resource-loader-v0": "*",
+    "fabric-lifecycle-events-v1": "*"
+   },
+   "conflicts": {
+    "optifabric": "*",
+    "smoothmenu": "*"
+   },
+   "recommends": {
+    "modmenu": "*",
+    "cloth-config": "*"
+   },
+   "mixins": [
+    "dynamic_fps.fabric.mixins.json"
+   ],
+   "jars": [
+    {
+     "file": "META-INF/jars/battery-2.1.0.jar"
+    },
+    {
+     "file": "META-INF/jars/dynamic-fps-3.11.11+minecraft-26.2.0-common.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "Fab7e5Th",
+  "fileName": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
+  "sha1": "2e5ab45e69b43812491cfa34f8f7a4ce7623c233",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "dynamic_fps",
+   "version": "3.11.6",
+   "name": "Dynamic FPS",
+   "description": "Reduce resource usage while Minecraft is in the background or idle.",
+   "authors": [
+    "juliand665",
+    "LostLuma"
+   ],
+   "contributors": [
+    "AC19970",
+    "Alexander317",
+    "AlphaKR93",
+    "Altegar",
+    "altrisi",
+    "atroniax",
+    "BurrConnie",
+    "DecafDawren",
+    "DenaryDev",
+    "dima-dencep",
+    "egeesin",
+    "Energobro",
+    "EuropaYou",
+    "Felix14-v2",
+    "FITFC",
+    "godkyo98",
+    "GuNanOvO",
+    "Hubry",
+    "ImVietnam",
+    "ishi-sama",
+    "kau19an",
+    "kyrtion",
+    "Lucanoria",
+    "LotuxPunk",
+    "Madis0",
+    "mpustovoi",
+    "N4TH4NOT",
+    "notlin4",
+    "parly",
+    "pilahito",
+    "Pixaurora",
+    "Q2297045667",
+    "raspberrygitq",
+    "Rhbarber",
+    "RinixGG",
+    "Samekichi",
+    "Setadokalo",
+    "Shihyeon",
+    "Siphalor",
+    "sisby-folk",
+    "StarmanMine142",
+    "stijnvdkolk",
+    "Taarek",
+    "TheBossMagnus",
+    "TheLegendofSaram",
+    "triphora",
+    "wicivo",
+    "XfedeX",
+    "yichifauzi"
+   ],
+   "contact": {
+    "homepage": "https://dapprgames.com/mods",
+    "issues": "https://github.com/juliand665/Dynamic-FPS/issues",
+    "sources": "https://github.com/juliand665/Dynamic-FPS"
+   },
+   "license": "MIT",
+   "icon": "assets/dynamic_fps/textures/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "net.lostluma.dynamic_fps.impl.textile.compat.FREX"
+    ],
+    "modmenu": [
+     "net.lostluma.dynamic_fps.impl.textile.compat.ModMenu"
+    ]
+   },
+   "depends": {
+    "fabricloader": ">=0.15.10",
+    "minecraft": ">=1.21.9-beta.1",
+    "mixinextras": ">=0.3.2",
+    "fabric-resource-loader-v0": "*",
+    "fabric-lifecycle-events-v1": "*"
+   },
+   "conflicts": {
+    "optifabric": "*",
+    "smoothmenu": "*"
+   },
+   "recommends": {
+    "modmenu": "*",
+    "cloth-config": "*"
+   },
+   "mixins": [
+    "dynamic_fps.mixins.json",
+    "dynamic_fps-common.mixins.json",
+    "dynamic_fps-textile.mixins.json"
+   ],
+   "accessWidener": "dynamic_fps.accesswidener",
+   "jars": [
+    {
+     "file": "META-INF/jars/battery-2.0.0.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "assets/dynamic_fps/textures/battery/license.txt"
+  ],
+  "licenceHeads": {
+   "assets/dynamic_fps/textures/battery/license.txt": "Copyright (c) Lilly Rose Berner - All Rights Reserved\n"
+  }
+ }
+}

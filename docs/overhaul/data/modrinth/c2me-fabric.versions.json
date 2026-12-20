@@ -1,0 +1,2452 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "LUiKaxGQ",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.73 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.73+26.2",
+  "changelog_url": null,
+  "date_published": "2026-11-26T14:44:22.022929Z",
+  "downloads": 82446,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "xuJ5iUyR",
+    "hashes": {
+     "sha1": "7cbdace5483f186ed832a90cd6029f7b19497346",
+     "sha512": "69b3b5cc0cc451f968e6c7cf157a4cdd29a0f79b54d1a706368b709ff949e359691979958d3e98ea26eb431a0473ca94bec0a869e203bdcdbcda475d90759d37"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/LUiKaxGQ/c2me-fabric-mc26.2-0.4.2-alpha.0.73.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.73.jar",
+    "primary": true,
+    "size": 4107184,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "qwS7dYKj",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.71 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.71+26.2",
+  "changelog_url": null,
+  "date_published": "2026-11-19T12:40:43.393504Z",
+  "downloads": 28354,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "CSWcjukU",
+    "hashes": {
+     "sha1": "e107e87c92c3a099aa5f6d46f111ab2a0a90f0d2",
+     "sha512": "a45125e3eed782aebde7e2d434bd8a5821ac053f5eec3c6f16f75bd7b2fe9f4a4e0e87ee7b403192cba4481a56cc9458e10c682f9013c47eac6bcd3c648fd90e"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/qwS7dYKj/c2me-fabric-mc26.2-0.4.2-alpha.0.71.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.71.jar",
+    "primary": true,
+    "size": 4104762,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "uR0wg5ss",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.67 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.67+26.2",
+  "changelog_url": null,
+  "date_published": "2026-11-12T01:07:55.441078Z",
+  "downloads": 28127,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "7N0bv1rM",
+    "hashes": {
+     "sha512": "8f155b2cf1e72b76fd18aeaf9e8b5dd27c64b0552df359ba580863144ec2f7e457144837d4a8d713175f26ca8a79af7729aa4ad9b3eabc96075524d54872c81c",
+     "sha1": "9dbb031f1bbfc1c48cbd2e4a06af3c08b19bf810"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/uR0wg5ss/c2me-fabric-mc26.2-0.4.2-alpha.0.67.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.67.jar",
+    "primary": true,
+    "size": 3826212,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "HmE6J1Ax",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.66 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.66+26.2",
+  "changelog_url": null,
+  "date_published": "2026-11-08T05:12:57.841697Z",
+  "downloads": 21926,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "hTI2ocRW",
+    "hashes": {
+     "sha1": "5dca41fc3b0f63becc511470595837fbd165e7b4",
+     "sha512": "124a27cb5e6c1b7a5c1a93a9b3c01aced4b235f4d59ff3c8a8a8d5005d424ec6f6626b08d0a7dd8dbed4a1a7d52b2cd5b870a2f3c21fb1d819719f393d0e9921"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/HmE6J1Ax/c2me-fabric-mc26.2-0.4.2-alpha.0.66.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.66.jar",
+    "primary": true,
+    "size": 3826212,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "2cvOSZ4X",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.65 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.65+26.2",
+  "changelog_url": null,
+  "date_published": "2026-11-07T13:53:34.332531Z",
+  "downloads": 4613,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "KWMxH4ah",
+    "hashes": {
+     "sha512": "15a640231257ab5536083e87bf08157f128daaaf0c5763ad729cd0f0e65654369260a92c8a474d394c07efb68611aa2ec8fa7f1de7105e834b346ce5ff74f2ff",
+     "sha1": "1b712c13b4902888c483312fdbac931ed37220b0"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/2cvOSZ4X/c2me-fabric-mc26.2-0.4.2-alpha.0.65.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.65.jar",
+    "primary": true,
+    "size": 3826209,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "4wjXxrDQ",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.60 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.60+26.2",
+  "changelog_url": null,
+  "date_published": "2026-10-12T15:56:44.062382Z",
+  "downloads": 123946,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "CUEVSp9M",
+    "hashes": {
+     "sha1": "388b8794f1ca5e9055434256920c73f62ded52e7",
+     "sha512": "079ac7da5de422418a599e0fef1963b3094aa010b057582bc25233fa65bd62a5bea8659c7905eabbd4f6943914d56106c5c6ebe011b022a84583a061a99cc2d4"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/4wjXxrDQ/c2me-fabric-mc26.2-0.4.2-alpha.0.60.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.60.jar",
+    "primary": true,
+    "size": 3843816,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "j1RWyU0M",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.28 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.28+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-10-11T14:27:38.542413Z",
+  "downloads": 384870,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "KJYQGyS4",
+    "hashes": {
+     "sha512": "035f1722ea7b23e8a78d28f159d57cae89222f64e611230f452095f4f9d023ebdacd0fb89f03ebd04581642f134ed284e4d82f376706e8835711771bb27f9e3e",
+     "sha1": "5af7f84ab3a5024907b353585b4009737d9858e5"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/j1RWyU0M/c2me-fabric-mc1.21.11-0.4.0-alpha.0.28.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.28.jar",
+    "primary": true,
+    "size": 3838673,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "JRbWYiJa",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.56 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.56+26.2",
+  "changelog_url": null,
+  "date_published": "2026-10-03T13:51:11.569757Z",
+  "downloads": 64463,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "tNEXJQle",
+    "hashes": {
+     "sha1": "bc9ea02dbe14f87ff915c0b24f04698cbb18c165",
+     "sha512": "8d4c8ff211928ac1a9a7ce1d6dcad514791a6071827197f81343a7c2640bf1a5c6d34868ef044ed2b7eba07a68fd998fa46dd281047de3dc2f653b4233883b4c"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/JRbWYiJa/c2me-fabric-mc26.2-0.4.2-alpha.0.56.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.56.jar",
+    "primary": true,
+    "size": 3842648,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "w7zCdcKO",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.55 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.55+26.2",
+  "changelog_url": null,
+  "date_published": "2026-09-30T16:50:06.593244Z",
+  "downloads": 33778,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "DNqFClXz",
+    "hashes": {
+     "sha1": "03c10b5ec3440c1dc0231c8f63adda9056259f47",
+     "sha512": "a89a9e90436cad4136594757067aa855781f4874388142dafa60d9ab1fd095548923b3f7d77560405ef288146f105917f14008741e5e82ab63fb82565f826741"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/w7zCdcKO/c2me-fabric-mc26.2-0.4.2-alpha.0.55.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.55.jar",
+    "primary": true,
+    "size": 3842546,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "DIsK28i3",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.27 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.27+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-09-16T11:49:47.053969Z",
+  "downloads": 151504,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "1QA78u8j",
+    "hashes": {
+     "sha512": "83715b94d5a3d6fb710c3718d00f38a8c750a0165e331593e8000203bfa9aec103fe820d545a1dd504898c4c9f9ddd22e0c62db0eb5a4f21d862b660f0ead31c",
+     "sha1": "f959da2eefe1f7741c0713d22919a42da5b9a2e4"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/DIsK28i3/c2me-fabric-mc1.21.11-0.4.0-alpha.0.27.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.27.jar",
+    "primary": true,
+    "size": 3838561,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "LmKTn6Yc",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.52 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.52+26.2",
+  "changelog_url": null,
+  "date_published": "2026-09-12T17:36:27.670078Z",
+  "downloads": 252901,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "frFh4p6f",
+    "hashes": {
+     "sha1": "994dcf809cbbf075a33b3f28c71331c845b415a2",
+     "sha512": "76a7c52ea9b22295c15d02be7f1ca4b68fc67368465f1bd3cffb47cd36bf3bf6b9dd925bca02ccb2c7cb2c26df1235538d98ddbac43f85985c39fd183c9f3468"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/LmKTn6Yc/c2me-fabric-mc26.2-0.4.2-alpha.0.52.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.52.jar",
+    "primary": true,
+    "size": 3842500,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "879vA5z6",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.26 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.26+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-08-14T11:32:48.202161Z",
+  "downloads": 255942,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "sS0iTU2H",
+    "hashes": {
+     "sha1": "df65af922d70332b5dc647932bb2ebd4280260e9",
+     "sha512": "bdb6ce049ae7c779f9afdd80b21d266deece2ef76a2af8033f5554d2a50e3734a9d044433c0c96f0cb27ee70a1881b97ebed78673ee21c3aabfdcad5828253e5"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/879vA5z6/c2me-fabric-mc1.21.11-0.4.0-alpha.0.26.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.26.jar",
+    "primary": true,
+    "size": 3829586,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "7bPy44k8",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.25 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.25+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-08-14T11:16:44.991125Z",
+  "downloads": 3188,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "tDq7nwqT",
+    "hashes": {
+     "sha1": "9691342b323f313d527e871eb19c71935d79f11c",
+     "sha512": "d530034df4d64c0750ab530f06071010ec800d58cd8b0ba2d5f2d4ffdab8ed573f6fedcddd29f0e320dd683a8a2fbf3feacd2a8e86259563069ad0b470461def"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/7bPy44k8/c2me-fabric-mc1.21.11-0.4.0-alpha.0.25.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.25.jar",
+    "primary": true,
+    "size": 3829594,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "jSMMstCy",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.43 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.43+26.2",
+  "changelog_url": null,
+  "date_published": "2026-08-14T11:00:21.741627Z",
+  "downloads": 529612,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "AX9YPcjq",
+    "hashes": {
+     "sha1": "adc075c03227d8ba9d25756286b6e16fb11d96d3",
+     "sha512": "c9c9c9babe4d94e06abf72c92e453aaa39c82634a7ae646d1041f673e12eff3d99e77e205a686ea53d0a5ae143e9e1e6ed595b3ccfcaeafe64cbfb6327e2f375"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/jSMMstCy/c2me-fabric-mc26.2-0.4.2-alpha.0.43.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.43.jar",
+    "primary": true,
+    "size": 3833382,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "yvc7Nw6M",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.24 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.24+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-08-13T08:58:29.008809Z",
+  "downloads": 26983,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "yEVM5WYz",
+    "hashes": {
+     "sha1": "d0cf1a26b091dc0cecbd84bdc958e09c61037d19",
+     "sha512": "1473a2f1e7d99b5cd1f7558e401565f7c45b71a033985fd3ed93a5c55b3602c9262b0855df64babd22cb544c2f5eff472e72f7708a325a3857a996db5efecb2e"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/yvc7Nw6M/c2me-fabric-mc1.21.11-0.4.0-alpha.0.24.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.24.jar",
+    "primary": true,
+    "size": 3830356,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "sOfMfJPD",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.41 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.41+26.2",
+  "changelog_url": null,
+  "date_published": "2026-08-12T14:20:03.396148Z",
+  "downloads": 25834,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "iCePllQn",
+    "hashes": {
+     "sha1": "68a848db15d3b8d730a40badc8f637fa38c838e4",
+     "sha512": "649a7e866bbfed2099c12228c49afb76a850c0f087ba6640c7e73cc224aab921a92aafd0797f29119ac52632c412991924d7eacb964a8c0b864ff363f0579801"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/sOfMfJPD/c2me-fabric-mc26.2-0.4.2-alpha.0.41.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.41.jar",
+    "primary": true,
+    "size": 3834019,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "NuRHGP5e",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.40 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.40+26.2",
+  "changelog_url": null,
+  "date_published": "2026-08-10T16:06:12.994077Z",
+  "downloads": 43256,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bTFDoJ9e",
+    "hashes": {
+     "sha1": "1bfdd56e93cfe18cc2863f02dfc47a050dd2bd04",
+     "sha512": "3d021dfd79941271aa782cea4f32a18f7d5d9b918b1f318b4cf1b0173a173fa5a249b324d282715866a4f82fcaacbd75295e7071d5cc64b2f671dd17399f84ad"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/NuRHGP5e/c2me-fabric-mc26.2-0.4.2-alpha.0.40.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.40.jar",
+    "primary": true,
+    "size": 3802377,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "HBLtzvqv",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.35 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.35+26.2",
+  "changelog_url": null,
+  "date_published": "2026-08-02T15:54:19.767359Z",
+  "downloads": 180869,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "rb6fw7pp",
+    "hashes": {
+     "sha512": "078618f4e45367ae416000a5930e3a13dced5e71eb82102e614c0e8e03d1b84d8d8efcbebc7d5e88d5a4a71ad6d64b1fd5ef3a1171a56001566b33afbad9a504",
+     "sha1": "925adccbe5fe6c5496410fdb007e2c6ca2b20511"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/HBLtzvqv/c2me-fabric-mc26.2-0.4.2-alpha.0.35.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.35.jar",
+    "primary": true,
+    "size": 3790215,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "W8Gj5vpQ",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.34 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.34+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-30T16:13:02.001563Z",
+  "downloads": 45594,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mK8ajQwH",
+    "hashes": {
+     "sha1": "cba32638de6213aaf993867ab3a68a82547dcb3e",
+     "sha512": "c1c087075a1e4c37d17972bebe6fa246f82d1ef481119bbda1a8442c4d7c866eac57e032d057b00a025a1bdc67cf5ad51d4b260fcde97c5d8a02cb5a821ad43f"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/W8Gj5vpQ/c2me-fabric-mc26.2-0.4.2-alpha.0.34.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.34.jar",
+    "primary": true,
+    "size": 3789612,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "sdcwKuxX",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.29 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.29+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-27T16:21:03.949493Z",
+  "downloads": 102910,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "SskAwpSc",
+    "hashes": {
+     "sha1": "79408044584b07f091e610ce475e3f03e6214e39",
+     "sha512": "2903068912bc79ee89660257bba58129d75a500e3e9364a8210d426a8f38f0f8f5e2fc70a252b595207616e01d108e8df420a8d3e7fe583fd467036af57bc504"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/sdcwKuxX/c2me-fabric-mc26.2-0.4.2-alpha.0.29.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.29.jar",
+    "primary": true,
+    "size": 3788593,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "AtMwOFAC",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.28 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.28+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-24T16:35:51.244929Z",
+  "downloads": 61576,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wHO60ozc",
+    "hashes": {
+     "sha1": "f1b61738b7c75c2a785016bb3d1d7e789ed6c028",
+     "sha512": "15b86de3a17986386a5ce54502932645071c32f1f6bd8375e0ff4cf8e6eaba102ff14d518ae22f087a05761a0599c8e9f609be04dfd46f2b4d91f3cc2290879a"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/AtMwOFAC/c2me-fabric-mc26.2-0.4.2-alpha.0.28.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.28.jar",
+    "primary": true,
+    "size": 3788563,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "dO0K58An",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.23 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.23+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-21T15:29:29.844544Z",
+  "downloads": 206415,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "MRxKdE4a",
+    "hashes": {
+     "sha1": "5520fda9269e20a2961ddda93c781e65314f6458",
+     "sha512": "85b0749e46b872620bf81a46f51d611512d648f25d0c5fd62e4c25f64dcb6bdd2fd0f10afa73defefdad5c7d0194adb8e2a83b8b0eccad10f36ebb9ea5b3a6a8"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/dO0K58An/c2me-fabric-mc1.21.11-0.4.0-alpha.0.23.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.23.jar",
+    "primary": true,
+    "size": 3785130,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "3KTCdSd3",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.27 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.27+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-21T13:00:18.963672Z",
+  "downloads": 55629,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "JD2EstZI",
+    "hashes": {
+     "sha1": "c604402d7c27a0666e5640bdeee070c432327e40",
+     "sha512": "423cff976ed0d1ec33d802dd314053dce6a77bc911503e1de444b7cb691988a7587174e23c036b07fbb1c81c3f81ed70ccceb81a89eed212a0c82474e2c682ed"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/3KTCdSd3/c2me-fabric-mc26.2-0.4.2-alpha.0.27.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.27.jar",
+    "primary": true,
+    "size": 3788613,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "Pk9KKjAm",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.23 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.23+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-20T13:40:11.677415Z",
+  "downloads": 33320,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "yV8FuErC",
+    "hashes": {
+     "sha1": "1e7211f2be1cbb89b18a788124f284df5b954a8a",
+     "sha512": "88ce275d5b2bc5aff451d199184b8d1a693aaf0a6ac4e6202d0b12d6d92e99e476892ee2bbec09f629119fa36aa7d888214d8a13e6ee12d2016661e7c7a379d2"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/Pk9KKjAm/c2me-fabric-mc26.2-0.4.2-alpha.0.23.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.23.jar",
+    "primary": true,
+    "size": 3786855,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "kOHKkdCS",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.20 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.20+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-17T16:32:27.597748Z",
+  "downloads": 59616,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "1WWxWp7r",
+    "hashes": {
+     "sha1": "ef5fed173ae8c92d952e9fb8c10dbeb429521385",
+     "sha512": "4cc2958249bc3e21e6323773eedb2bad267fa14f69aa16682bf2f671efb25afe5695b08c9be567e67c453417678edda368a0cd134173de60688f694099f0a1dc"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/kOHKkdCS/c2me-fabric-mc26.2-0.4.2-alpha.0.20.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.20.jar",
+    "primary": true,
+    "size": 3782853,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "XsZUV0IT",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.21 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.21+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-15T08:36:46.365027Z",
+  "downloads": 135184,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "FV82BBmQ",
+    "hashes": {
+     "sha1": "03421f14a047c865ab596387d0ca077ba4f5854d",
+     "sha512": "5a4c87893d84773a120f44583c3819d0a52d27d60a74bc674d2f7dff295f4b8d148e6a725d8051c6f46b5d6a5389f52adf24ac786ad2dde9c3b391b8133df1b6"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/XsZUV0IT/c2me-fabric-mc1.21.11-0.4.0-alpha.0.21.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.21.jar",
+    "primary": true,
+    "size": 3779450,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "ZrrJuWws",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.18 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.18+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-15T08:32:06.366483Z",
+  "downloads": 36178,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "52NZv4YP",
+    "hashes": {
+     "sha1": "00c11ea0c0c4197e2beac0078463be9fb1a52d00",
+     "sha512": "9b72b44150c08dea90a4a1eb8bc8ff8a7859a272bee185dfeae5fefd69ac2bb0b639b21bcf85ffa5625eb42f759f74440e861cc709a7d50fb3588267559356e8"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/ZrrJuWws/c2me-fabric-mc26.2-0.4.2-alpha.0.18.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.18.jar",
+    "primary": true,
+    "size": 3781962,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "wMTt02ay",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.20 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.20+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-14T17:58:31.156642Z",
+  "downloads": 7051,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "tgIjoHAz",
+    "hashes": {
+     "sha1": "12863798942c815f2a385281c2a9c7c3335c9a8a",
+     "sha512": "fa831b4d7f0d10d77d38cb79a432fbf8a5a00b41d77a29c18980d572d719839bacbb7ee17bb12f1f5fbe03c1e4aa7aabb8260cc9e8f1efa042e453f4adf8bdcb"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/wMTt02ay/c2me-fabric-mc1.21.11-0.4.0-alpha.0.20.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.20.jar",
+    "primary": true,
+    "size": 3779486,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "rm1Rgryk",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.17 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.17+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-14T17:46:02.006155Z",
+  "downloads": 14036,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "xHQ9g2Tt",
+    "hashes": {
+     "sha1": "bac78531c641245c30377f044ec70e7d8c3b31cf",
+     "sha512": "be62e2550d1b5e987fd6cb7914432ef6b7e0ea43872ae5e17c9c3116e40604795e6facb600b5d2b19d897537e38a1998aaf25aec8dc1f2c3149b119c902b31f9"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/rm1Rgryk/c2me-fabric-mc26.2-0.4.2-alpha.0.17.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.17.jar",
+    "primary": true,
+    "size": 3781950,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "lw436cAi",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.15 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.15+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-14T16:02:06.066255Z",
+  "downloads": 1129,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "lNbY43qE",
+    "hashes": {
+     "sha1": "f2629f1d49508d82bd055c68890460b9573de6d7",
+     "sha512": "4597beeb15d84a26782a92539446eab6fa2a01a133422178a335685c2afb8671a13089b0798d301e840347dde2a52b37ec1f4e54db4437527bd2c7346d277079"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/lw436cAi/c2me-fabric-mc26.2-0.4.2-alpha.0.15.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.15.jar",
+    "primary": true,
+    "size": 3781945,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "gO4NvmUk",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.14 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.14+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-14T08:43:49.103942Z",
+  "downloads": 8290,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "X8SjsTzS",
+    "hashes": {
+     "sha512": "2576e73621e26a11be886f904c65e2d635f992398e6fe2f112471d12a843fdf69cc8d5305aa3af3f7e7cd1f69e79e2e0dd0343fdf73db98c32ce1478429be089",
+     "sha1": "853c5f46e36a2db2b1f2235e506440f701142094"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/gO4NvmUk/c2me-fabric-mc26.2-0.4.2-alpha.0.14.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.14.jar",
+    "primary": true,
+    "size": 3781951,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "XQMx5J57",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.13 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.13+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-10T09:22:14.661219Z",
+  "downloads": 77957,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "6e1JBicp",
+    "hashes": {
+     "sha512": "052c79f8da23a4215a812e3c3fb592b3992d519e1c5daedd193d66742823855dac65365de31408c18b750bb58990f2650e4402a3abc32cf0e30aab7125adb15b",
+     "sha1": "f531fb2c8774fd30c9fbeedc2d4a60bf9f59995f"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/XQMx5J57/c2me-fabric-mc26.2-0.4.2-alpha.0.13.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.13.jar",
+    "primary": true,
+    "size": 3779880,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "OOPL1nCG",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.19 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.19+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-06T05:32:16.459306Z",
+  "downloads": 106426,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mA8oHnFs",
+    "hashes": {
+     "sha1": "9e87a1d9066f8b4c6eee20e6556834e20c7cc1e8",
+     "sha512": "6d0381025da64ce608e3a64b65bd06fa597e1e275d07aac4821e5352b2e1fe3dacb90da2b29bf2122fe4dfdcf363338da053b7074e60bd261f0f9aff6c892e07"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/OOPL1nCG/c2me-fabric-mc1.21.11-0.4.0-alpha.0.19.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.19.jar",
+    "primary": true,
+    "size": 3777364,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "sBKVreDD",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.12 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.12+26.2",
+  "changelog_url": null,
+  "date_published": "2026-07-06T05:31:10.438620Z",
+  "downloads": 66791,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "57mD881d",
+    "hashes": {
+     "sha1": "23788e72a01ee02cc666a2272952aa02214c7680",
+     "sha512": "757eb369c94ca63b3297f30e2e561aff9c9b02aaaf9891fded7e60b97b6e981def556f226b0b272026f7ff90c550989efea21555d10d0fff7ac4de27a2fb66a5"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/sBKVreDD/c2me-fabric-mc26.2-0.4.2-alpha.0.12.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.12.jar",
+    "primary": true,
+    "size": 3779868,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "MfQIu1Y0",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.18 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.18+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-07-02T07:27:13.520710Z",
+  "downloads": 55370,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "kHPYopGi",
+    "hashes": {
+     "sha1": "49a38e68e034271b0e0b1514b99be91e1e743485",
+     "sha512": "9d57eb7b85a314360bca72fa08f4da5b2c942e9205591c25dbf3103173f5053a2e7a427ce899305d98afba3d45e500911566effbe2da353c5b77bff308da979b"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/MfQIu1Y0/c2me-fabric-mc1.21.11-0.4.0-alpha.0.18.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.18.jar",
+    "primary": true,
+    "size": 3776809,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "RMYh4wOW",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.17 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.17+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-06-30T17:42:20.486437Z",
+  "downloads": 20824,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "L2UOsom0",
+    "hashes": {
+     "sha1": "c89260c6ff31ff1af3c1a681570ee024cc9556a2",
+     "sha512": "a02ed6aabd9bc41f71e7f0fbb3ce6c6a6735a6da7ff38c601af877d246989f3d02d33a993fc77d70ff52251a2a9c36f0cbfa0f0ff27dba960d784a0b33dbb0d6"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/RMYh4wOW/c2me-fabric-mc1.21.11-0.4.0-alpha.0.17.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.17.jar",
+    "primary": true,
+    "size": 3776806,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "nvOkOiyi",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.9 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.9+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-27T08:13:13.064994Z",
+  "downloads": 253396,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "cbh2sPru",
+    "hashes": {
+     "sha512": "31e6ff1f07872e9cdd4532919610df4b53fa2900f41b45df73ebc7ede8fff9379ee9ae3f57d63dba7303d176676d59ac588bbc2adedd317af79fa6a01ad84490",
+     "sha1": "75826b4c158de2465829817c2d0b43389bf506d9"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/nvOkOiyi/c2me-fabric-mc26.2-0.4.2-alpha.0.9.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.9.jar",
+    "primary": true,
+    "size": 3779147,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "XFuLpTDt",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.8 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.8+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-24T16:01:28.105308Z",
+  "downloads": 86314,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "7cwy0x2N",
+    "hashes": {
+     "sha1": "a7d98b3e92fadb75bc28b73e2bff86b736a5de69",
+     "sha512": "791408b01f476f59cd5e32d760707893e786c5f2dc71afe727f9fa2cdf71e9a4f18b04fcbdac42cccb42c2f70b932ee0fcfdeef40c98bab4ebaa3d183fd63688"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/XFuLpTDt/c2me-fabric-mc26.2-0.4.2-alpha.0.8.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.8.jar",
+    "primary": true,
+    "size": 3778906,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "ZSGmg1qu",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.16 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.16+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-06-24T09:57:52.325159Z",
+  "downloads": 79565,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Kac9grKz",
+    "hashes": {
+     "sha1": "8e67db99364c951aeafc5e1513bb72c130e458e2",
+     "sha512": "d8b3f22e4d0f84b7ceaff7b09dd14d51717d9aa10a4240771cc14d0674564206177f571c85c368b0aab6fe4ab3895bc10c045e6ba1e6e1a6aca1b0f99d8abd95"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/ZSGmg1qu/c2me-fabric-mc1.21.11-0.4.0-alpha.0.16.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.16.jar",
+    "primary": true,
+    "size": 3773631,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "Xiybguwo",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.6 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.6+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-24T09:48:18.830299Z",
+  "downloads": 7235,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "qe0PwH5d",
+    "hashes": {
+     "sha1": "c7c5e62f9d1601eb7d7022f82c6310c707287e42",
+     "sha512": "94871f0857b28a3cabeb0373324e9242b355436420a42c3395fc7a5e9c58a1d2943ed234a108bd2234e10fa74c3d5cec144731de90fcdad3defeb1f059d62d5d"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/Xiybguwo/c2me-fabric-mc26.2-0.4.2-alpha.0.6.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.6.jar",
+    "primary": true,
+    "size": 3775614,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "XeUg4gqD",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.5 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.5+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-24T09:37:50.623036Z",
+  "downloads": 127,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "VKCfhxmm",
+    "hashes": {
+     "sha1": "3ac1350d8b0e2288e9be40ee1f6619e746edb4f0",
+     "sha512": "ed0c8515a569cb1104e830f157aeeab1c3e3164090157506b9c1cc026c5592cf9799b8c4f251b117a8b1daef38f9f94cb8cd79af4c55d728143b2abb31c61b56"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/XeUg4gqD/c2me-fabric-mc26.2-0.4.2-alpha.0.5.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.5.jar",
+    "primary": true,
+    "size": 3775619,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "OuAWvJKh",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.15 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.15+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-06-23T18:04:52.844462Z",
+  "downloads": 7702,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "XOuGiroA",
+    "hashes": {
+     "sha1": "b11a71f9c70785cff070f191444c8bbf6180cb00",
+     "sha512": "940a396b3dc4916fface47466d7231634a7fd26761fc94ce3dc56a1687dea029f931d9f52e524ae23a3d71308ed46324f574347d080f27c36a26a54d34d25874"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/OuAWvJKh/c2me-fabric-mc1.21.11-0.4.0-alpha.0.15.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.15.jar",
+    "primary": true,
+    "size": 3773641,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "mvEDAhN1",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.2-alpha.0.1 devbuild for 26.2",
+  "version_number": "0.4.2-alpha.0.1+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-23T08:24:09.113570Z",
+  "downloads": 60910,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "SV01Kx5I",
+    "hashes": {
+     "sha1": "9dd510fca08d3988e55a41dff10c9a66edc6842f",
+     "sha512": "0379b8ef14111545a77da74a05b685ed9d2ead9266d137d7883201e754176792626e729c4c35836143df3008ba7d5eb3b9586b01ca7595ef9fe5737d7a406c44"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/mvEDAhN1/c2me-fabric-mc26.2-0.4.2-alpha.0.1.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.1.jar",
+    "primary": true,
+    "size": 3775611,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "hfq4dPFH",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-beta.1.0 for 26.2",
+  "version_number": "0.4.1-beta.1.0+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-21T16:02:35.268704Z",
+  "downloads": 450549,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "abvogpJb",
+    "hashes": {
+     "sha1": "284370db4ccf66653de0d250f4b990f4ed41fe1f",
+     "sha512": "21076491de36c5d680cafa494116b98a134a3d7e3cbcb77a59942bab0ceacf6c9386a80b1e4d870e501aafab27b89c0b5d7a09f1392a4d4ab43a87f9d3524841"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/hfq4dPFH/c2me-fabric-mc26.2-0.4.1-beta.1.0.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.1-beta.1.0.jar",
+    "primary": true,
+    "size": 3775368,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "9ljhLQ2q",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.14 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.14+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-06-21T14:20:45.348037Z",
+  "downloads": 27389,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "fYdJmjLB",
+    "hashes": {
+     "sha512": "f0430cfe91392bbc6352f17161fbe44500fa89f2463bbc589c0e6fcb5a180c2d95922dfd7f729b9d8859db701d1cc561edc71906d3ff348a3e398a6cc90b3875",
+     "sha1": "aaa0d7b3890789cbbfd51885da4c53efd4f67be4"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/9ljhLQ2q/c2me-fabric-mc1.21.11-0.4.0-alpha.0.14.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.14.jar",
+    "primary": true,
+    "size": 3772984,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "vtBq5pNz",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-alpha.0.12 devbuild for 26.2",
+  "version_number": "0.4.1-alpha.0.12+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-21T14:05:56.877171Z",
+  "downloads": 1442,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "DQkFjqhU",
+    "hashes": {
+     "sha512": "eb2580c59b3a42bb6fcc58e458f6721c4f47e8650ddbdc3d6aa79805cdb8cb121557e568c4e2d4a643d3c0e906df149bef6dc50d799e6f92ac5611bd0163de64",
+     "sha1": "fcd463ebfcf01cbb6659a4e622119901cf55465f"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/vtBq5pNz/c2me-fabric-mc26.2-0.4.1-alpha.0.12.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.1-alpha.0.12.jar",
+    "primary": true,
+    "size": 3775483,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "1jmBwiX3",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.0-alpha.0.12 devbuild for 1.21.11",
+  "version_number": "0.4.0-alpha.0.12+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-06-21T11:47:27.866008Z",
+  "downloads": 2606,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "L2dPuTul",
+    "hashes": {
+     "sha1": "b4f1bd49d25c31bdc4fa1c001369d48f584dd1b3",
+     "sha512": "9c586563a16e2dd31a1dc1b28d0a73e7049666f40795d25ea092c57ff28a529ce20aa36cb4f2ffda2ee93c64b1249386280e852f3634e6b07eb5221a76397f01"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/1jmBwiX3/c2me-fabric-mc1.21.11-0.4.0-alpha.0.12.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.4.0-alpha.0.12.jar",
+    "primary": true,
+    "size": 3772986,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "YIDZSmn1",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-alpha.0.9 devbuild for 26.2",
+  "version_number": "0.4.1-alpha.0.9+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-20T16:04:08.794689Z",
+  "downloads": 44127,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "n8yJXYNF",
+    "hashes": {
+     "sha1": "125a15bd72439d85726c58e7bd7e3656a02f3767",
+     "sha512": "ccd597094ab4d537b0cde7fa41f7650507c7a41fd6b566458a1fb037d8a3b4e651c46c0ad3d555a68d5d5ffb904367e62b94939802d27f40d2b5846fea15ca46"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/YIDZSmn1/c2me-fabric-mc26.2-0.4.1-alpha.0.9.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.1-alpha.0.9.jar",
+    "primary": true,
+    "size": 3775439,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "qhiSzpxY",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-alpha.0.7 devbuild for 26.2",
+  "version_number": "0.4.1-alpha.0.7+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-20T14:37:16.986630Z",
+  "downloads": 1305,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "H6SYcfGa",
+    "hashes": {
+     "sha512": "ed1183f7b71e4807db87feeb14a3807b7f259bf72b9b23e0fed1c8375877895bf5cf5efa2c0e4baf1e98a386b617bd1f86f960ba6fe4df9f630b05881f9f41e5",
+     "sha1": "f03a3ef7e8039ca014b5718a8fd70434c2645ec5"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/qhiSzpxY/c2me-fabric-mc26.2-0.4.1-alpha.0.7.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.1-alpha.0.7.jar",
+    "primary": true,
+    "size": 3775438,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "FZRDakrm",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-alpha.0.3 devbuild for 26.2",
+  "version_number": "0.4.1-alpha.0.3+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-17T14:44:58.732906Z",
+  "downloads": 132833,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "nKO4HeuW",
+    "hashes": {
+     "sha512": "db3c82878dd388ba2b9c7047de4e0b6d89d39af98b546e0ac45ebccb8b4ba4127391695bf00b380ff98b2cbca60434cca5f2e26dc183d1d9b959ba993c37a080",
+     "sha1": "75f5bae27fb83cdffb49732f350dc0832831bc73"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/FZRDakrm/c2me-fabric-mc26.2-0.4.1-alpha.0.3.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.1-alpha.0.3.jar",
+    "primary": true,
+    "size": 3775407,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "bwGPFDzY",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-alpha.0.2 devbuild for 26.2",
+  "version_number": "0.4.1-alpha.0.2+26.2",
+  "changelog_url": null,
+  "date_published": "2026-06-17T08:55:37.173332Z",
+  "downloads": 4399,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "APwv6wxz",
+    "hashes": {
+     "sha512": "fc6d85b2c655fbdb22e9e064bbfb1f18f3730e9b736cde37a24d0f2c0cda465a740a48932910c606452710a02ae312a0e61361c1c7d9b0d8457a14a3084f0af1",
+     "sha1": "df3843a8447a2ff42baab3f070b40fe9eb6291e3"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/bwGPFDzY/c2me-fabric-mc26.2-0.4.1-alpha.0.2.jar",
+    "filename": "c2me-fabric-mc26.2-0.4.1-alpha.0.2.jar",
+    "primary": true,
+    "size": 3775408,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2",
+   "26.2-rc-2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "QidT45ly",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.4.1-alpha.0.0 devbuild for 26.2-rc-2",
+  "version_number": "0.4.1-alpha.0.0+26.2-rc-2",
+  "changelog_url": null,
+  "date_published": "2026-06-16T11:37:31.230906Z",
+  "downloads": 16826,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "irAXimlq",
+    "hashes": {
+     "sha1": "f3e324c482fd1e817ec848d20e479abcd50a85b5",
+     "sha512": "a387a9d9828f4271fcf344ab497796a9640f19f5c636c5066d87e1e63844aa5860bb86f2aba3ba06cc50dff7a9259f9fbdd4f011f71f06bd59b2bc9dca2155b9"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/QidT45ly/c2me-fabric-mc26.2-rc-2-0.4.1-alpha.0.0.jar",
+    "filename": "c2me-fabric-mc26.2-rc-2-0.4.1-alpha.0.0.jar",
+    "primary": true,
+    "size": 3775340,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "UeCYljaE",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.10 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.10+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-05-22T09:51:38.750239Z",
+  "downloads": 358072,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "AbfoTN1u",
+    "hashes": {
+     "sha1": "fdd8c2009852fb41118d5c5c0969a6e274d7426c",
+     "sha512": "2bec8077fc0209082776730b183633f08e328e570ecea9b3095bded6b09526cb694d0165046538c13f456e67c66895cd4dc2cebf91e2588f1cca76dc522b9962"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/UeCYljaE/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.10.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.10.jar",
+    "primary": true,
+    "size": 4687632,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "vsiqVtu6",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.9 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.9+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-03-01T04:16:07.905402Z",
+  "downloads": 1747396,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "j14XOfie",
+    "hashes": {
+     "sha1": "8ba48c81c03c5287b7dd1e39e66603c64a1bf3a0",
+     "sha512": "b2f92ef8a6dc7473305211c43dd54d509cb8a0dc2bbbd89e9267efb35b0a9871d0bb1a9b3c3e5c349bafa1a60567915e19f50d2b58bb90608556f93b290d72f6"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/vsiqVtu6/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.9.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.9.jar",
+    "primary": true,
+    "size": 4687577,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "Zk9QqGoA",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.8 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.8+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-02-28T09:12:21.149040Z",
+  "downloads": 62674,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "JbNymTBv",
+    "hashes": {
+     "sha512": "da15666b76ea5746736a83cfdf7032b983ed2ae077c0a73b2ab5cdcac5bb6c593071a7b50ef0cddb81bf8580da65cc0448697018d9956fd83ccd91da4941f197",
+     "sha1": "06d62dc1333ed17ce9e0de53e2d325a2708b9bae"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/Zk9QqGoA/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.8.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.8.jar",
+    "primary": true,
+    "size": 4688823,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "QdLiMUjx",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.7 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.7+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-24T12:38:38.375770Z",
+  "downloads": 1306056,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "eehnSTnX",
+    "hashes": {
+     "sha1": "dfbcbbd89047e312626e83efdf057956ff1e1017",
+     "sha512": "f9543febe2d649a82acd6d5b66189b6a3d820cf24aa503ba493fdb3bbd4e52e30912c4c763fe50006f9a46947ae8cd737d420838c61b93429542573ed67f958e"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/QdLiMUjx/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.7.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.7.jar",
+    "primary": true,
+    "size": 4688603,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "vhn7vj66",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.6 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.6+1.21.11",
+  "changelog_url": null,
+  "date_published": "2026-01-24T06:18:47.535231Z",
+  "downloads": 6866,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "rCN5DzxH",
+    "hashes": {
+     "sha512": "aeafc4366bd22b20393f6250f01c8e15dc8b8a4521938c280fdc93fb54ea9b31cc55853d4435cced30b0365f71b3f40d6ab14258e9df604e095ca40e6bb03b15",
+     "sha1": "66f13cf719998cd41839886c26d4dbaf3aa6b223"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/vhn7vj66/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.6.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.6.jar",
+    "primary": true,
+    "size": 4688655,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "olrVZpJd",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6.0.0 for 1.21.11",
+  "version_number": "0.3.6.0.0",
+  "changelog_url": null,
+  "date_published": "2025-12-31T12:42:28.221773Z",
+  "downloads": 1682193,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Kg6GFVd9",
+    "hashes": {
+     "sha512": "c9b11100572fb71c3080ff11b011467624e8013b9942aade09a5c77eb62b3289667bad70501ddea8f35deb0a5d26884b79f76d4ed112d32342471ca7384b788a",
+     "sha1": "587f9a3d9e4591e8e1a1c3eda61ed2f7bfa5dc46"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/olrVZpJd/c2me-fabric-mc1.21.11-0.3.6.0.0.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6.0.0.jar",
+    "primary": true,
+    "size": 4687147,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "lYSxkbzC",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+rc.1.0 preview for 1.21.11",
+  "version_number": "0.3.6+rc.1.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-26T14:46:58.366769Z",
+  "downloads": 64297,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "7muvvLsi",
+    "hashes": {
+     "sha512": "20b477ed2f948495db2ddaf768288580e8b05a015730d73f80e3d8b9dd6e43cae9e5f9b8113f908bb565b3fa60633c3b7efa3f3981b10b44ddcd6f71ac6470b6",
+     "sha1": "e9140aa4c8673eca3515e03a460884640d501a54"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/lYSxkbzC/c2me-fabric-mc1.21.11-0.3.6%2Brc.1.0.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6+rc.1.0.jar",
+    "primary": true,
+    "size": 4687314,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "4KgXMupv",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.3 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.3+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-26T14:12:40.559727Z",
+  "downloads": 4362,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "TEiofZPN",
+    "hashes": {
+     "sha512": "f42a6655869adc84a44370d55aea02832f0adc9dbaafbfd28b62510696dfe9d1f8bc801bf7bd4fc785468c80d761eeaf9d236f71d536cd9bdaf85fb8056a2d7a",
+     "sha1": "46d0e006d8be82474981d26d539f1e55782c2d83"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/4KgXMupv/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.3.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.3.jar",
+    "primary": true,
+    "size": 4688161,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "cjcaa7sT",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.2 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.2+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-23T12:50:32.765502Z",
+  "downloads": 74122,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "n7nDjbD7",
+    "hashes": {
+     "sha1": "95a9b3690e6a8d2b199ee1393a902bed78a46249",
+     "sha512": "eef4d48e487574eb7f1c3898fd00bee3fcccdcf08ee293eb50d915dc5324b1db4328bd4271ff455f0a3ef5f8945f9a8e6f406025d46fdd5093787386dc0cf42d"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/cjcaa7sT/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.2.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.2.jar",
+    "primary": true,
+    "size": 4687866,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "2pOH3IxC",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.7+alpha.0.1 devbuild for 1.21.11",
+  "version_number": "0.3.7+alpha.0.1+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-20T15:34:55.441552Z",
+  "downloads": 135619,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "mXdsBh9G",
+    "hashes": {
+     "sha1": "8365d3fae306c0a7d09b4f1990cbe1397697ec6b",
+     "sha512": "f21306c682de97459e61b744f77da2425b18edda3fc80816019258ff16726d2260a78ce4e04b5e06ee9016fc61aa2da837100cb50aaa03413ea46ee1cb8b4dea"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/2pOH3IxC/c2me-fabric-mc1.21.11-0.3.7%2Balpha.0.1.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.7+alpha.0.1.jar",
+    "primary": true,
+    "size": 4687879,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "OeusRRlS",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+alpha.0.40 devbuild for 1.21.11",
+  "version_number": "0.3.6+alpha.0.40+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-14T15:14:19.506502Z",
+  "downloads": 226686,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "TmgQq9ei",
+    "hashes": {
+     "sha512": "878a510140361adc43a56522965938e37fbf98a643efd6fe183535beb66b369450621226d6de57420233ff39aaea9179d6ff32eab201ffc66221b1f68e912771",
+     "sha1": "b49f7dc35d8281277484a612837486d79275a510"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/OeusRRlS/c2me-fabric-mc1.21.11-0.3.6%2Balpha.0.40.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6+alpha.0.40.jar",
+    "primary": true,
+    "size": 4687555,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "DLKF3HZk",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+beta.1.0 preview for 1.21.11",
+  "version_number": "0.3.6+beta.1.0+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-12T13:22:02.526603Z",
+  "downloads": 87218,
+  "version_type": "beta",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "B85KZh9n",
+    "hashes": {
+     "sha1": "15009550957c81a3aaea9efc089179f064ef5c55",
+     "sha512": "d4f983aeb5083033b525522e623a9a9ba86b6fc9c83db008cc0575d0077e736ac9bee0b6b0e03b8d1c89ae27a4e5cdc269041f61eb0d1a10757de4c30b065467"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/DLKF3HZk/c2me-fabric-mc1.21.11-0.3.6%2Bbeta.1.0.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6+beta.1.0.jar",
+    "primary": true,
+    "size": 4687421,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "BMrv2T2F",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+alpha.0.39 devbuild for 1.21.11",
+  "version_number": "0.3.6+alpha.0.39+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-12T12:57:46.314497Z",
+  "downloads": 602,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "x8DLhpab",
+    "hashes": {
+     "sha512": "8da602935931fdd19d483006056ebe1541d4876270d02a463465edc05458d2573e7d34f716f1ee3d33cf8fef2d73a75aff88969393c935246267d5a7582ba8b2",
+     "sha1": "4faba9ed4c57a140b660c24e64b42d7ed096e28b"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/BMrv2T2F/c2me-fabric-mc1.21.11-0.3.6%2Balpha.0.39.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6+alpha.0.39.jar",
+    "primary": true,
+    "size": 4687523,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "ZKiRI66j",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+alpha.0.36 devbuild for 1.21.11",
+  "version_number": "0.3.6+alpha.0.36+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-10T02:17:15.444314Z",
+  "downloads": 389906,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "IO2yHcyv",
+    "hashes": {
+     "sha1": "18a5286becf93a92b6ffbf75ba5462ce8b6bedf6",
+     "sha512": "3495d4902e7c75dd18babb41712d41f6b08587f4fb68f10c439786085c747b51ac275bb937e8bf95801f3e1b3e536ddc44bdd23a2d688c78f6bec3c5ddb3cc59"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/ZKiRI66j/c2me-fabric-mc1.21.11-0.3.6%2Balpha.0.36.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6+alpha.0.36.jar",
+    "primary": true,
+    "size": 4687414,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "dVBkxWpa",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+alpha.0.34 devbuild for 1.21.11",
+  "version_number": "0.3.6+alpha.0.34+1.21.11",
+  "changelog_url": null,
+  "date_published": "2025-12-09T16:24:23.280536Z",
+  "downloads": 5625,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "gB44PzKK",
+    "hashes": {
+     "sha1": "6b128c35d632a029e6d9287f3868b580f65de466",
+     "sha512": "8c3332e409736427f41d9db0edced4f775de225cbbb1e0a92c31bc80b698da82d0b061bbed7b939b1ab5da7861dcbec9ab2d3075f927bfe82cff50d800be6e75"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/dVBkxWpa/c2me-fabric-mc1.21.11-0.3.6%2Balpha.0.34.jar",
+    "filename": "c2me-fabric-mc1.21.11-0.3.6+alpha.0.34.jar",
+    "primary": true,
+    "size": 4687430,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11",
+   "1.21.11-rc3"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "server_only_client_optional",
+  "id": "6wx14IFM",
+  "project_id": "VSNURh3q",
+  "author_id": "KdStZyTU",
+  "featured": false,
+  "name": "0.3.6+alpha.0.33 devbuild for 1.21.11-rc3",
+  "version_number": "0.3.6+alpha.0.33+1.21.11-rc3",
+  "changelog_url": null,
+  "date_published": "2025-12-09T08:00:32.207938Z",
+  "downloads": 2340,
+  "version_type": "alpha",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "jGr44XVo",
+    "hashes": {
+     "sha1": "a5d0b5b29344c031488ff3bcf0a4b8adf55194ce",
+     "sha512": "c64c81b93f8c679752832db162e209d768e1d3c8591db664dabab8a2477c1ce9c6000a0150cd24345f3d4839c2091b137d4f5a7399fe1126437ff01ccb559025"
+    },
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/6wx14IFM/c2me-fabric-mc1.21.11-rc3-0.3.6%2Balpha.0.33.jar",
+    "filename": "c2me-fabric-mc1.21.11-rc3-0.3.6+alpha.0.33.jar",
+    "primary": true,
+    "size": 4687696,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

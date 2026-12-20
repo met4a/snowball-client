@@ -1,0 +1,148 @@
+{
+ "26.2": {
+  "versionId": "vSWQspQu",
+  "fileName": "obe+26.2-1.3.2.jar",
+  "sha1": "463ef40e963d30d3ccc8a62e35588e4a1a3c6acb",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "obe",
+   "version": "1.3.2",
+   "name": "Optimized block entities",
+   "description": "Makes block entities render faster",
+   "authors": [
+    "maDU59_"
+   ],
+   "contact": {
+    "homepage": "https://github.com/maDU59/OptimisedBlockEntities",
+    "sources": "https://github.com/maDU59/OptimisedBlockEntities",
+    "issues": "https://github.com/maDU59/OptimisedBlockEntities/issues"
+   },
+   "license": "LGPL-3.0-or-later",
+   "icon": "assets/obe/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "main": [
+     "fr.madu59.obe.OBE"
+    ],
+    "client": [
+     "fr.madu59.obe.client.OBEClient"
+    ],
+    "modmenu": [
+     "fr.madu59.obe.client.config.configscreen.ModMenuIntegration"
+    ],
+    "sodium:config_api_user": [
+     "fr.madu59.obe.client.config.configscreen.SodiumIntegration"
+    ],
+    "oneconfig:toggle": [
+     "fr.madu59.obe.client.config.configscreen.oneconfig.OBEToggle"
+    ]
+   },
+   "mixins": [
+    {
+     "config": "obe.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "accessWidener": "obe.classtweaker",
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+   },
+   "breaks": {
+    "entity_model_features": "<3.3.2-fabric-26.3",
+    "entitytexturefeatures": "<7.2.1-fabric-26.3"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/obe",
+      "modmenu.modrinth": "https://modrinth.com/mod/obe",
+      "modmenu.discord": "https://discord.gg/ATTZQQeVw4",
+      "modmenu.donate": "https://ko-fi.com/madu59_"
+     }
+    }
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_obe"
+  ],
+  "licenceHeads": {
+   "LICENSE_obe": "                   GNU LESSER GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n"
+  }
+ },
+ "1.21.11": {
+  "versionId": "jeDQm3sL",
+  "fileName": "obe+1.21.11-1.3.2.jar",
+  "sha1": "9ee5baf93fd146b22146d6d81158317ee416fc7e",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "obe",
+   "version": "1.3.2",
+   "name": "Optimized block entities",
+   "description": "Makes block entities render faster",
+   "authors": [
+    "maDU59_"
+   ],
+   "contact": {
+    "homepage": "https://github.com/maDU59/OptimisedBlockEntities",
+    "sources": "https://github.com/maDU59/OptimisedBlockEntities",
+    "issues": "https://github.com/maDU59/OptimisedBlockEntities/issues"
+   },
+   "license": "LGPL-3.0-or-later",
+   "icon": "assets/obe/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "main": [
+     "fr.madu59.obe.OBE"
+    ],
+    "client": [
+     "fr.madu59.obe.client.OBEClient"
+    ],
+    "modmenu": [
+     "fr.madu59.obe.client.config.configscreen.ModMenuIntegration"
+    ],
+    "sodium:config_api_user": [
+     "fr.madu59.obe.client.config.configscreen.SodiumIntegration"
+    ],
+    "oneconfig:toggle": [
+     "fr.madu59.obe.client.config.configscreen.oneconfig.OBEToggle"
+    ]
+   },
+   "mixins": [
+    {
+     "config": "obe.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "accessWidener": "obe.classtweaker",
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+   },
+   "breaks": {
+    "entity_model_features": "<3.3.2-fabric-26.1",
+    "entitytexturefeatures": "<7.2.1-fabric-26.1"
+   },
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/obe",
+      "modmenu.modrinth": "https://modrinth.com/mod/obe",
+      "modmenu.discord": "https://discord.gg/ATTZQQeVw4",
+      "modmenu.donate": "https://ko-fi.com/madu59_"
+     }
+    }
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_obe"
+  ],
+  "licenceHeads": {
+   "LICENSE_obe": "                   GNU LESSER GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n"
+  }
+ }
+}

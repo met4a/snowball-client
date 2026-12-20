@@ -1,0 +1,80 @@
+{
+ "26.2": {
+  "versionId": "d5ddUdiB",
+  "fileName": "ferritecore-9.0.0-fabric.jar",
+  "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "ferritecore",
+   "version": "9.0.0",
+   "name": "FerriteCore",
+   "description": "Reduces memory usage",
+   "icon": "logo.png",
+   "authors": [
+    "malte0811"
+   ],
+   "contact": {
+    "issues": "https://github.com/malte0811/FerriteCore/issues",
+    "source": "https://github.com/malte0811/FerriteCore",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric"
+   },
+   "license": "MIT",
+   "environment": "*",
+   "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": ">=26.1 <27"
+   },
+   "breaks": {
+    "hydrogen": "<=0.3"
+   },
+   "mixins": [
+    "ferritecore.accessors.mixin.json",
+    "ferritecore.blockstatecache.mixin.json",
+    "ferritecore.fastmap.mixin.json",
+    "ferritecore.datacomponents.mixin.json",
+    "ferritecore.threaddetec.mixin.json"
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "Ii0gP3D8",
+  "fileName": "ferritecore-8.2.0-fabric.jar",
+  "sha1": "c2e2f5e008f5bc9f401dfad8ca94909917006b65",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "ferritecore",
+   "version": "8.2.0",
+   "name": "FerriteCore",
+   "description": "Reduces memory usage",
+   "icon": "logo.png",
+   "authors": [
+    "malte0811"
+   ],
+   "contact": {
+    "issues": "https://github.com/malte0811/FerriteCore/issues",
+    "source": "https://github.com/malte0811/FerriteCore",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric"
+   },
+   "license": "MIT",
+   "environment": "*",
+   "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": ">=1.21.11 <1.22"
+   },
+   "breaks": {
+    "hydrogen": "<=0.3"
+   },
+   "mixins": [
+    "ferritecore.accessors.mixin.json",
+    "ferritecore.blockstatecache.mixin.json",
+    "ferritecore.fastmap.mixin.json",
+    "ferritecore.datacomponents.mixin.json",
+    "ferritecore.threaddetec.mixin.json"
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

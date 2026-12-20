@@ -1,0 +1,84 @@
+{
+ "26.2": {
+  "versionId": "PQ6EJxIc",
+  "fileName": "fastershadowmapper+26.2-1.0.2.jar",
+  "sha1": "8e700b78d4f766167c0dd2c3a4f5d26c98d7d8b4",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "fastershadowmapper",
+   "version": "1.0.2",
+   "name": "Faster Shadow Mapper",
+   "description": "Slightly improves the speed of the shadow mapper in popular shader mods including Iris, Optifine, Oculus and Beryl.",
+   "authors": [
+    "maDU59_"
+   ],
+   "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+   },
+   "license": "MIT",
+   "icon": "assets/fastershadowmapper/icon.png",
+   "environment": "*",
+   "entrypoints": {},
+   "mixins": [
+    {
+     "config": "fastershadowmapper.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "depends": {
+    "fabricloader": ">=0.19",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_fastershadowmapper"
+  ],
+  "licenceHeads": {
+   "LICENSE_fastershadowmapper": "MIT License\r\n\r\nCopyright (c) <year> <copyright holders>\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, c"
+  }
+ },
+ "1.21.11": {
+  "versionId": "EwqmcYgR",
+  "fileName": "fastershadowmapper+1.21.11-1.0.2.jar",
+  "sha1": "9a987c70267b192b2a132a8118bd90b9bf73897d",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "fastershadowmapper",
+   "version": "1.0.2",
+   "name": "Faster Shadow Mapper",
+   "description": "Slightly improves the speed of the shadow mapper in popular shader mods including Iris, Optifine, Oculus and Beryl.",
+   "authors": [
+    "maDU59_"
+   ],
+   "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+   },
+   "license": "MIT",
+   "icon": "assets/fastershadowmapper/icon.png",
+   "environment": "*",
+   "entrypoints": {},
+   "mixins": [
+    {
+     "config": "fastershadowmapper.client.mixins.json",
+     "environment": "client"
+    }
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+   }
+  },
+  "licenceFiles": [
+   "LICENSE_fastershadowmapper"
+  ],
+  "licenceHeads": {
+   "LICENSE_fastershadowmapper": "MIT License\r\n\r\nCopyright (c) <year> <copyright holders>\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, c"
+  }
+ }
+}

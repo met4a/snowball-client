@@ -1,0 +1,98 @@
+{
+ "26.2": {
+  "versionId": "uD9vBrd5",
+  "fileName": "tekst-2.4.0+26.2.jar",
+  "sha1": "40637ed5ea97a148d71eb20e669a9d24aca64fd9",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "tekst",
+   "version": "2.4.0+26.2",
+   "name": "Tekst",
+   "description": "Doing silly stuff to optimize Text rendering.",
+   "authors": [
+    "Tektonikal"
+   ],
+   "contact": {
+    "issues": "https://discord.gg/hbcZD7meKw"
+   },
+   "license": "GPL-3.0",
+   "icon": "assets/tekst/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "tektonikal.tekst.Tekst"
+    ]
+   },
+   "mixins": [
+    "tekst.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "oneconfigv1": "*",
+    "polydium": ">=1.4.29",
+    "sodium": "*"
+   },
+   "breaks": {
+    "ichor": "*"
+   },
+   "accessWidener": "tekst.accesswidener"
+  },
+  "licenceFiles": [
+   "LICENSE_tekst"
+  ],
+  "licenceHeads": {
+   "LICENSE_tekst": "                    GNU GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n      "
+  }
+ },
+ "1.21.11": {
+  "versionId": "9HcF2FqT",
+  "fileName": "tekst-2.4.0+1.21.11.jar",
+  "sha1": "2a23e43ed6c2a8fd9dfe59fa2389ea1ac22e1220",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "tekst",
+   "version": "2.4.0+1.21.11",
+   "name": "Tekst",
+   "description": "Doing silly stuff to optimize Text rendering.",
+   "authors": [
+    "Tektonikal"
+   ],
+   "contact": {
+    "issues": "https://discord.gg/hbcZD7meKw"
+   },
+   "license": "GPL-3.0",
+   "icon": "assets/tekst/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "tektonikal.tekst.Tekst"
+    ]
+   },
+   "mixins": [
+    "tekst.mixins.json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "oneconfigv1": "*",
+    "polydium": ">=1.4.29",
+    "sodium": "*"
+   },
+   "breaks": {
+    "ichor": "*"
+   },
+   "accessWidener": "tekst.accesswidener"
+  },
+  "licenceFiles": [
+   "LICENSE_tekst"
+  ],
+  "licenceHeads": {
+   "LICENSE_tekst": "                    GNU GENERAL PUBLIC LICENSE\r\n                       Version 3, 29 June 2007\r\n\r\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\r\n Everyone is permitted to copy and distribute verbatim copies\r\n of this license document, but changing it is not allowed.\r\n\r\n      "
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "26.2": {
+  "versionId": "ZKOItDNB",
+  "fileName": "WindowsPriorityBoost-1.0.0.jar",
+  "sha1": "1d069d8c141083ac762451ca48514fb3868a976c",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "windows-priority-boost",
+   "version": "1.0.0",
+   "name": "Windows Priority Boost",
+   "description": "Registers Minecraft as a game with MMCSS",
+   "contact": {
+    "issues": "https://github.com/girlbossdev/MinecraftMMCSS/issues",
+    "sources": "https://github.com/girlbossdev/MinecraftMMCSS"
+   },
+   "authors": [
+    {
+     "name": "arcane",
+     "contact": {
+      "homepage": "https://github.com/girlbossdev"
+     }
+    }
+   ],
+   "license": "MIT",
+   "icon": "assets/windows-priority-boost/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "dev.girlboss.minecraftmmcss.MinecraftMMCSS"
+    ]
+   },
+   "depends": {
+    "java": ">=8"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/jna-5.19.1.jar"
+    },
+    {
+     "file": "META-INF/jars/jna-platform-5.19.1.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "ZKOItDNB",
+  "fileName": "WindowsPriorityBoost-1.0.0.jar",
+  "sha1": "1d069d8c141083ac762451ca48514fb3868a976c",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "windows-priority-boost",
+   "version": "1.0.0",
+   "name": "Windows Priority Boost",
+   "description": "Registers Minecraft as a game with MMCSS",
+   "contact": {
+    "issues": "https://github.com/girlbossdev/MinecraftMMCSS/issues",
+    "sources": "https://github.com/girlbossdev/MinecraftMMCSS"
+   },
+   "authors": [
+    {
+     "name": "arcane",
+     "contact": {
+      "homepage": "https://github.com/girlbossdev"
+     }
+    }
+   ],
+   "license": "MIT",
+   "icon": "assets/windows-priority-boost/icon.png",
+   "environment": "client",
+   "entrypoints": {
+    "client": [
+     "dev.girlboss.minecraftmmcss.MinecraftMMCSS"
+    ]
+   },
+   "depends": {
+    "java": ">=8"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/jna-5.19.1.jar"
+    },
+    {
+     "file": "META-INF/jars/jna-platform-5.19.1.jar"
+    }
+   ]
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}

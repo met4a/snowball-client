@@ -1,0 +1,64 @@
+{
+ "client_side": "required",
+ "server_side": "unsupported",
+ "game_versions": [
+  "1.21.1",
+  "1.21.11",
+  "26.1",
+  "26.1.1",
+  "26.1.2",
+  "26.2",
+  "26.3",
+  "26.4"
+ ],
+ "environment": [
+  "client_only"
+ ],
+ "id": "alhWWxax",
+ "slug": "cull-fewer-leaves",
+ "project_type": "mod",
+ "team": "N3WQKBQ8",
+ "organization": null,
+ "title": "Cull Fewer Leaves",
+ "description": "Cull leaves while looking hot! A continuation of Cull Less Leaves.",
+ "published": "2025-12-29T07:19:14.992322Z",
+ "updated": "2026-11-28T03:07:43.044329Z",
+ "approved": "2026-01-08T22:42:08.044210Z",
+ "queued": "2025-12-29T07:40:19.816133Z",
+ "status": "approved",
+ "requested_status": "approved",
+ "license": {
+  "id": "LGPL-3.0-only",
+  "name": "GNU Lesser General Public License v3.0 only",
+  "url": null
+ },
+ "downloads": 1233646,
+ "followers": 73,
+ "categories": [
+  "optimization",
+  "utility"
+ ],
+ "additional_categories": [],
+ "loaders": [
+  "fabric"
+ ],
+ "versions": [
+  "7SZwvxN5",
+  "6TTtwITB",
+  "IlLlrijG",
+  "HO2bC22W",
+  "EBd2Z4mi",
+  "jIEsEM7M",
+  "wV9V8Iww",
+  "JievKHE3",
+  "d5rsqtXC",
+  "i9qer0In"
+ ],
+ "issues_url": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves/issues",
+ "source_url": "https://codeberg.org/MicrocontrollersDev/Cull-Fewer-Leaves",
+ "wiki_url": null,
+ "discord_url": "https://discord.gg/rejfv9kFJj",
+ "color": 4494412,
+ "thread_id": "w7jPZ6ZG",
+ "monetization_status": "monetized"
+}

@@ -1,0 +1,140 @@
+{
+ "26.2": {
+  "versionId": "L57PZeYe",
+  "fileName": "modernfix-5.27.21-build.1.jar",
+  "sha1": "3c0af7b7fc7728667ef190b998adf26828a1bab6",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "modernfix",
+   "version": "5.27.21-build.1",
+   "name": "ModernFix",
+   "description": "Egregious, yet effective performance improvements for modern Minecraft",
+   "authors": [
+    "embeddedt"
+   ],
+   "contact": {
+    "sources": "https://github.com/coredex-source/ModernFix---mVUS",
+    "homepage": "https://modrinth.com/mod/modernfix-mvus",
+    "issues": "https://github.com/coredex-source/ModernFix---mVUS/issues"
+   },
+   "license": "LGPL-3.0",
+   "icon": "icon.png",
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.kofi": "https://ko-fi.com/coredex",
+      "modmenu.github_releases": "https://github.com/coredex-source/ModernFix---mVUS/releases",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/modernfix-mvus"
+     }
+    }
+   },
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "org.embeddedt.modernfix.ModernFixFabric"
+    ],
+    "client": [
+     "org.embeddedt.modernfix.ModernFixClientFabric"
+    ],
+    "modmenu": [
+     "org.embeddedt.modernfix.fabric.modmenu.ModernFixModMenuApiImpl"
+    ],
+    "preLaunch": [
+     "org.embeddedt.modernfix.ModernFixPreLaunchFabric"
+    ]
+   },
+   "mixins": [
+    "modernfix-fabric.mixins.json",
+    "modernfix-common.mixins.json"
+   ],
+   "accessWidener": "modernfix.accesswidener",
+   "depends": {
+    "minecraft": "~26.2-",
+    "fabricloader": ">=0.16.10"
+   },
+   "breaks": {
+    "dashloader": "<5.0.0-beta.1"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/mixinextras-fabric-0.5.4.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE_modernfix"
+  ],
+  "licenceHeads": {
+   "LICENSE_modernfix": "Copyright (c) 2022 \n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU Lesser General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in "
+  }
+ },
+ "1.21.11": {
+  "versionId": "QrRIY2rV",
+  "fileName": "modernfix-5.26.3-build.2.jar",
+  "sha1": "5a51d1a9768bbf9943e6eef83abf43d2b82baa30",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "modernfix",
+   "version": "5.26.3-build.2",
+   "name": "ModernFix",
+   "description": "Egregious, yet effective performance improvements for modern Minecraft",
+   "authors": [
+    "embeddedt"
+   ],
+   "contact": {
+    "sources": "https://github.com/embeddedt/ModernFix",
+    "homepage": "https://modrinth.com/mod/modernfix",
+    "issues": "https://github.com/embeddedt/ModernFix/issues"
+   },
+   "license": "LGPL-3.0",
+   "icon": "icon.png",
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.kofi": "https://ko-fi.com/embeddedt",
+      "modmenu.github_releases": "https://github.com/embeddedt/ModernFix/releases",
+      "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/modernfix"
+     }
+    }
+   },
+   "environment": "*",
+   "entrypoints": {
+    "main": [
+     "org.embeddedt.modernfix.ModernFixFabric"
+    ],
+    "client": [
+     "org.embeddedt.modernfix.ModernFixClientFabric"
+    ],
+    "modmenu": [
+     "org.embeddedt.modernfix.fabric.modmenu.ModernFixModMenuApiImpl"
+    ],
+    "preLaunch": [
+     "org.embeddedt.modernfix.ModernFixPreLaunchFabric"
+    ]
+   },
+   "mixins": [
+    "modernfix-fabric.mixins.json",
+    "modernfix-common.mixins.json"
+   ],
+   "accessWidener": "modernfix.accesswidener",
+   "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.16.10"
+   },
+   "breaks": {
+    "dashloader": "<5.0.0-beta.1"
+   },
+   "jars": [
+    {
+     "file": "META-INF/jars/mixinextras-fabric-0.4.1.jar"
+    }
+   ]
+  },
+  "licenceFiles": [
+   "LICENSE_modernfix"
+  ],
+  "licenceHeads": {
+   "LICENSE_modernfix": "Copyright (c) 2022 \n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU Lesser General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in "
+  }
+ }
+}

@@ -1,0 +1,239 @@
+[
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server",
+  "id": "eY6cliLn",
+  "project_id": "QwxR6Gcd",
+  "author_id": "nyx2i4fB",
+  "featured": false,
+  "name": "Debugify 1.21.11+1.2",
+  "version_number": "1.21.11+1.2",
+  "changelog_url": null,
+  "date_published": "2026-09-28T13:05:34.576399Z",
+  "downloads": 314850,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ns3uP7U5",
+    "hashes": {
+     "sha512": "763d64b7ae392e19384fbc5d70cfd48f6444d49ef38a43174c98406e741b305eff0bbe35652364b68a4ae489dfb376f919e9c963117633261bcd18a7f214ff74",
+     "sha1": "996ddc157481f3350310fde42da3fb89bab067bc"
+    },
+    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/eY6cliLn/debugify-1.21.11%2B1.2.jar",
+    "filename": "debugify-1.21.11+1.2.jar",
+    "primary": true,
+    "size": 379984,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server",
+  "id": "p9lCmVmH",
+  "project_id": "QwxR6Gcd",
+  "author_id": "nyx2i4fB",
+  "featured": false,
+  "name": "Debugify 26.2.0.1",
+  "version_number": "26.2.0.1",
+  "changelog_url": null,
+  "date_published": "2026-09-24T14:41:17.883391Z",
+  "downloads": 542191,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "6xijdUKF",
+    "hashes": {
+     "sha512": "83ab90cdabee7e9994a8ef80be9ede971a8508157f176a61b5e13b34cb38d68f8d3f245946822bffcd32c064257da59ced8a438ed5f681ec9721255b7f4f434d",
+     "sha1": "6c21e7639c4f6c1a9587dd82f31ff2811289ef87"
+    },
+    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/p9lCmVmH/debugify-26.2.0.1.jar",
+    "filename": "debugify-26.2.0.1.jar",
+    "primary": true,
+    "size": 371602,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server",
+  "id": "V2I3yC58",
+  "project_id": "QwxR6Gcd",
+  "author_id": "nyx2i4fB",
+  "featured": false,
+  "name": "Debugify 26.2.0.0",
+  "version_number": "26.2.0.0",
+  "changelog_url": null,
+  "date_published": "2026-06-22T15:52:17.877231Z",
+  "downloads": 2135534,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "x1sqUyyN",
+    "hashes": {
+     "sha512": "41999eeff94c6a69810d65571bb09cb49a6c29a1e134f49fe31fe826e41f7a6cf7997350fb0d175270fe10c81e5e6433738562f8a22a57725a6f76544414e396",
+     "sha1": "a1b34d3b6f069569df9ad99b1e40eb765f0baa06"
+    },
+    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/V2I3yC58/debugify-26.2.0.0.jar",
+    "filename": "debugify-26.2.0.0.jar",
+    "primary": true,
+    "size": 368634,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server",
+  "id": "xVevtAGn",
+  "project_id": "QwxR6Gcd",
+  "author_id": "nyx2i4fB",
+  "featured": false,
+  "name": "Debugify 1.21.11+1.1",
+  "version_number": "1.21.11+1.1",
+  "changelog_url": null,
+  "date_published": "2026-04-10T20:43:37.699241Z",
+  "downloads": 1827407,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "6MT3NzX3",
+    "hashes": {
+     "sha512": "156732558bf7c6280c8cb59160fa3842a22da196c8dd3f6fba3ef8b07367c1c793a42e928ac9d53917e1d00e7cff7f72ae13f6e5f233bd32d0db31acd8b43cbd",
+     "sha1": "a8852a320c6d1a448cfc0f7cb0369e0a3c858146"
+    },
+    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/xVevtAGn/debugify-1.21.11%2B1.1.jar",
+    "filename": "debugify-1.21.11+1.1.jar",
+    "primary": true,
+    "size": 376878,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   }
+  ]
+ },
+ {
+  "game_versions": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_or_server",
+  "id": "8Q49lnaU",
+  "project_id": "QwxR6Gcd",
+  "author_id": "nyx2i4fB",
+  "featured": false,
+  "name": "Debugify 1.21.11+1.0",
+  "version_number": "1.21.11+1.0",
+  "changelog_url": null,
+  "date_published": "2026-01-12T19:47:05.195452Z",
+  "downloads": 1974021,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "n5uu5pLC",
+    "hashes": {
+     "sha512": "04d82dd33f44ced37045f1f9a54ad4eacd70861ff74a8800f2d2df358579e6cb0ea86a34b0086b3e87026b1a0691dd6594b4fdc49f89106466eea840518beb03",
+     "sha1": "6dae08b650d3b2369c39bc815eff8e0427a41bb1"
+    },
+    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/8Q49lnaU/debugify-1.21.11%2B1.0.jar",
+    "filename": "debugify-1.21.11+1.0.jar",
+    "primary": true,
+    "size": 376651,
+    "file_type": null
+   }
+  ],
+  "dependencies": [
+   {
+    "version_id": null,
+    "project_id": "P7dR8mSH",
+    "file_name": null,
+    "dependency_type": "required"
+   },
+   {
+    "version_id": null,
+    "project_id": "mOgUt4GM",
+    "file_name": null,
+    "dependency_type": "optional"
+   },
+   {
+    "version_id": null,
+    "project_id": "1eAoo2KR",
+    "file_name": null,
+    "dependency_type": "required"
+   }
+  ]
+ }
+]

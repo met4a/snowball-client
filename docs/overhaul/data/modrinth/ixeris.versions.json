@@ -1,0 +1,3742 @@
+[
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "FjHHi7Ya",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.7.1+26.2-fabric",
+  "version_number": "4.7.1+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-14T08:18:23.188203Z",
+  "downloads": 39943,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "vyeKvjcn",
+    "hashes": {
+     "sha512": "613dd29d899e216d891bbb30baa35bb502716a833224a9d2cee9a20c86cd7cde709fd2870f2dcf23020f587a69060783691d4f4ff73f88b5c92e70c1554902b0",
+     "sha1": "9dc551e3785cc7719d026bfb2dd624388378939d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FjHHi7Ya/Ixeris-4.7.1%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.7.1+26.2-fabric.jar",
+    "primary": true,
+    "size": 771883,
+    "file_type": null
+   },
+   {
+    "id": "6vmDDRzH",
+    "hashes": {
+     "sha1": "a98ab372a6a1724855b406d92b7a5b204b82a329",
+     "sha512": "c02402c606ed784f9979a566c922f1b5d72c6f4e2d6dda4b269805a6e1c76edc7692bc7ff8e314af81aa738efd662d6477251f280d28645398d36ec8a1a33dfb"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FjHHi7Ya/Ixeris-4.7.1%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.7.1+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "kDbUt5IC",
+    "hashes": {
+     "sha1": "b601de6b445ec1890d628c1f3bd8ef9a46e336a8",
+     "sha512": "b902da511d2271faf8840d0b368cf34611a9666dcaa3ebde3da997e7fc217cfc9d28271dae01c5b0719ccb19455d3ab2bd7aa3abe9fac447eeba96bd00af2cf5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FjHHi7Ya/Ixeris-4.7.1%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.7.1+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4202,
+    "file_type": null
+   },
+   {
+    "id": "aovHcEc3",
+    "hashes": {
+     "sha1": "477bc3cbde89f4022318e413c4f96b11222ccd39",
+     "sha512": "d7c28cea8c81c0f72137cdfe42a43755723c92cda5405edabaf8228b6001b9e1e624596edbe5bb518d28911aab3f76d76684e28d7af884c8726ea1ca29e3e979"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FjHHi7Ya/Ixeris-4.7.1%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.7.1+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 76038,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.9",
+   "1.21.10",
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "MP0R3Y33",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.7.1+1.21.11-fabric",
+  "version_number": "4.7.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-14T08:18:08.505093Z",
+  "downloads": 99558,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bGbY7hPZ",
+    "hashes": {
+     "sha512": "b7f6282ff05aad44b2f6d20c0c1bc24f31ba679239463d0b77864667c85f0d115ffaaa2acd7d7e770c0f04f20e5fbd9f8814583b1de29a89b0220bef192cf793",
+     "sha1": "86aff6ae8d1437bcd371c9e4c4d507fa6e28a434"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.7.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 786384,
+    "file_type": null
+   },
+   {
+    "id": "FFYNiaXP",
+    "hashes": {
+     "sha1": "75d2744ac542e0e30941d8883551755282d17fec",
+     "sha512": "8868e84417bca721444301cfaa1e1053431a03d865250de8b059fdc71ab4c11739e37c0599eb0fca83ec4be890867fd9c658277436f5060d3fb78e22d14af696"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.7.1+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3445,
+    "file_type": null
+   },
+   {
+    "id": "ahWZXJyk",
+    "hashes": {
+     "sha1": "dd0c5609d7e1e1b55c6d345917eee9eb72fac94b",
+     "sha512": "bcca93d1f40b2d12f4b3258c64117b7376a11f15888e7ac9d35985ddf3680673dd44cb775a6695ae2090dce763db806a50c39f84cedb58fb79287b5ba933bf71"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.7.1+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4207,
+    "file_type": null
+   },
+   {
+    "id": "TfCRSW65",
+    "hashes": {
+     "sha512": "a1a441bc84cb79e2e0b492ab1fc66e05d6663f435fdc9359b48068709be90b76c93b6c02dc1b066cf3b47f57e8a7fdd8ab38b014d23c6bc730309100ed4d4ad8",
+     "sha1": "572085202255927b47f421ecb51edcfb5aa3c0f6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.7.1+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 76037,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "GHFz19oD",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.7.0+26.2-fabric",
+  "version_number": "4.7.0+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-09T15:38:26.317120Z",
+  "downloads": 126956,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "MMNYHXLo",
+    "hashes": {
+     "sha512": "faeb0674a59c84d37e48608a22dbca8863449fac21af366535aae9ec48fb2ffe6a1cf665e0f5d7742e1602cf476b7b71aac18ddfb6cdf826dbff397d1dd7a576",
+     "sha1": "2327effb6f7f36cc9a9a19d3fbc6c01c761f826f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GHFz19oD/Ixeris-4.7.0%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.7.0+26.2-fabric.jar",
+    "primary": true,
+    "size": 772364,
+    "file_type": null
+   },
+   {
+    "id": "iQONPspm",
+    "hashes": {
+     "sha512": "c02402c606ed784f9979a566c922f1b5d72c6f4e2d6dda4b269805a6e1c76edc7692bc7ff8e314af81aa738efd662d6477251f280d28645398d36ec8a1a33dfb",
+     "sha1": "a98ab372a6a1724855b406d92b7a5b204b82a329"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GHFz19oD/Ixeris-4.7.0%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.7.0+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "DujkRGVC",
+    "hashes": {
+     "sha1": "b601de6b445ec1890d628c1f3bd8ef9a46e336a8",
+     "sha512": "b902da511d2271faf8840d0b368cf34611a9666dcaa3ebde3da997e7fc217cfc9d28271dae01c5b0719ccb19455d3ab2bd7aa3abe9fac447eeba96bd00af2cf5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GHFz19oD/Ixeris-4.7.0%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.7.0+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4202,
+    "file_type": null
+   },
+   {
+    "id": "JVhbCCKI",
+    "hashes": {
+     "sha1": "4e545bd14a067379424fea63c1803ee81745cdda",
+     "sha512": "5814690748814e019435eedffe0d8fe9eb07eb971b0c99de48da1282830c989c101b8376c46458f0a564561352a616ba83b878d4a570c09f55467a52604ba5a0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GHFz19oD/Ixeris-4.7.0%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.7.0+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 76394,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.9",
+   "1.21.10",
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "13CLYR4y",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.7.0+1.21.11-fabric",
+  "version_number": "4.7.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-09T15:37:42.203755Z",
+  "downloads": 203562,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "K1iq1ngw",
+    "hashes": {
+     "sha1": "e2d34ec1ab99e4f884f131e60c7f16b5578db1bc",
+     "sha512": "e3e49fcf44f675297785caf021573814484fd1ff31e7e4f732d6007de5236b395760e2ba9b379fbc900d0ef179831bb274820476c4ca80a3f0d50d08663a3e9f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.7.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 786885,
+    "file_type": null
+   },
+   {
+    "id": "a9hGw277",
+    "hashes": {
+     "sha512": "8868e84417bca721444301cfaa1e1053431a03d865250de8b059fdc71ab4c11739e37c0599eb0fca83ec4be890867fd9c658277436f5060d3fb78e22d14af696",
+     "sha1": "75d2744ac542e0e30941d8883551755282d17fec"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.7.0+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3445,
+    "file_type": null
+   },
+   {
+    "id": "WudqWckc",
+    "hashes": {
+     "sha1": "dd0c5609d7e1e1b55c6d345917eee9eb72fac94b",
+     "sha512": "bcca93d1f40b2d12f4b3258c64117b7376a11f15888e7ac9d35985ddf3680673dd44cb775a6695ae2090dce763db806a50c39f84cedb58fb79287b5ba933bf71"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.7.0+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4207,
+    "file_type": null
+   },
+   {
+    "id": "yYhfm2Ic",
+    "hashes": {
+     "sha1": "7f2fb3a025bc4c0ff1a127082ecbfa5cad2d7c9f",
+     "sha512": "03c5bfccd1c73f70f42123e446e176268aff7c594fdcdecc188f2ba91d98be14e25df391487212c4c8ba83a8dcdec280ea50184fc3f6d146c2a5436e5a0d494d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/13CLYR4y/Ixeris-4.7.0%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.7.0+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 76393,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "qXHd9Vb4",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.11+26.2-fabric",
+  "version_number": "4.6.11+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-31T07:04:20.940893Z",
+  "downloads": 566805,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "hKHQs3IC",
+    "hashes": {
+     "sha1": "4163028d374ac1674daed4e317915445faf97c5a",
+     "sha512": "cfab4089bc5b14ced83e555c8c675c753217b199cc1e87560d04f5af303fb00fa8f8f041667204553395f91659634f99cd4309e63584e9baad63ff19a0d88adb"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/qXHd9Vb4/Ixeris-4.6.11%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.11+26.2-fabric.jar",
+    "primary": true,
+    "size": 772000,
+    "file_type": null
+   },
+   {
+    "id": "RmeVTzcb",
+    "hashes": {
+     "sha1": "186cbbc378e048d57f144712e1dd3bbdfc43dea6",
+     "sha512": "a6ef918787fd82fcae5800f20b00fa21eb802bf9b68a00c9fdc45fc86f84da2dab506e8ed5d3720ce506998c5edf3d4350cb580d47f208554dc83dd397bd925d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/qXHd9Vb4/Ixeris-4.6.11%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.11+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3441,
+    "file_type": null
+   },
+   {
+    "id": "S7tmOSah",
+    "hashes": {
+     "sha1": "02727bc53e7b296038c146a1402d8623883e78ad",
+     "sha512": "7bc09eca7211404fe0bd38869772a84b722b28c07a55c3de4bdc4459cb632c6b0b41b562486810fd8a431b33bc10c60c15370e3f132a3e84662cc072d2a671ca"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/qXHd9Vb4/Ixeris-4.6.11%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.11+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4200,
+    "file_type": null
+   },
+   {
+    "id": "xTsh4X4l",
+    "hashes": {
+     "sha1": "8e467f24cafee49443f0829d1d033be7f9d7a8ee",
+     "sha512": "549ad3526bdc43947e9dd9ba03573e15790fad392c306f4e95e382d83911c73806cb6ccd08e9689fdcaabffb00adc6b682a3dcbae1b19091d5c4b9c959378a5e"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/qXHd9Vb4/Ixeris-4.6.11%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.11+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 76051,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "RZsBMOEB",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.11+1.21.11-fabric",
+  "version_number": "4.6.11+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-31T07:03:50.937228Z",
+  "downloads": 568466,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "XDIYCzvz",
+    "hashes": {
+     "sha1": "821da405050266e18618f92b7493f590d4c3dbf5",
+     "sha512": "6756d9a77c56b834b05d483f1709cf41ac8754ce34295bec1baf87b066b42f5532703684771fb3e6a1de7e0e4d58842c1343d45579030560cdf01bfc3f027d0b"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.11+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 786367,
+    "file_type": null
+   },
+   {
+    "id": "pkPdP11F",
+    "hashes": {
+     "sha512": "8b7ed75673d6b6146861cc0ec18b149be26a3244aff811a48bfabd83e27d8c4f90757b6707f3ec5db0968a3bc23024cfe8465db44efb03b351b95245a88ff01d",
+     "sha1": "d2687a0ecf93808e977b3331e1cfa103042d6733"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.11+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "f19o0stp",
+    "hashes": {
+     "sha512": "95cb138def53b1322416f56fe8010c5981f6d6504b393b43f397361b7798553d5bd1c40a127b7e0b9ee43bc7f88c71d51ccf30e2d7c90db196eb00127e316925",
+     "sha1": "1f1f0166cc69139a580f6d9d95b4d8b58ab510d0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.11+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4205,
+    "file_type": null
+   },
+   {
+    "id": "X1h9GV6E",
+    "hashes": {
+     "sha1": "f8f2f7fc1c81c242975fc154e307934eb6ac41b5",
+     "sha512": "8cede864e72475c2ce0ba05556b4834c7daa8937cd1b0aa7923edc630a40bcf333ec81049265e4be51fc4b6cc032051df7513141c9e8fb1086fcd3808ba123ed"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.11+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 76048,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "80IWIuWt",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.10+26.2-fabric",
+  "version_number": "4.6.10+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-19T09:58:07.036607Z",
+  "downloads": 215347,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "onNMZ7ig",
+    "hashes": {
+     "sha512": "629f8fe5a50335de51d98a35cad9d5e0fea7c5fabc0e25ae952506ade9eac99fc020b360c0eb5fa1668ede5ff7175bca49d7d534c81b9ad0049fdbe023edde66",
+     "sha1": "70d94fecbaa85f3ad358eccb4c87ecd3839712a9"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/80IWIuWt/Ixeris-4.6.10%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.10+26.2-fabric.jar",
+    "primary": true,
+    "size": 771777,
+    "file_type": null
+   },
+   {
+    "id": "2m2xO5hq",
+    "hashes": {
+     "sha512": "a6ef918787fd82fcae5800f20b00fa21eb802bf9b68a00c9fdc45fc86f84da2dab506e8ed5d3720ce506998c5edf3d4350cb580d47f208554dc83dd397bd925d",
+     "sha1": "186cbbc378e048d57f144712e1dd3bbdfc43dea6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/80IWIuWt/Ixeris-4.6.10%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.10+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3441,
+    "file_type": null
+   },
+   {
+    "id": "aeMIetgg",
+    "hashes": {
+     "sha1": "02727bc53e7b296038c146a1402d8623883e78ad",
+     "sha512": "7bc09eca7211404fe0bd38869772a84b722b28c07a55c3de4bdc4459cb632c6b0b41b562486810fd8a431b33bc10c60c15370e3f132a3e84662cc072d2a671ca"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/80IWIuWt/Ixeris-4.6.10%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.10+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4200,
+    "file_type": null
+   },
+   {
+    "id": "BMoSWTZ7",
+    "hashes": {
+     "sha512": "549ad3526bdc43947e9dd9ba03573e15790fad392c306f4e95e382d83911c73806cb6ccd08e9689fdcaabffb00adc6b682a3dcbae1b19091d5c4b9c959378a5e",
+     "sha1": "8e467f24cafee49443f0829d1d033be7f9d7a8ee"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/80IWIuWt/Ixeris-4.6.10%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.10+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 76051,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "8rVRHBcq",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.10+1.21.11-fabric",
+  "version_number": "4.6.10+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-19T09:57:38.808953Z",
+  "downloads": 281325,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "4nXWRqbe",
+    "hashes": {
+     "sha512": "08337901f137bc72a6c0b35987de077a58d3d54b558662d631777f0680ca23f9f8c945facb17bda712c7cf06b9033eee6e1cceb487a90c39b7a67f470598b6c5",
+     "sha1": "c4311d4149e47285f80d351fc48d4499a76eb85c"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/8rVRHBcq/Ixeris-4.6.10%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.10+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 786149,
+    "file_type": null
+   },
+   {
+    "id": "a8kVcJwm",
+    "hashes": {
+     "sha512": "8b7ed75673d6b6146861cc0ec18b149be26a3244aff811a48bfabd83e27d8c4f90757b6707f3ec5db0968a3bc23024cfe8465db44efb03b351b95245a88ff01d",
+     "sha1": "d2687a0ecf93808e977b3331e1cfa103042d6733"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/8rVRHBcq/Ixeris-4.6.10%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.10+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "ZrNg1iAq",
+    "hashes": {
+     "sha512": "95cb138def53b1322416f56fe8010c5981f6d6504b393b43f397361b7798553d5bd1c40a127b7e0b9ee43bc7f88c71d51ccf30e2d7c90db196eb00127e316925",
+     "sha1": "1f1f0166cc69139a580f6d9d95b4d8b58ab510d0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/8rVRHBcq/Ixeris-4.6.10%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.10+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4205,
+    "file_type": null
+   },
+   {
+    "id": "8zZFnfr1",
+    "hashes": {
+     "sha512": "8cede864e72475c2ce0ba05556b4834c7daa8937cd1b0aa7923edc630a40bcf333ec81049265e4be51fc4b6cc032051df7513141c9e8fb1086fcd3808ba123ed",
+     "sha1": "f8f2f7fc1c81c242975fc154e307934eb6ac41b5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/8rVRHBcq/Ixeris-4.6.10%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.10+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 76048,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "4jBnXgZA",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.9+26.2-fabric",
+  "version_number": "4.6.9+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-18T14:54:36.722623Z",
+  "downloads": 20130,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "toZNkXZZ",
+    "hashes": {
+     "sha1": "71ea9f2ff823b4e881ad13c23366d9f944cb9a53",
+     "sha512": "f66879bd7639ab2ea95e222d9f0e6488aa29cc7c2064452c7e76b894f3ad00e23f44946ca3d0c20b45e5b0a117e391430b25aa3f1e4c1feb6908a1ced6b4bc83"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4jBnXgZA/Ixeris-4.6.9%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.9+26.2-fabric.jar",
+    "primary": true,
+    "size": 771765,
+    "file_type": null
+   },
+   {
+    "id": "1Luk1Pg8",
+    "hashes": {
+     "sha512": "a6ef918787fd82fcae5800f20b00fa21eb802bf9b68a00c9fdc45fc86f84da2dab506e8ed5d3720ce506998c5edf3d4350cb580d47f208554dc83dd397bd925d",
+     "sha1": "186cbbc378e048d57f144712e1dd3bbdfc43dea6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4jBnXgZA/Ixeris-4.6.9%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.9+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3441,
+    "file_type": null
+   },
+   {
+    "id": "sjvpHsp6",
+    "hashes": {
+     "sha512": "7bc09eca7211404fe0bd38869772a84b722b28c07a55c3de4bdc4459cb632c6b0b41b562486810fd8a431b33bc10c60c15370e3f132a3e84662cc072d2a671ca",
+     "sha1": "02727bc53e7b296038c146a1402d8623883e78ad"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4jBnXgZA/Ixeris-4.6.9%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.9+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4200,
+    "file_type": null
+   },
+   {
+    "id": "dx4ZbJen",
+    "hashes": {
+     "sha512": "549ad3526bdc43947e9dd9ba03573e15790fad392c306f4e95e382d83911c73806cb6ccd08e9689fdcaabffb00adc6b682a3dcbae1b19091d5c4b9c959378a5e",
+     "sha1": "8e467f24cafee49443f0829d1d033be7f9d7a8ee"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4jBnXgZA/Ixeris-4.6.9%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.9+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 76051,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "zFezwNOm",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.9+1.21.11-fabric",
+  "version_number": "4.6.9+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-18T14:54:24.569055Z",
+  "downloads": 6047,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "MDtP6Fpz",
+    "hashes": {
+     "sha512": "2fd20bc50fde3420f76f4511ff2612336a168067351a42ecd9766b6c555841d54f52a28f32a4975a51c605a0e52cf72bf2ed8784a6d8832e227718ecfbf2df38",
+     "sha1": "d75ed34d4952340357bf7bfd55b5389926d5c580"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/zFezwNOm/Ixeris-4.6.9%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.9+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 786135,
+    "file_type": null
+   },
+   {
+    "id": "r6yMmeW4",
+    "hashes": {
+     "sha512": "8b7ed75673d6b6146861cc0ec18b149be26a3244aff811a48bfabd83e27d8c4f90757b6707f3ec5db0968a3bc23024cfe8465db44efb03b351b95245a88ff01d",
+     "sha1": "d2687a0ecf93808e977b3331e1cfa103042d6733"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/zFezwNOm/Ixeris-4.6.9%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.9+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "rxzx11VQ",
+    "hashes": {
+     "sha512": "95cb138def53b1322416f56fe8010c5981f6d6504b393b43f397361b7798553d5bd1c40a127b7e0b9ee43bc7f88c71d51ccf30e2d7c90db196eb00127e316925",
+     "sha1": "1f1f0166cc69139a580f6d9d95b4d8b58ab510d0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/zFezwNOm/Ixeris-4.6.9%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.9+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4205,
+    "file_type": null
+   },
+   {
+    "id": "FiMg4hRd",
+    "hashes": {
+     "sha512": "8cede864e72475c2ce0ba05556b4834c7daa8937cd1b0aa7923edc630a40bcf333ec81049265e4be51fc4b6cc032051df7513141c9e8fb1086fcd3808ba123ed",
+     "sha1": "f8f2f7fc1c81c242975fc154e307934eb6ac41b5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/zFezwNOm/Ixeris-4.6.9%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.9+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 76048,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "WykVq5o6",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.8+26.2-fabric",
+  "version_number": "4.6.8+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-21T13:04:01.875250Z",
+  "downloads": 271337,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "J7BPKe04",
+    "hashes": {
+     "sha512": "61b3a8436db5574b934692fafdf5731b1ece99b562c56269d593195efa825c3707223befb5ca38ba0ac18a629d2176c709c9415a7fe8d138e0bdb3ec3707505f",
+     "sha1": "efa737f5ff00d5b7be7c60dd6e9493c49a7e09e5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/WykVq5o6/Ixeris-4.6.8%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.8+26.2-fabric.jar",
+    "primary": true,
+    "size": 762557,
+    "file_type": null
+   },
+   {
+    "id": "jctm9q6d",
+    "hashes": {
+     "sha1": "186cbbc378e048d57f144712e1dd3bbdfc43dea6",
+     "sha512": "a6ef918787fd82fcae5800f20b00fa21eb802bf9b68a00c9fdc45fc86f84da2dab506e8ed5d3720ce506998c5edf3d4350cb580d47f208554dc83dd397bd925d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/WykVq5o6/Ixeris-4.6.8%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.8+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3441,
+    "file_type": null
+   },
+   {
+    "id": "YncHdija",
+    "hashes": {
+     "sha512": "7bc09eca7211404fe0bd38869772a84b722b28c07a55c3de4bdc4459cb632c6b0b41b562486810fd8a431b33bc10c60c15370e3f132a3e84662cc072d2a671ca",
+     "sha1": "02727bc53e7b296038c146a1402d8623883e78ad"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/WykVq5o6/Ixeris-4.6.8%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.8+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4200,
+    "file_type": null
+   },
+   {
+    "id": "v6PL0rPp",
+    "hashes": {
+     "sha512": "f00a1631cc47c036e8e9531efc58e861a2464f8ff8e1312883c1c35127b1ef55dd58ed64438c9ea806b7ec4289d9fc501d4529c767476973bcb248ab2eefdea0",
+     "sha1": "7d055bc266869c73ac2b82026a0dedaade1c4156"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/WykVq5o6/Ixeris-4.6.8%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.8+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 75298,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "vdJXGhKj",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.8+1.21.11-fabric",
+  "version_number": "4.6.8+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-21T13:03:27.538419Z",
+  "downloads": 143563,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "lNovclyI",
+    "hashes": {
+     "sha1": "0824e905fc174dc69e33f99733b462dd17fee69e",
+     "sha512": "3fcdbf895e0ccbd5cb74ed2cc26ca274240c6502e0cc74e0c597ed7abdf1c259e6a64b3aa53c35058207de0a59a593bd126f731e08101dfba5c0907b6848ecf8"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/vdJXGhKj/Ixeris-4.6.8%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.8+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 776897,
+    "file_type": null
+   },
+   {
+    "id": "hVDHoUyB",
+    "hashes": {
+     "sha512": "8b7ed75673d6b6146861cc0ec18b149be26a3244aff811a48bfabd83e27d8c4f90757b6707f3ec5db0968a3bc23024cfe8465db44efb03b351b95245a88ff01d",
+     "sha1": "d2687a0ecf93808e977b3331e1cfa103042d6733"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/vdJXGhKj/Ixeris-4.6.8%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.8+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "EehjP65E",
+    "hashes": {
+     "sha512": "95cb138def53b1322416f56fe8010c5981f6d6504b393b43f397361b7798553d5bd1c40a127b7e0b9ee43bc7f88c71d51ccf30e2d7c90db196eb00127e316925",
+     "sha1": "1f1f0166cc69139a580f6d9d95b4d8b58ab510d0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/vdJXGhKj/Ixeris-4.6.8%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.8+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4205,
+    "file_type": null
+   },
+   {
+    "id": "NfQhyTgC",
+    "hashes": {
+     "sha512": "7d6ee59faeb238f46f2ce67a78e8c4d5f946093774d7249bb1eb68c3f9f9290a858a793e9375034a1f4d88547d05c3ec5cd9ea39e8e52dd52232f3d972ebf10e",
+     "sha1": "70e68713ab350fcca38533c640d08546d39b9d4c"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/vdJXGhKj/Ixeris-4.6.8%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.8+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 75295,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "cY74EbK9",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.7+26.2-fabric",
+  "version_number": "4.6.7+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-17T14:09:53.950237Z",
+  "downloads": 27290,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "RQwga0Jo",
+    "hashes": {
+     "sha1": "b6f99a32587dd65a2676abd1e496dcbe030bde2c",
+     "sha512": "e4fad7b4cae68e7aaa5c294b4a697eeedd4cd98f6c273290cb1162da61537965877b3c80f5ac6ab19e14c39470d4891a82bc3bb4c2d2282a196ce9aca939c5bc"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cY74EbK9/Ixeris-4.6.7%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.7+26.2-fabric.jar",
+    "primary": true,
+    "size": 762383,
+    "file_type": null
+   },
+   {
+    "id": "uM5G6KzI",
+    "hashes": {
+     "sha512": "a6ef918787fd82fcae5800f20b00fa21eb802bf9b68a00c9fdc45fc86f84da2dab506e8ed5d3720ce506998c5edf3d4350cb580d47f208554dc83dd397bd925d",
+     "sha1": "186cbbc378e048d57f144712e1dd3bbdfc43dea6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cY74EbK9/Ixeris-4.6.7%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.7+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3441,
+    "file_type": null
+   },
+   {
+    "id": "uJcCcNau",
+    "hashes": {
+     "sha512": "7bc09eca7211404fe0bd38869772a84b722b28c07a55c3de4bdc4459cb632c6b0b41b562486810fd8a431b33bc10c60c15370e3f132a3e84662cc072d2a671ca",
+     "sha1": "02727bc53e7b296038c146a1402d8623883e78ad"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cY74EbK9/Ixeris-4.6.7%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.7+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4200,
+    "file_type": null
+   },
+   {
+    "id": "HprCe0Kg",
+    "hashes": {
+     "sha1": "402ae3ba7c6a85438916a9ed1b347eacb94b9272",
+     "sha512": "a548fe3870a8105aa9b7363395928dce5e5ef4918bb59c0257c108165b1cda278fcf12b2f4e9790bc4e0e4c78961ca2d1ae1a4132cc2e323cd17e4b7ec3dd50c"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cY74EbK9/Ixeris-4.6.7%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.7+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 75273,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "Ag1UtumI",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.7+1.21.11-fabric",
+  "version_number": "4.6.7+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-17T14:09:35.484109Z",
+  "downloads": 39664,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "COm8RnEC",
+    "hashes": {
+     "sha512": "43c5106b75f8fe67ba6c5cdcc27c9d491ab6abfbd64a79ccd23c3e73dc74b721a579db53c3e173b4a29288351c361ccf80f6c98ba93264dd561dff02c77ad3d1",
+     "sha1": "8bb799621d2d9b2ff69cb6b5e13915165cb915dc"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ag1UtumI/Ixeris-4.6.7%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.7+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 776730,
+    "file_type": null
+   },
+   {
+    "id": "QawnDVkv",
+    "hashes": {
+     "sha512": "8b7ed75673d6b6146861cc0ec18b149be26a3244aff811a48bfabd83e27d8c4f90757b6707f3ec5db0968a3bc23024cfe8465db44efb03b351b95245a88ff01d",
+     "sha1": "d2687a0ecf93808e977b3331e1cfa103042d6733"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ag1UtumI/Ixeris-4.6.7%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.7+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "9mtuj9mS",
+    "hashes": {
+     "sha1": "1f1f0166cc69139a580f6d9d95b4d8b58ab510d0",
+     "sha512": "95cb138def53b1322416f56fe8010c5981f6d6504b393b43f397361b7798553d5bd1c40a127b7e0b9ee43bc7f88c71d51ccf30e2d7c90db196eb00127e316925"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ag1UtumI/Ixeris-4.6.7%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.7+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4205,
+    "file_type": null
+   },
+   {
+    "id": "gawfNN44",
+    "hashes": {
+     "sha1": "be6d2cd01707df72a785334d441ae8eb9c63efba",
+     "sha512": "ee2d18897b9b9831e78fa2529842fd4ce660a72e176e45f5d2449cdbebec4e9307de4df66045bce387c5fe45b5ba891b3ce459fe1810c3aa7376e8d6b02dfd80"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ag1UtumI/Ixeris-4.6.7%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.7+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 75270,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "4d9r3TP7",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.6+26.2-fabric",
+  "version_number": "4.6.6+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-17T06:22:16.328905Z",
+  "downloads": 5194,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "zqee1Evi",
+    "hashes": {
+     "sha512": "e5c52a080532996e7ba4aaf536246ee089e5f7fbf05379351c96535ee56c50994cbeb0abaf65f0555953967cd9592b7a02eaf860fc1878933c825a10b7c1736a",
+     "sha1": "c36dfd4ed27bf92449b606af352916c70c5694d2"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4d9r3TP7/Ixeris-4.6.6%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.6+26.2-fabric.jar",
+    "primary": true,
+    "size": 761834,
+    "file_type": null
+   },
+   {
+    "id": "GnPcTCeQ",
+    "hashes": {
+     "sha512": "a6ef918787fd82fcae5800f20b00fa21eb802bf9b68a00c9fdc45fc86f84da2dab506e8ed5d3720ce506998c5edf3d4350cb580d47f208554dc83dd397bd925d",
+     "sha1": "186cbbc378e048d57f144712e1dd3bbdfc43dea6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4d9r3TP7/Ixeris-4.6.6%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.6+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3441,
+    "file_type": null
+   },
+   {
+    "id": "HXrFVY4g",
+    "hashes": {
+     "sha512": "7bc09eca7211404fe0bd38869772a84b722b28c07a55c3de4bdc4459cb632c6b0b41b562486810fd8a431b33bc10c60c15370e3f132a3e84662cc072d2a671ca",
+     "sha1": "02727bc53e7b296038c146a1402d8623883e78ad"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4d9r3TP7/Ixeris-4.6.6%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.6+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4200,
+    "file_type": null
+   },
+   {
+    "id": "YeVWc9YV",
+    "hashes": {
+     "sha1": "0942454320a0599c6fa0318431db6617b37564ed",
+     "sha512": "ab94e1b140d72c0df4bd6101b0ca8a51cc6ee739ebc13839df4d2a1257f3146b3005688ce6ffd3328a35958e016de80f94c336c5252a5ff6cd7054fed522ac93"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/4d9r3TP7/Ixeris-4.6.6%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.6+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 75237,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "mypeMFot",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.6+1.21.11-fabric",
+  "version_number": "4.6.6+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-09-17T06:21:39.200915Z",
+  "downloads": 2441,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "1VnMKaJU",
+    "hashes": {
+     "sha1": "6489061ed8bbc60d6f303260398a08fb13006935",
+     "sha512": "1742810f0aab147bf8cecd66a2c07604f2f7978e70bc5be7615f48eb86327a78947188df9256694135ccc2eaa367b0b8d2a6cb27364152555ecd1621c4f4f7fd"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/mypeMFot/Ixeris-4.6.6%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.6+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 776194,
+    "file_type": null
+   },
+   {
+    "id": "WXJwDmvP",
+    "hashes": {
+     "sha1": "d2687a0ecf93808e977b3331e1cfa103042d6733",
+     "sha512": "8b7ed75673d6b6146861cc0ec18b149be26a3244aff811a48bfabd83e27d8c4f90757b6707f3ec5db0968a3bc23024cfe8465db44efb03b351b95245a88ff01d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/mypeMFot/Ixeris-4.6.6%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.6+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3443,
+    "file_type": null
+   },
+   {
+    "id": "PJQFBRtF",
+    "hashes": {
+     "sha512": "95cb138def53b1322416f56fe8010c5981f6d6504b393b43f397361b7798553d5bd1c40a127b7e0b9ee43bc7f88c71d51ccf30e2d7c90db196eb00127e316925",
+     "sha1": "1f1f0166cc69139a580f6d9d95b4d8b58ab510d0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/mypeMFot/Ixeris-4.6.6%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.6+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4205,
+    "file_type": null
+   },
+   {
+    "id": "dVPJXjIZ",
+    "hashes": {
+     "sha512": "3a5d14507d5c173a803b82233e0cac065d0896aa58e9058f54b6883a56ccb487b97e2916fb42f14c406c70cc5e646af2ec76ec7fcf050582a37cd8460e62127a",
+     "sha1": "38e9847a4d057b4f56309cd5a1f8797fea4aee53"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/mypeMFot/Ixeris-4.6.6%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.6+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 75230,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "9MSHd6Gs",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.5+26.2-fabric",
+  "version_number": "4.6.5+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-15T01:32:24.028280Z",
+  "downloads": 1131675,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "cxUsXvax",
+    "hashes": {
+     "sha1": "a1bc4734ed58a29eea8384595953d0acea3146fa",
+     "sha512": "9bed81365f7677fc7e91219823f7dad1b352f1200bc34e2035b3adb808d5a92d53de8028219f4f98f962107ef05be26db5e537f4d98602dba8afcae20c1910b9"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/9MSHd6Gs/Ixeris-4.6.5%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.5+26.2-fabric.jar",
+    "primary": true,
+    "size": 761542,
+    "file_type": null
+   },
+   {
+    "id": "y3yDbx6L",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/9MSHd6Gs/Ixeris-4.6.5%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.5+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "5OEgxG0k",
+    "hashes": {
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79",
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/9MSHd6Gs/Ixeris-4.6.5%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.5+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "MZyFiMwb",
+    "hashes": {
+     "sha512": "37514034a937a2ea88118b1ca53a1a5a7feb4ce73cd8635b4e65081d38d56e1ee113bd47617218a663d557fb724a6d698f6e899608c8aa410fc4f3a665384848",
+     "sha1": "88195960fefea5c7910e8f1dbb7a09fdb9888450"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/9MSHd6Gs/Ixeris-4.6.5%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.5+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 75013,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "FZtQBhbH",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.5+1.21.11-fabric",
+  "version_number": "4.6.5+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-15T01:31:58.435918Z",
+  "downloads": 474440,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "jcjk22g8",
+    "hashes": {
+     "sha1": "a979244f3364e7a5734858b8eadeb7cd55b513c1",
+     "sha512": "99590895cd3bd375e41676397361e144fcae36232d81b4f4eb9ea70a98c1bb080ec174cd992b086e62e39b84ff812f2ff46ed83660715a9ff93ca9a44163c5ac"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FZtQBhbH/Ixeris-4.6.5%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.5+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 775796,
+    "file_type": null
+   },
+   {
+    "id": "IhG0mxYu",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FZtQBhbH/Ixeris-4.6.5%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.5+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "zPH3CG3t",
+    "hashes": {
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606",
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FZtQBhbH/Ixeris-4.6.5%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.5+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "W9r96fak",
+    "hashes": {
+     "sha512": "8f9b98131fff5a293807824701bb0126f6198847ac978e63f586840e48ced6c5332e3139af04119d0ceb6d5ec2a5d244e3e46f81fdc676b6a1379fb5ede82e1e",
+     "sha1": "089dae1c59e548dc46470e7e57fa1bf31b9fee24"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/FZtQBhbH/Ixeris-4.6.5%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.5+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 75005,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "C5NxORJV",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.4+26.2-fabric",
+  "version_number": "4.6.4+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-14T08:35:09.482007Z",
+  "downloads": 6467,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "FCrPGU3b",
+    "hashes": {
+     "sha512": "6ba93092ed18319e27d8f92548d3e2f3c2a26d035d6129ea24ee7c61c82118faa53e39496f7adb3ea5d9e4fc3668a417eefa3d608b9b7899a9d08838b2ddb2c4",
+     "sha1": "966bf1d0637fbde95a7bb1a4d61f58085d2b51c1"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/C5NxORJV/Ixeris-4.6.4%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.4+26.2-fabric.jar",
+    "primary": true,
+    "size": 761686,
+    "file_type": null
+   },
+   {
+    "id": "cVAZkYiX",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/C5NxORJV/Ixeris-4.6.4%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.4+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "LiedOoHI",
+    "hashes": {
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43",
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/C5NxORJV/Ixeris-4.6.4%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.4+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "8fjcFsrp",
+    "hashes": {
+     "sha512": "69ee19e9741f56e80b7241a421daf218e1b7c4f7269e7dd18566e525104a626a852197db14767b3086c387b9769ec4b30efbef7f1c9ed30b50a352c1ac3ac21e",
+     "sha1": "c105588f24564663bb4e635aaac07714de329f1a"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/C5NxORJV/Ixeris-4.6.4%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.4+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 75016,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "COWB1wVj",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.4+1.21.11-fabric",
+  "version_number": "4.6.4+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-14T08:34:51.261557Z",
+  "downloads": 3508,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "YdmlZWqc",
+    "hashes": {
+     "sha1": "30c186808fce8be7b9e2b5f79482068fd8462396",
+     "sha512": "56c61eca174f585ecadd479c6e982232abc46465368b972b77c89ae22600768955781a8b0dbd5dd6af2b1ce0dde21f201e7249aac914e4120410f94c9c1d6920"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/COWB1wVj/Ixeris-4.6.4%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.4+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 775958,
+    "file_type": null
+   },
+   {
+    "id": "HK1AEEjo",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/COWB1wVj/Ixeris-4.6.4%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.4+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "Hi8ERTpy",
+    "hashes": {
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606",
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/COWB1wVj/Ixeris-4.6.4%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.4+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "atN7fCgW",
+    "hashes": {
+     "sha512": "be7c069bfd659338b3598ce8a6342b1e2c6f253f4747b064508cd655da33dc4e54661ce13f822fa022e82e92d4e629dd295cf421201b97baa2fd46c7262fc0e4",
+     "sha1": "ad6b931965abc23c48e4c259f4795fcad21df122"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/COWB1wVj/Ixeris-4.6.4%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.4+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 75008,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "uqfhVAnL",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.3+26.2-fabric",
+  "version_number": "4.6.3+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-12T07:09:20.277258Z",
+  "downloads": 14120,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "AoVQqsXQ",
+    "hashes": {
+     "sha1": "3a6f63e7fedc225d69c849504a090bd0107357fe",
+     "sha512": "f01b4c16f450154373876911813814d5dd5ceac5a6650086fe8c08234746a4b75281b604125b08ed3c936ed8c5bd704b8a2dad694f64b2a8f81dd284ced0a0d5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/uqfhVAnL/Ixeris-4.6.3%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.3+26.2-fabric.jar",
+    "primary": true,
+    "size": 761710,
+    "file_type": null
+   },
+   {
+    "id": "NA6iraMM",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/uqfhVAnL/Ixeris-4.6.3%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.3+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "6xlhZVCv",
+    "hashes": {
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43",
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/uqfhVAnL/Ixeris-4.6.3%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.3+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "OcLAkSnB",
+    "hashes": {
+     "sha1": "06c1cb2f37c33c4bc9c80b8e61be6f9f7ebd908a",
+     "sha512": "e89be126dc4675356a92e5a33ddf260a3afad2dec489faf5a134c0431fe9ead621449eb08bf3f4d6d920147c6457af09207f9dd2d368ebb85ee92eeff4f94cdb"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/uqfhVAnL/Ixeris-4.6.3%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.3+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 75126,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "gsbpCAjN",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.3+1.21.11-fabric",
+  "version_number": "4.6.3+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-12T07:08:58.550824Z",
+  "downloads": 17275,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "cI8IpDQb",
+    "hashes": {
+     "sha512": "e70e31d2a742fe3198277a36ce6cb40eaad41ae66c6260387f40d04ebc5fdefd1bf9db772cae985f2a4fe60e068f7482e43d5c00d2b51a9c56dd4356e06a6620",
+     "sha1": "f83257b1345d9cb6c9ecfb66609df105cb37b656"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/gsbpCAjN/Ixeris-4.6.3%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.3+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 775982,
+    "file_type": null
+   },
+   {
+    "id": "VPW7BfwE",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/gsbpCAjN/Ixeris-4.6.3%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.3+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "nOpXAPS3",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/gsbpCAjN/Ixeris-4.6.3%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.3+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "OgelvqeA",
+    "hashes": {
+     "sha512": "6802b3c9659584c3a07cc185f50147e6b68c4afdba49000aa5e83fb01d53c6882b985fd7ae7bd1275c63ba0b31a75fc34837c3454db20e2df76cb7618f3161c5",
+     "sha1": "1b9e98424397000c371e7d1b27086554524ce970"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/gsbpCAjN/Ixeris-4.6.3%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.3+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 75118,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "B6Z4jE2K",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.2+26.2-fabric",
+  "version_number": "4.6.2+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-01T07:01:14.655921Z",
+  "downloads": 465557,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "j6kvKiWu",
+    "hashes": {
+     "sha512": "696ebb93e78b90e4599e5b6bbd1012ceb3fff69e66617fa042e290ea4917ea9fa598a9a07febd8bd1f4c7908794026a3653f5c523c3255b4ebef8a5def37a74c",
+     "sha1": "59bbe18b92f0f2e2aed69ca8ac6ba33cf2901b8d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/B6Z4jE2K/Ixeris-4.6.2%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.2+26.2-fabric.jar",
+    "primary": true,
+    "size": 757485,
+    "file_type": null
+   },
+   {
+    "id": "SYRF1O4Y",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/B6Z4jE2K/Ixeris-4.6.2%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.2+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "AdMb8hrA",
+    "hashes": {
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79",
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/B6Z4jE2K/Ixeris-4.6.2%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.2+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "QgaqPBmS",
+    "hashes": {
+     "sha1": "c3be07f9b61d2759b4bf1c4e9c07c83a429f7783",
+     "sha512": "c8568e4d186164816a02bda1993383f19dbeda841cfe6742c932f8a8787da2b7fc8eab4d679a605226225bc40ecfdb26b896c58685630de4ac381b3aa3738391"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/B6Z4jE2K/Ixeris-4.6.2%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.2+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 73832,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "m98gW2Nm",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.2+1.21.11-fabric",
+  "version_number": "4.6.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-08-01T07:00:24.698557Z",
+  "downloads": 68815,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "HpKgMoWg",
+    "hashes": {
+     "sha1": "7331eaa7db767675bc8d0472ad77dd153c6ee571",
+     "sha512": "1cf6502cef65a78a931ccad1ab0671aed405fa9900ba9334997fb68e4e25ca5a2ed26210ef6596d792ca17419c53edcfe2bd1481358fbe6c2415f5d0e40c7ad6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/m98gW2Nm/Ixeris-4.6.2%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 771644,
+    "file_type": null
+   },
+   {
+    "id": "kikYu8lE",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/m98gW2Nm/Ixeris-4.6.2%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.2+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "plkLbMII",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/m98gW2Nm/Ixeris-4.6.2%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.2+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "lCgKpxUH",
+    "hashes": {
+     "sha512": "50a7bac6ccc44eb4d020a3d7565f3061e5602eef83a4ffbb4478d99de83861a76cb32f555ffdd5fe5839cc12ba7550b8315613937d2b1a68e631bbe34a4d5c39",
+     "sha1": "0d733cc393a988d9c903ba88cd36ed817e895944"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/m98gW2Nm/Ixeris-4.6.2%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.2+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 73824,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "6I2BEXfJ",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.1+26.2-fabric",
+  "version_number": "4.6.1+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-26T23:21:34.276207Z",
+  "downloads": 85531,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "WVt31hTZ",
+    "hashes": {
+     "sha1": "e3151b0b6376d8d66bb0d6c3374b7ef90546817e",
+     "sha512": "86f9141fce8c34659f93f0b4074e0e848bd6bba9785d9be4f030e542d0b56823252a3aede040415bbe12d543e05e49ea032a6f878ae668eba66f1bc41bdca2fd"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6I2BEXfJ/Ixeris-4.6.1%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.1+26.2-fabric.jar",
+    "primary": true,
+    "size": 752087,
+    "file_type": null
+   },
+   {
+    "id": "qcO7tvRA",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6I2BEXfJ/Ixeris-4.6.1%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.1+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "eOcELz77",
+    "hashes": {
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43",
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6I2BEXfJ/Ixeris-4.6.1%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.1+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "3kfgIxZd",
+    "hashes": {
+     "sha1": "f4375ab1031ad67435fa2a24f03a00783fee972c",
+     "sha512": "3e87dacd3fe4bb230b51ef5bc412a290395c9dcd201cbf82f75f7792efc12aa70be72c3f82e047cfbfd138533f5d3ea3dd4acfd9f539108d11c5e41dc3983cf3"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6I2BEXfJ/Ixeris-4.6.1%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.1+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 74138,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "cPjQ4MEa",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.1+1.21.11-fabric",
+  "version_number": "4.6.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-26T23:21:27.260747Z",
+  "downloads": 24514,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ZdOJXUFk",
+    "hashes": {
+     "sha1": "a491dec825e4890edd9fd2252ea66e7c8033b0da",
+     "sha512": "6e9fd79a6b9b7f5e9bea4a545da961ba3f92212a234cf74c1a4362602577872f97eaf73ccc37b887da14b218a628425526590d84deff67649e17a9e2ba7209b6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cPjQ4MEa/Ixeris-4.6.1%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 766238,
+    "file_type": null
+   },
+   {
+    "id": "GPtniYVn",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cPjQ4MEa/Ixeris-4.6.1%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.1+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "XG6bt0Cy",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cPjQ4MEa/Ixeris-4.6.1%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.1+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "t8yAzvmK",
+    "hashes": {
+     "sha512": "747690f5a4cb97ddb2e8288ed52f6fb3eb81d0f64fdd795785cb5eb562a2ad91c7de2dd56136df594b97ceb9008bbd0239e4bb2c115c6f9330bab7449a6d5a0c",
+     "sha1": "0e77bafa7e5700e09628085f9e682325d4679751"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/cPjQ4MEa/Ixeris-4.6.1%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.1+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 74135,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "2EZgq9zW",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.0+26.2-fabric",
+  "version_number": "4.6.0+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-26T14:10:21.713634Z",
+  "downloads": 3027,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Q332j8Gt",
+    "hashes": {
+     "sha512": "d70729cd80a3262344f1e38f4ebc45757c8fed2f4a28b2e671cb5c9969a50a22be85f6ac9a275d920b61517292d28347e5af677457c677932d4df3d562b4c3b4",
+     "sha1": "30a211802663b4ca388635d837be71f69d41b21a"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/2EZgq9zW/Ixeris-4.6.0%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.6.0+26.2-fabric.jar",
+    "primary": true,
+    "size": 751620,
+    "file_type": null
+   },
+   {
+    "id": "RVzJ9y30",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/2EZgq9zW/Ixeris-4.6.0%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.0+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "oiqsuaGI",
+    "hashes": {
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79",
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/2EZgq9zW/Ixeris-4.6.0%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.6.0+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "YGsuZTaj",
+    "hashes": {
+     "sha1": "f4375ab1031ad67435fa2a24f03a00783fee972c",
+     "sha512": "3e87dacd3fe4bb230b51ef5bc412a290395c9dcd201cbf82f75f7792efc12aa70be72c3f82e047cfbfd138533f5d3ea3dd4acfd9f539108d11c5e41dc3983cf3"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/2EZgq9zW/Ixeris-4.6.0%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.6.0+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 74138,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "fi0u9xJB",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.6.0+1.21.11-fabric",
+  "version_number": "4.6.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-26T14:09:48.986158Z",
+  "downloads": 1620,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "CDLZVnEM",
+    "hashes": {
+     "sha512": "3ab4b79b9ff43be73f0a5ff5a33f7efe569626e6065b82edba9e302437effaa6f6ebec051b3571f62824fe2aaacc3f6ece5bd887761e25f0563a8811bc17f1db",
+     "sha1": "e7b9ef45c3d37c8628197f48d5b14d55a88296c0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/fi0u9xJB/Ixeris-4.6.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.6.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 765750,
+    "file_type": null
+   },
+   {
+    "id": "oOmG8FkM",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/fi0u9xJB/Ixeris-4.6.0%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.6.0+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "ysy0dggi",
+    "hashes": {
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606",
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/fi0u9xJB/Ixeris-4.6.0%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.6.0+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "jmmk7eiD",
+    "hashes": {
+     "sha512": "747690f5a4cb97ddb2e8288ed52f6fb3eb81d0f64fdd795785cb5eb562a2ad91c7de2dd56136df594b97ceb9008bbd0239e4bb2c115c6f9330bab7449a6d5a0c",
+     "sha1": "0e77bafa7e5700e09628085f9e682325d4679751"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/fi0u9xJB/Ixeris-4.6.0%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.6.0+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 74135,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2",
+   "26.3-snapshot-1",
+   "26.3-snapshot-2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "6Tdp16jL",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.5.2+26.2-fabric",
+  "version_number": "4.5.2+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-07T03:45:12.974536Z",
+  "downloads": 749764,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "y4vOA1xH",
+    "hashes": {
+     "sha512": "af9cd263f269ef3802e132facba268ee8acdeacd12341da6333e8269362b29ef701320a46de04cfaa106f58e1c1b81242d9012b5734ef262c02f8f3dabeca383",
+     "sha1": "1cfec7dc36cd16414cec5c50ffe29fcf5de124cb"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6Tdp16jL/Ixeris-4.5.2%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.5.2+26.2-fabric.jar",
+    "primary": true,
+    "size": 711062,
+    "file_type": null
+   },
+   {
+    "id": "S0TNtada",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6Tdp16jL/Ixeris-4.5.2%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.5.2+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "gwFKNuZs",
+    "hashes": {
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79",
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6Tdp16jL/Ixeris-4.5.2%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.5.2+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "1ICYkonM",
+    "hashes": {
+     "sha1": "78cfd94ff8960b425cb9449eea043cacbb594e9b",
+     "sha512": "b33f2cc32442ec6512520c13b6f10aac98ea69375e3f10e027252bdd4440af5ba2302c48986ff932ca76582dc8a8a0d1cae749cf99893d12aef2296c5cdff843"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/6Tdp16jL/Ixeris-4.5.2%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.5.2+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 64017,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "pVkPZGzG",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.5.2+1.21.11-fabric",
+  "version_number": "4.5.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-07-07T03:45:01.666264Z",
+  "downloads": 180787,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "t1Xh9uKT",
+    "hashes": {
+     "sha512": "6be28a4cc101cc88458f8d4d386b91336cbef5ddd03d9ee2fdf819a2de6c2a802c95c96b9058b116d305219bfc02bd4eb0749a57534ecc52f265803f05e0152e",
+     "sha1": "64da6c204a1a2af10b189dc96d15837e496e41c2"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/pVkPZGzG/Ixeris-4.5.2%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.5.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 724107,
+    "file_type": null
+   },
+   {
+    "id": "zZAa4xhp",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/pVkPZGzG/Ixeris-4.5.2%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.5.2+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "9lqMyaaG",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/pVkPZGzG/Ixeris-4.5.2%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.5.2+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "UYjjvHNj",
+    "hashes": {
+     "sha512": "abddc7a92b2786ae724553da2af3af7c656b3f30f1b93aa694874d550936cac84ddb31a9960387c385c7907a7665f5bbc84d29f43ee01910f84e27e613a079df",
+     "sha1": "82c80c2b60d2472cd6d0cbc8e241a13a4cba60e4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/pVkPZGzG/Ixeris-4.5.2%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.5.2+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 64016,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2",
+   "26.3-snapshot-1"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "ulG3xSjz",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.5.1+26.2-fabric",
+  "version_number": "4.5.1+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-21T22:48:54.357260Z",
+  "downloads": 508818,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ACQzNlbm",
+    "hashes": {
+     "sha512": "bf11eae718cd3a9dcccb08c43c874583291d69ee023bb2a3b772f9eea0bc402737c5fe7a85b89410c8be5ec9fedc00de19478f353ab42b5489368fa281d025b7",
+     "sha1": "2f465ff728e7b4efd9bc206bf452dbae2ca90a57"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ulG3xSjz/Ixeris-4.5.1%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.5.1+26.2-fabric.jar",
+    "primary": true,
+    "size": 709643,
+    "file_type": null
+   },
+   {
+    "id": "rctfFigQ",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ulG3xSjz/Ixeris-4.5.1%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.5.1+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "MKLqSZt7",
+    "hashes": {
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43",
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ulG3xSjz/Ixeris-4.5.1%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.5.1+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "GPuTdqfn",
+    "hashes": {
+     "sha512": "5af7255436c470c723224cd0caba6e48383d33c906cb4836260e279764e56dd0fb9fe061fdeccd2d9a70a78020785e8036a7076e3763fca93dbf2dc9ba60a84e",
+     "sha1": "4f6f2c1de94a701cc102020ec9021a2ff815b0e3"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ulG3xSjz/Ixeris-4.5.1%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.5.1+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 63042,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "W2pqKeWq",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.5.1+1.21.11-fabric",
+  "version_number": "4.5.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-21T22:48:42.185378Z",
+  "downloads": 129388,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "evjYQE5M",
+    "hashes": {
+     "sha1": "f015044347a81af6e749047d0354c999cf3e17d5",
+     "sha512": "9298868308d97c17938f387fee88bc16244b2fc112e6d07d4dfe80d5e6fae74beacd49bb419b01de8b39769decc4a3dcef1fa338e7ce43cf1d92256986a26ac1"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/W2pqKeWq/Ixeris-4.5.1%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.5.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 723353,
+    "file_type": null
+   },
+   {
+    "id": "2PKe45yn",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/W2pqKeWq/Ixeris-4.5.1%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.5.1+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "Zrm89KFs",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/W2pqKeWq/Ixeris-4.5.1%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.5.1+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "Gy9cdEgR",
+    "hashes": {
+     "sha512": "ba23962538c7fdb1d487ad35cb5fa9d8427fc848afd0f60b4000ca02f806d2d1f6dd43c71171b2e61bac6d80c1366ab0cd0541590e51e48770ab37bb5dcbe5d5",
+     "sha1": "64d438957c5061f6f428a30d57dc9a1526c8843a"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/W2pqKeWq/Ixeris-4.5.1%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.5.1+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 63035,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "hb4Jejhw",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.5.0+26.2-fabric",
+  "version_number": "4.5.0+26.2-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-17T02:48:31.445539Z",
+  "downloads": 140458,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "SS5yhW0c",
+    "hashes": {
+     "sha512": "d7a47fb9b94ce738057c06416cf485cedaf468862a5636fc0c521357c04687c59a8bd4272fc05e0e267ae2a7bb4916d32aed69ab72b3d4d510005d7d495f165d",
+     "sha1": "fca2265b926289d47379cb21dacd7905dd31ce90"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/hb4Jejhw/Ixeris-4.5.0%2B26.2-fabric.jar",
+    "filename": "Ixeris-4.5.0+26.2-fabric.jar",
+    "primary": true,
+    "size": 709618,
+    "file_type": null
+   },
+   {
+    "id": "RKIJo9nZ",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/hb4Jejhw/Ixeris-4.5.0%2B26.2-fabric-api-sources.jar",
+    "filename": "Ixeris-4.5.0+26.2-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "7qKVh0JC",
+    "hashes": {
+     "sha512": "08f872e7bebd9c96112e24ef867b348fbc90d4ed3fda99168741ec8baff6d7df7d609098d74435cda074e5ae4e9349833601ef2c58269dc3f2567d300abe7c43",
+     "sha1": "b06233f73bd4f9ec58459d4924abf478a4546b79"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/hb4Jejhw/Ixeris-4.5.0%2B26.2-fabric-api.jar",
+    "filename": "Ixeris-4.5.0+26.2-fabric-api.jar",
+    "primary": false,
+    "size": 4128,
+    "file_type": null
+   },
+   {
+    "id": "uqxpwEDY",
+    "hashes": {
+     "sha1": "4f6f2c1de94a701cc102020ec9021a2ff815b0e3",
+     "sha512": "5af7255436c470c723224cd0caba6e48383d33c906cb4836260e279764e56dd0fb9fe061fdeccd2d9a70a78020785e8036a7076e3763fca93dbf2dc9ba60a84e"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/hb4Jejhw/Ixeris-4.5.0%2B26.2-fabric-sources.jar",
+    "filename": "Ixeris-4.5.0+26.2-fabric-sources.jar",
+    "primary": false,
+    "size": 63042,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "NRqvLAwx",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.5.0+1.21.11-fabric",
+  "version_number": "4.5.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-17T02:47:57.473628Z",
+  "downloads": 70481,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "W3Obu3A9",
+    "hashes": {
+     "sha512": "103975d62cbdcfe183422ead1a18b6ccc8d39ba83ed8b09ac35268238b6bf27db8cb45ae2af3c804c0559f0a80df15c6cdafb89c10f8b96047d85b4eff3d6999",
+     "sha1": "f0cd9d182c3a5af46ed25f811e391f832db21922"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/NRqvLAwx/Ixeris-4.5.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.5.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 723329,
+    "file_type": null
+   },
+   {
+    "id": "YBDxuQzn",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/NRqvLAwx/Ixeris-4.5.0%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.5.0+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "iuk8AXGm",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/NRqvLAwx/Ixeris-4.5.0%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.5.0+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "rXZaDCqj",
+    "hashes": {
+     "sha1": "64d438957c5061f6f428a30d57dc9a1526c8843a",
+     "sha512": "ba23962538c7fdb1d487ad35cb5fa9d8427fc848afd0f60b4000ca02f806d2d1f6dd43c71171b2e61bac6d80c1366ab0cd0541590e51e48770ab37bb5dcbe5d5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/NRqvLAwx/Ixeris-4.5.0%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.5.0+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 63035,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "1dSNY4rQ",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.4.4+1.21.11-fabric",
+  "version_number": "4.4.4+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-13T23:11:20.499556Z",
+  "downloads": 141076,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Z3kXKei8",
+    "hashes": {
+     "sha1": "f936d7a445877db9c279a032c6cf91fdf51eedcb",
+     "sha512": "bebe65870e0eb7ecf1c6432829de78e6c4048c7920437cb3d1f8e3eee9368677789da5025f11858c19e71f5b001844d9fcc7e283c4fd17ac016adf589a8af724"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1dSNY4rQ/Ixeris-4.4.4%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.4.4+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 725773,
+    "file_type": null
+   },
+   {
+    "id": "S9IeFOhI",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1dSNY4rQ/Ixeris-4.4.4%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.4.4+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "Xv5wH1Ir",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1dSNY4rQ/Ixeris-4.4.4%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.4.4+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "2cFWQJp9",
+    "hashes": {
+     "sha1": "6320912584f0075d7d1f5bcbd4ef362978908754",
+     "sha512": "b45c01dfb8caa9b7cf1eeb282456e7bf6343cbd65124112887731b0a45363136306c1b14e7f49ff76c89c1a6e031becc75224efa3b886c60e493ef064652c45b"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1dSNY4rQ/Ixeris-4.4.4%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.4.4+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 62701,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "Ihf3JRaY",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.4.2+1.21.11-fabric",
+  "version_number": "4.4.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-11T21:56:45.607076Z",
+  "downloads": 32366,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "LvSP4HtZ",
+    "hashes": {
+     "sha1": "d4018da91f9094d4ec9f96fcd35075f525f901ec",
+     "sha512": "a2d1aa9f2576884161ca12a321c5d8ee838aed06393b1e32fe34a4514da3e57c6e6c336ef5523a5fe371a3dab8da83a3e890489dd360bd48087b280871cf81a6"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ihf3JRaY/Ixeris-4.4.2%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.4.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 722788,
+    "file_type": null
+   },
+   {
+    "id": "NpT5PYxb",
+    "hashes": {
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4",
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ihf3JRaY/Ixeris-4.4.2%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.4.2+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "TsA2IhpS",
+    "hashes": {
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be",
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ihf3JRaY/Ixeris-4.4.2%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.4.2+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "sVLcgwlx",
+    "hashes": {
+     "sha1": "5db86478e6a865e924be312785dbba0cba378c03",
+     "sha512": "e4b17133206f597dcdb2ec96e3f0e6ba427a3367e8bc992a132e25b71e9d0326ff1d5fcd6fc173e601bda012afbeec354aed1c7ff051dac61e18b833fe8ac312"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Ihf3JRaY/Ixeris-4.4.2%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.4.2+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 62425,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "1loOWlT8",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.4.1+1.21.11-fabric",
+  "version_number": "4.4.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-06-03T06:37:49.861935Z",
+  "downloads": 579763,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "KDqpCYBI",
+    "hashes": {
+     "sha1": "fa4256dbb20c1e062fce6810a607602bc29a668b",
+     "sha512": "1209b7b7011c01d3d6a6778aafb3b96a62c92260695b3813178d67898c1d7cb8e1d7c743fe736daa23b8968b4314e80b642a73177c075b7cc06c04c16e3adbd5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1loOWlT8/Ixeris-4.4.1%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.4.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 723020,
+    "file_type": null
+   },
+   {
+    "id": "HfZt2C7z",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1loOWlT8/Ixeris-4.4.1%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.4.1+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "MFNeCoFX",
+    "hashes": {
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606",
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1loOWlT8/Ixeris-4.4.1%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.4.1+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "aYf80Xhj",
+    "hashes": {
+     "sha512": "8ffc6b2eb2da3cd716799fcbc10db64882196628f57de39638bcb9e582403e6703d9d544302dda46ee93fba3a5b8811b823eda5222ed48ac2f481c7c1c7af80a",
+     "sha1": "bbe2cf25f8300ab8c9f68ffeda8bb600d4bc4059"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/1loOWlT8/Ixeris-4.4.1%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.4.1+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 62856,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "KaJpVkVe",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.4.0+1.21.11-fabric",
+  "version_number": "4.4.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-29T01:27:07.235956Z",
+  "downloads": 62458,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "O8X9pdYX",
+    "hashes": {
+     "sha512": "7f4e4040ed4ff3c130801ea8aeff2c06430bcd7147e5a6dc4cbb844d80860606d74812bf7adf65877ed9cb76f828cd795233cc7454bca39bff3eb5706d7f7765",
+     "sha1": "e82feb8f9b951de367613117666d94e2f420e28e"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/KaJpVkVe/Ixeris-4.4.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.4.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 722956,
+    "file_type": null
+   },
+   {
+    "id": "U1L9nBfZ",
+    "hashes": {
+     "sha512": "dbfccbbd3e5227d8664184276f4aaf7ae21d7583c1d8282b03d7e1f2ced2d71ba3334e3680869ad62931a3f2425c2c63a34623491ebf7e9378307db1c57bf81f",
+     "sha1": "85df6efbc56d93e673a3b93d58828008f0a889a4"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/KaJpVkVe/Ixeris-4.4.0%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.4.0+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3369,
+    "file_type": null
+   },
+   {
+    "id": "TZMCL4fI",
+    "hashes": {
+     "sha512": "b706558fd9d3f2f9942a072dc8c00de9896f9c7735b7bb72673b18ba4a6ca226d9ba056b8048e8a309cb72db057197f555feaed53e510b03a9995a344cd4b606",
+     "sha1": "623fa7bfac21364fd3dc350fc573bf5f660da0be"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/KaJpVkVe/Ixeris-4.4.0%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.4.0+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4131,
+    "file_type": null
+   },
+   {
+    "id": "zXdRLGn6",
+    "hashes": {
+     "sha1": "bbe2cf25f8300ab8c9f68ffeda8bb600d4bc4059",
+     "sha512": "8ffc6b2eb2da3cd716799fcbc10db64882196628f57de39638bcb9e582403e6703d9d544302dda46ee93fba3a5b8811b823eda5222ed48ac2f481c7c1c7af80a"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/KaJpVkVe/Ixeris-4.4.0%2B1.21.11-fabric-sources.jar",
+    "filename": "Ixeris-4.4.0+1.21.11-fabric-sources.jar",
+    "primary": false,
+    "size": 62856,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "BefxE54b",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.3.0+1.21.11-fabric",
+  "version_number": "4.3.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-15T19:56:50.649590Z",
+  "downloads": 209073,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wfvgpqk9",
+    "hashes": {
+     "sha512": "80c7f7236d01bca74ce93a38aade2ab05b45d6a96f84613530de8f2001db4b4bb5eeda43260d94f0beff533f9b41cd9c0cd19be69c64c0b15171d14509598d4b",
+     "sha1": "9e44cbeab110a37701122b806febf26bd8d1f24e"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/BefxE54b/Ixeris-4.3.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.3.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 716025,
+    "file_type": null
+   },
+   {
+    "id": "oJYoHXDo",
+    "hashes": {
+     "sha1": "6d8cabc0c9c2080d75a5016eb9faaef385b41b81",
+     "sha512": "4e6305aab7e93658e5219c4a8ecb8afedfbf8b0e9f756c06d9881761215a7695e152e5dfce87f6558db563e003fbf25b8aef5f31e33bc133b3eb51c892ab09c9"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/BefxE54b/Ixeris-4.3.0%2B1.21.11-fabric-api-sources.jar",
+    "filename": "Ixeris-4.3.0+1.21.11-fabric-api-sources.jar",
+    "primary": false,
+    "size": 3355,
+    "file_type": null
+   },
+   {
+    "id": "4g7VKIcm",
+    "hashes": {
+     "sha512": "050ffecf9e195ee8ae8d39dc67a57a4e177f9098144f512cf02c9e86f79ec96530a18efeb4a2b3a46045a2479c2f9d268a999abc122571e897060daa0d4816bb",
+     "sha1": "1a1beed6103632edeea95441a209c7d4fcdd42f7"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/BefxE54b/Ixeris-4.3.0%2B1.21.11-fabric-api.jar",
+    "filename": "Ixeris-4.3.0+1.21.11-fabric-api.jar",
+    "primary": false,
+    "size": 4132,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "WJiMd8Qu",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.2.0+1.21.11-fabric",
+  "version_number": "4.2.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-05-01T05:40:00.182789Z",
+  "downloads": 100720,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "imf1qwjY",
+    "hashes": {
+     "sha512": "a7d47ad3cf6e139f774ac62b4e81e9e9754d5406f2f2c3abe1728d1486b04dbcbbc3301cdffc3a16823bdb72169fd2a6dd20fe3b3492a93571ef9e3f32ac7a4f",
+     "sha1": "cf087b95caee8d45f0f24b03f41ddcfe0982fcee"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/WJiMd8Qu/Ixeris-4.2.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.2.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 714282,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "5VdrF7hS",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.10+1.21.11-fabric",
+  "version_number": "4.1.10+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-18T06:21:34.214869Z",
+  "downloads": 30940,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "BznDcJs1",
+    "hashes": {
+     "sha1": "42c130c7b7c068dc3442ab2efb50e7c9930ae802",
+     "sha512": "38093de218550151db1ee0c9a6178d69f58db8886877c7744948b3e627455d6ebd25b173e2cf513376b0aac32329f50a8d1427a5bd513b72439ac5ae0ae98632"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/5VdrF7hS/Ixeris-4.1.10%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.10+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 705479,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "sJv6IIti",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.9+1.21.11-fabric",
+  "version_number": "4.1.9+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-18T04:11:35.009802Z",
+  "downloads": 462,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "du5O5hkI",
+    "hashes": {
+     "sha512": "6602319ea0a9f476091fd6142ca86ed3aa362c0a3801c0850332113d357c760f870500643e110280d58a222ec4b30525f224e90e44fddc61b12116d32a9f48f9",
+     "sha1": "c1eb08af3f56156eb99fff2ec49e827926347e12"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/sJv6IIti/Ixeris-4.1.9%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.9+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 705478,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "sVbnqVVv",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.8+1.21.11-fabric",
+  "version_number": "4.1.8+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-05T11:43:22.696469Z",
+  "downloads": 68858,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "KaXYN2Sh",
+    "hashes": {
+     "sha1": "a4bc219f61a33bc18b038cbebd8da0f7d7a0056c",
+     "sha512": "db9ceeccf89c2e0736133a4361c41c62a742befce55724f529faf870056eaedd89105dae3a1675ee1dc8bf633a6931e691c66ea966e2feadb5517febdf01b292"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/sVbnqVVv/Ixeris-4.1.8%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.8+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 703785,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "dvsLlV4Q",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.7+1.21.11-fabric",
+  "version_number": "4.1.7+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-04T11:36:55.889506Z",
+  "downloads": 13074,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "kBSnNabD",
+    "hashes": {
+     "sha512": "0df54990515e3a7ed552224225f644d53b35063b24f31e6f46ba43aa1b88f931cdbc6a5833c6504f63a7389026893717efd74fb8d27ca2467162e47d54f120c6",
+     "sha1": "44af5f4f96064e48e36c22a5b95367b1f90c5a73"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/dvsLlV4Q/Ixeris-4.1.7%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.7+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 703786,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "fJiAyXxN",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.6+1.21.11-fabric",
+  "version_number": "4.1.6+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-04-03T12:52:21.039436Z",
+  "downloads": 32099,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "yh4gi3g6",
+    "hashes": {
+     "sha1": "d26bf42f26462c1594e8d4ad1b351447107a714f",
+     "sha512": "388a583c4e7042d5957c2524ebf770ec6a74f0fb706ac86f436429540200a128c31d227dde3c696f382821761a5227e50cc630da35f8d70a183b9a289025ed51"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/fJiAyXxN/Ixeris-4.1.6%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.6+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 703977,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "ZDRBUBPl",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.5+1.21.11-fabric",
+  "version_number": "4.1.5+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-22T01:05:24.114682Z",
+  "downloads": 78583,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "O6iljvtx",
+    "hashes": {
+     "sha1": "7d2458a3cf34efd06782995816f9b9c404290694",
+     "sha512": "4e98cf61255b7691db157e6fe9916428d3c54290bf9ef65ec00ea587a3a6b771e067924109cfdf4f6fe7a4fd3be5855a401fd594f0c2e6661b28a178bbdc5b95"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/ZDRBUBPl/Ixeris-4.1.5%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.5+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 703955,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "KixBkUgo",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.4+1.21.11-fabric",
+  "version_number": "4.1.4+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-20T14:39:00.142476Z",
+  "downloads": 9363,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "aksoMow2",
+    "hashes": {
+     "sha1": "e0f193279b91722160bcd9a55623f4b84a438203",
+     "sha512": "7cacf2aafc57ee68926448c1ea8fef2bcf99e191b798388fa8fbc196f68a26b16e616116f845a37bc53c76ac12f3dbba07bfa96a3f830b98868a4f9a977d3e1e"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/KixBkUgo/Ixeris-4.1.4%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.4+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 703869,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "hlkISJ3n",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.3+1.21.11-fabric",
+  "version_number": "4.1.3+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-14T00:39:20.077151Z",
+  "downloads": 56245,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "rg7rZntw",
+    "hashes": {
+     "sha1": "74d65113cd37971487b31753a7d8b0ec4fd25237",
+     "sha512": "530be2be5a6a21ff3a2cb783de444633959e7e242e29b1c53df1f4a1f7d0d3232320eb678a01a2072c6cf1fcc235eb510007b986402a474853957c123fcea1d0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/hlkISJ3n/Ixeris-4.1.3%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.3+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 702506,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "vqrEfErv",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.2+1.21.11-fabric",
+  "version_number": "4.1.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-13T04:15:02.554496Z",
+  "downloads": 8951,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "U7rSHFoP",
+    "hashes": {
+     "sha512": "59d405213943af30eaef8043658ad0218ea1b0fb2a07569f124e42cdf6366addbacc5badc099bd18692758e28a58b3cadbc10097f446ffe37746405246b0758d",
+     "sha1": "7b4fc83538d37dba58a6b1d229ca61dab661ba87"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/vqrEfErv/Ixeris-4.1.2%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 702546,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "fgyJsPOK",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.1+1.21.11-fabric",
+  "version_number": "4.1.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-12T14:03:42.021032Z",
+  "downloads": 2119,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "NSx5ElP2",
+    "hashes": {
+     "sha512": "14048c1627cd9ad6af7638ee6b79d41b94462c26df169caab3d086b827a1cb9cf35a42140abdc62e64228ee4fec8bd091f23fd924f675061b88dbd8fb670bfbc",
+     "sha1": "657511d14375eacca42c0f99a364edeaee58c044"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/fgyJsPOK/Ixeris-4.1.1%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 702560,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "VxiBKW5Z",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.1.0+1.21.11-fabric",
+  "version_number": "4.1.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-03-02T22:48:30.227587Z",
+  "downloads": 68141,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bZgF2kUS",
+    "hashes": {
+     "sha1": "dbba1793230bcd3df2a27b83e35c32be73c6c3ff",
+     "sha512": "6a733bf9b6b2e9e18bb98771eb96777cccfadae8e9b49328d99aefe0bc0759b4c2e064a845b3aec79f02ad267c0a6feb7e2e01a7454186b616630a40280e27fa"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/VxiBKW5Z/Ixeris-4.1.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.1.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 702051,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "uyI9lUiR",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.0.2+1.21.11-fabric",
+  "version_number": "4.0.2+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-21T04:25:53.338009Z",
+  "downloads": 69443,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "wNGCRCoy",
+    "hashes": {
+     "sha1": "15b91ffa7343693de68581a1bdeb4d48f1d169ef",
+     "sha512": "0c15984e1f7f3b86cba934702e5691f403a085a33e8fc139f6b00b33e6885a1b1b1dbc184541b2476e6eca48625456d2d40ba91bfb92ccf3a52a828dda93c4e8"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/uyI9lUiR/Ixeris-4.0.2%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.0.2+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 681294,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "CtYFZ5wW",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.0.1+1.21.11-fabric",
+  "version_number": "4.0.1+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-17T11:36:47.626899Z",
+  "downloads": 5565,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "uxVDE3pf",
+    "hashes": {
+     "sha1": "b38d447ea09f9d0be5b80e96dcfcab0cbc53c331",
+     "sha512": "6f7789402b016052567466479123851c19a325b00a43286acbd0f8435204d8aab562c96ba829fc6bb5e1143aff4e34333349c383bea2ca2a09b0b3d32ee4d078"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/CtYFZ5wW/Ixeris-4.0.1%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.0.1+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 679901,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "OUl4rNkZ",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 4.0.0+1.21.11-fabric",
+  "version_number": "4.0.0+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-16T16:11:46.203514Z",
+  "downloads": 1468,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "ziHcvABc",
+    "hashes": {
+     "sha512": "974d2df66e253681c809eeab54c1055d6105db3882dc5654c6925c92f580d86047c7488ac7b7e3899bfd3ffed55a048e4863baf9e7995ed50f0f74b00d90ed6b",
+     "sha1": "aad274743dabfb716b899cfa2dd93a7b130be657"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/OUl4rNkZ/Ixeris-4.0.0%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-4.0.0+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 679856,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "yH9ePcPW",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.8+1.21.11-fabric",
+  "version_number": "3.8.8+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-16T03:19:02.754627Z",
+  "downloads": 1042,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Vt2ojVYZ",
+    "hashes": {
+     "sha1": "af518b53978af9e02916ebcf578ce5f8722e781e",
+     "sha512": "8fcfe5a34a5739ddd95309141f7712afbda5cbc4c777a23acdf87f214cd0dd3c38139809b4bc5f881dba49eef6cf90bdca5f6c0761a4671fb38b51d4699a899d"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/yH9ePcPW/Ixeris-3.8.8%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-3.8.8+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 641566,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "12NRkqpb",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.7+1.21.11-fabric",
+  "version_number": "3.8.7+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-02-11T08:15:23.278740Z",
+  "downloads": 7938,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "F6a5PIii",
+    "hashes": {
+     "sha512": "e072b62dea10f1eca82c1c685256ec608c817dd91d477711d5e2061c341ae98d88b0a00c404d1c318df6f9fa3be3539c10bd1bb9be8a15515ee43885f86d8104",
+     "sha1": "896334d4de36175c1c4a81158dde9ed4d8ce62a5"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/12NRkqpb/Ixeris-3.8.7%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-3.8.7+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 641256,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "GrsiGXun",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.6+1.21.11-fabric",
+  "version_number": "3.8.6+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-01-17T12:25:04.992576Z",
+  "downloads": 233037,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "csIJbOGm",
+    "hashes": {
+     "sha512": "48e51a79f56a65ba3e0c40f533a33f63f9288dda6a4cc9e8ce721c8a32afc20478326b2fc1de9dbaaef2301deb78428fa576372840ead4b1ca0fc58dfce70b2e",
+     "sha1": "74ec87b4ac1b36a1bd9ea27995e304d35912fab0"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GrsiGXun/Ixeris-3.8.6%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-3.8.6+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 637635,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "PtCHrUPi",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.5+1.21.11-fabric",
+  "version_number": "3.8.5+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-01-03T00:22:06.543297Z",
+  "downloads": 42914,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "9M6K0uso",
+    "hashes": {
+     "sha1": "5ee237677933e7b8964c8c1609a5a7cfce00ad91",
+     "sha512": "60a16c1fbf72ddbce3a5ef80d07ec12537deb84689bf5106914a374d0fab63ec3d8e4ad3ab317fe9ec6f52c70a28ed1395206a0c39cd7156e5270617d8d393ba"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/PtCHrUPi/Ixeris-3.8.5%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-3.8.5+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 637745,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "pgFeivTg",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.4+1.21.11-fabric",
+  "version_number": "3.8.4+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-28T02:16:51.045309Z",
+  "downloads": 23247,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "m9pi08U9",
+    "hashes": {
+     "sha1": "4376fdbabd139d9db4cb12aed684bbe0149e4c4e",
+     "sha512": "6ecfe833b06f4c60276b5ed375adbcd3e2ef4cc6062c85af486751f2c01573920412cb25a5d127b76b422e6c3349eb1937164438999f02661ca03da4fab74516"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/pgFeivTg/Ixeris-3.8.4%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-3.8.4+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 637695,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "imjtVuRV",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.3+1.21.11-fabric",
+  "version_number": "3.8.3+1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-26T15:13:05.873632Z",
+  "downloads": 2953,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "Xv3ApDGe",
+    "hashes": {
+     "sha512": "06728853bb8fa0cc055f6ef26673dd3b04f8a78ffc1d7172da9274855f10d0af099f3bd36da25d2d67fc707f8d754089f4f1672edda3a235710267d2a9023c70",
+     "sha1": "412a06944f1261c8d9e816a06ae147667dd13a95"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/imjtVuRV/Ixeris-3.8.3%2B1.21.11-fabric.jar",
+    "filename": "Ixeris-3.8.3+1.21.11-fabric.jar",
+    "primary": true,
+    "size": 637698,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "environment": "client_only",
+  "id": "GzUweeli",
+  "project_id": "p8RJPJIC",
+  "author_id": "pzpYP9M0",
+  "featured": false,
+  "name": "Ixeris 3.8.2+1.21.10-fabric",
+  "version_number": "3.8.2+1.21.10-fabric",
+  "changelog_url": null,
+  "date_published": "2025-12-13T02:04:32.036732Z",
+  "downloads": 49763,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "kSmRAuJb",
+    "hashes": {
+     "sha1": "0f80f76100f14f46f511dd021e4f73a23c3b6c33",
+     "sha512": "32e1632ca465ebdd227eaafd602bca736be7e4f230c68bc358dba75a2996a4ef1d1e5471fbd4965941cce234cf324dc640a5ac5c77ed0079a4f3f31196fb6ebd"
+    },
+    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/GzUweeli/Ixeris-3.8.2%2B1.21.10-fabric.jar",
+    "filename": "Ixeris-3.8.2+1.21.10-fabric.jar",
+    "primary": true,
+    "size": 635943,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

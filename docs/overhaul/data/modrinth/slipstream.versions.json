@@ -1,0 +1,263 @@
+[
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1-rc-1",
+   "26.1.1",
+   "26w14a",
+   "26.2-snapshot-1",
+   "26.1.2-rc-1",
+   "26.1.2",
+   "26.2-snapshot-2",
+   "26.2-snapshot-3",
+   "26.2-snapshot-4",
+   "26.2-snapshot-5",
+   "26.2-snapshot-6",
+   "26.2-snapshot-7",
+   "26.2-snapshot-8",
+   "26.2-pre-1",
+   "26.2-pre-2",
+   "26.2-pre-3",
+   "26.2-pre-4",
+   "26.2-pre-5",
+   "26.2-pre-6",
+   "26.2-rc-1",
+   "26.2-rc-2",
+   "26.2",
+   "26.3-snapshot-1",
+   "26.3-snapshot-2",
+   "26.3-snapshot-3",
+   "26.3-snapshot-4",
+   "26.3-snapshot-5",
+   "26.3-snapshot-6",
+   "26.3-snapshot-7",
+   "26.3-snapshot-8",
+   "26.3-snapshot-9",
+   "26.3-snapshot-10",
+   "26.3-pre-1",
+   "26.3-pre-2",
+   "26.3-pre-3",
+   "26.3-rc-1",
+   "26.3-rc-2",
+   "26.3-rc-3",
+   "26.3",
+   "26.4-snapshot-1",
+   "26.4-snapshot-2",
+   "26.4-snapshot-3",
+   "26.4-snapshot-4",
+   "26.4-snapshot-5",
+   "26.4-snapshot-6",
+   "26.4-snapshot-7",
+   "26.4-snapshot-8",
+   "26.4-snapshot-9",
+   "26.4-snapshot-10",
+   "26.4-pre-1",
+   "26.4-pre-2",
+   "26.4-pre-3",
+   "26.4-rc-1",
+   "26.4-rc-2",
+   "26.4"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "lO79NMOH",
+  "project_id": "XDGYMuZ6",
+  "author_id": "DLGZejsY",
+  "featured": false,
+  "name": "Slipstream 0.2.0 (26.3, fabric)",
+  "version_number": "0.2.0-26.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-11T06:55:52.019039Z",
+  "downloads": 70377,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "lkdcsUWJ",
+    "hashes": {
+     "sha512": "1b091cb4d171fd5878ec4c2868c6e6185c8fd83d7db310c8167a538b7ec668cba8c817443cf988b1829c74b575c958fed6e1c64c6196d5b876f523c71eb8e565",
+     "sha1": "bf57f4324e20be1f195f02a2b45e063cf4aff0e2"
+    },
+    "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/lO79NMOH/slipstream-26.3-fabric-0.2.0.jar",
+    "filename": "slipstream-26.3-fabric-0.2.0.jar",
+    "primary": true,
+    "size": 206686,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.5",
+   "25w14craftmine",
+   "25w15a",
+   "25w16a",
+   "25w17a",
+   "25w18a",
+   "25w19a",
+   "25w20a",
+   "25w21a",
+   "1.21.6-pre1",
+   "1.21.6-pre2",
+   "1.21.6-pre3",
+   "1.21.6-pre4",
+   "1.21.6-rc1",
+   "1.21.6",
+   "1.21.7-rc1",
+   "1.21.7-rc2",
+   "1.21.7",
+   "1.21.8-rc1",
+   "1.21.8",
+   "25w31a",
+   "25w32a",
+   "25w33a",
+   "25w34a",
+   "25w34b",
+   "25w35a",
+   "25w36a",
+   "25w36b",
+   "25w37a",
+   "1.21.9-pre1",
+   "1.21.9-pre2",
+   "1.21.9-pre3",
+   "1.21.9-pre4",
+   "1.21.9-rc1",
+   "1.21.9",
+   "1.21.10-rc1",
+   "1.21.10",
+   "25w41a",
+   "25w42a",
+   "25w43a",
+   "25w44a",
+   "25w45a",
+   "25w46a",
+   "1.21.11-pre1",
+   "1.21.11-pre2",
+   "1.21.11-pre3",
+   "1.21.11-pre4",
+   "1.21.11-pre5",
+   "1.21.11-rc1",
+   "1.21.11-rc2",
+   "1.21.11-rc3",
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "o9u5V6ii",
+  "project_id": "XDGYMuZ6",
+  "author_id": "DLGZejsY",
+  "featured": false,
+  "name": "Slipstream 0.2.0 (1.21.11, fabric)",
+  "version_number": "0.2.0-1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-12-11T06:55:51.906732Z",
+  "downloads": 53161,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bEe0VeWt",
+    "hashes": {
+     "sha1": "cd8df1335435a560edf37f8b8afeb6ca082f0add",
+     "sha512": "fe9a84457f75285590292ca3defd90b8a586c019a8110d45cd3ffda3bf2bc188d0986098203a6491b822cb3f96e3f708825b62072532e9c20854224c707e5c94"
+    },
+    "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/o9u5V6ii/slipstream-1.21.11-fabric-0.2.0.jar",
+    "filename": "slipstream-1.21.11-fabric-0.2.0.jar",
+    "primary": true,
+    "size": 198979,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3",
+   "26.4"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "O4QEmxM7",
+  "project_id": "XDGYMuZ6",
+  "author_id": "DLGZejsY",
+  "featured": false,
+  "name": "Slipstream 0.1.0 (26.3, fabric)",
+  "version_number": "0.1.0-26.3-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-25T21:00:11.610919Z",
+  "downloads": 106528,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "1G40zjRe",
+    "hashes": {
+     "sha512": "80854e37b0e47eaab897d3a3ba82e41712152515e3614ed6804697658f45afd11e6c62f871544ded2707797e48f86067b076ee6a0aa1b78ed76fe102c599db84",
+     "sha1": "79c9815ce4ab1e29a5c794c95fa0904f9cb5e1e2"
+    },
+    "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/O4QEmxM7/slipstream-26.3-fabric-0.1.0.jar",
+    "filename": "slipstream-26.3-fabric-0.1.0.jar",
+    "primary": true,
+    "size": 200979,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ },
+ {
+  "game_versions": [
+   "1.21.10",
+   "1.21.11",
+   "1.21.5",
+   "1.21.6",
+   "1.21.7",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "environment": "client_only",
+  "id": "JWf2R01O",
+  "project_id": "XDGYMuZ6",
+  "author_id": "DLGZejsY",
+  "featured": false,
+  "name": "Slipstream 0.1.0 (1.21.11, fabric)",
+  "version_number": "0.1.0-1.21.11-fabric",
+  "changelog_url": null,
+  "date_published": "2026-10-25T21:00:11.494905Z",
+  "downloads": 74454,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+   {
+    "id": "bVgNykhe",
+    "hashes": {
+     "sha512": "30762a4c320e02f65d7fe3f4a8d338299d2df7f62f42e80c5e49da6dd53c23a2e34b9c3be223c575feecf3bfde6fecc7b16a7392f0d726150d4fb2078260cd64",
+     "sha1": "34ed29bffe1f2ac5c0775c9b37f4b615f1af789e"
+    },
+    "url": "https://cdn.modrinth.com/data/XDGYMuZ6/versions/JWf2R01O/slipstream-1.21.11-fabric-0.1.0.jar",
+    "filename": "slipstream-1.21.11-fabric-0.1.0.jar",
+    "primary": true,
+    "size": 193795,
+    "file_type": null
+   }
+  ],
+  "dependencies": []
+ }
+]

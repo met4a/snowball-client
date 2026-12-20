@@ -1,0 +1,96 @@
+{
+ "26.2": {
+  "versionId": "Yvs8Kmgr",
+  "fileName": "BadOptimizations-3.0.2-26.1-4.jar",
+  "sha1": "074b20e416206e11713fd98ede0e770bf3530146",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "badoptimizations",
+   "version": "3.0.2",
+   "name": "BadOptimizations",
+   "description": "Optimization mod that focuses on things other than rendering",
+   "license": "ISC",
+   "icon": "badoptimizations-icon.png",
+   "authors": [
+    "Thosea"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/badoptimizations/",
+    "sources": "https://github.com/imthosea/BadOptimizations/",
+    "issues": "https://github.com/imthosea/BadOptimizations/issues/"
+   },
+   "environment": "client",
+   "mixins": [
+    "badoptimizations.mixins.json"
+   ],
+   "entrypoints": {
+    "modmenu": [
+     "me.thosea.badoptimizations.fabric.platform.BadOptimizationsModMenu"
+    ]
+   },
+   "depends": {
+    "minecraft": ">=26.1",
+    "fabricloader": ">=0.18.4"
+   },
+   "accessWidener": "badoptimizations.accesswidener",
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.modrinth": "https://modrinth.com/mod/badoptimizations/",
+      "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/badoptimizations"
+     },
+     "update_checker": true
+    }
+   }
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ },
+ "1.21.11": {
+  "versionId": "v0MMPMmh",
+  "fileName": "BadOptimizations-3.0.1-1.21.10-11.jar",
+  "sha1": "e446f18ea34fe5ac43287fcfd612b4afa77d20c9",
+  "fabricModJson": {
+   "schemaVersion": 1,
+   "id": "badoptimizations",
+   "version": "3.0.1",
+   "name": "BadOptimizations",
+   "description": "Optimization mod that focuses on things other than rendering",
+   "license": "ISC",
+   "icon": "badoptimizations-icon.png",
+   "authors": [
+    "Thosea"
+   ],
+   "contact": {
+    "homepage": "https://modrinth.com/mod/badoptimizations/",
+    "sources": "https://github.com/imthosea/BadOptimizations/",
+    "issues": "https://github.com/imthosea/BadOptimizations/issues/"
+   },
+   "environment": "client",
+   "mixins": [
+    "badoptimizations-fabric.mixins.json"
+   ],
+   "entrypoints": {
+    "modmenu": [
+     "me.thosea.badoptimizations.fabric.platform.BadOptimizationsModMenu"
+    ]
+   },
+   "depends": {
+    "minecraft": ">=1.21.10 <=1.21.11",
+    "fabricloader": ">=0.15.0"
+   },
+   "accessWidener": "badoptimizations.accesswidener",
+   "custom": {
+    "modmenu": {
+     "links": {
+      "modmenu.modrinth": "https://modrinth.com/mod/badoptimizations/",
+      "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/badoptimizations"
+     },
+     "update_checker": true
+    }
+   }
+  },
+  "licenceFiles": [],
+  "licenceHeads": {}
+ }
+}
