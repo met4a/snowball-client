@@ -14,8 +14,12 @@ public final class Optimizations {
 	public static final Optimization SIGN_TEXT = new Optimization("sign-text", "Sign text", "Fit text to signs once",
 			List.of(),
 			"SignBlockEntityMixin", "SignRendererMixin");
+	/** A particle's light is looked up once per tick instead of once per frame. */
+	public static final Optimization PARTICLE_LIGHT = new Optimization("particle-light", "Particle light", "Look up particle light once per tick",
+			List.of(),
+			"ParticleMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, SIGN_TEXT);
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, SIGN_TEXT, PARTICLE_LIGHT);
 
 	private Optimizations() {
 	}
