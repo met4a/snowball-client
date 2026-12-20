@@ -4,10 +4,10 @@
     {"id": "P1-harness", "title": "Phase 1: dev-only benchmark harness, scenes, analysis script", "status": "done"},
     {"id": "P1-baseline", "title": "Phase 1: baseline runs, 01-benchmark.md and data", "status": "in_progress", "note": "profile-gl run1 and release-vk run1 must be repeated, see PROGRESS.md"},
     {"id": "P1-startup", "title": "Phase 1: startup and resource reload, five cold and five warm runs", "status": "todo", "note": "verify the file-cache eviction first"},
-    {"id": "P2-upstream", "title": "Phase 2: 02-upstream.md, 02-licences.md, mod-manifest.json, THIRD_PARTY_NOTICES.md", "status": "in_progress", "note": "mod-manifest.json left"},
-    {"id": "P3-plan", "title": "Phase 3: Vulkan decision for 26.2 and 03-plan.md", "status": "todo"},
+    {"id": "P2-upstream", "title": "Phase 2: 02-upstream.md, 02-licences.md, mod-manifest.json, THIRD_PARTY_NOTICES.md", "status": "done"},
+    {"id": "P3-plan", "title": "Phase 3: Vulkan decision for 26.2 and 03-plan.md", "status": "in_progress", "note": "only the Vulkan decision is left, from the baseline"},
     {"id": "P4-perf", "title": "Phase 4: performance changes, one per commit, each A/B measured", "status": "in_progress", "note": "four written, none compiled or measured"},
-    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "todo"},
+    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "in_progress", "note": "written, not compiled"},
     {"id": "P6-verify", "title": "Phase 6: full verification, final benchmarks, review, REPORT.md", "status": "todo"}
   ]
 }
