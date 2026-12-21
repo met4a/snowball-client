@@ -5,19 +5,22 @@ import com.mojang.authlib.minecraft.MinecraftProfileTexture;
 import com.mojang.authlib.minecraft.MinecraftProfileTexture.Type;
 import dev.snowballclient.client.SnowballClient;
 import dev.snowballclient.client.gui.title.Scenery;
+import dev.snowballclient.client.mixin.TextureManagerAccessor;
 import dev.snowballclient.client.ui.TitleActions;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.util.DefaultSkinHelper;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.util.Identifier;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
 /**
  * The signed-in player's own skin and cape for the main menu on Minecraft 1.8.9, fetched in the
- * background once a session. Until they arrive the player is made of snow. Render thread, except
- * for the request to Mojang itself.
+ * background once a session. Until they arrive the player is made of snow. Render thread: the request to
+ * Mojang and the game's texture downloads hand their results back to it.
  */
 final class LegacyOwnSkin {
 	/** The download reports only success, so one that has taken this long counts as failed. */
@@ -25,6 +28,10 @@ final class LegacyOwnSkin {
 
 	private static TitleActions.SkinState state;
 	private static long startedAt;
+	/** Which fetch is current; an answer to an older one is dropped. */
+	private static int attempt;
+	/** Textures asked for that have not arrived. A failed download stays registered, so asking again needs them gone. */
+	private static final List<Identifier> pending = new ArrayList<>();
 	private static Identifier skin;
 	private static Identifier cape;
 	private static boolean slim;
@@ -39,14 +46,24 @@ final class LegacyOwnSkin {
 	}
 
 	static void retry() {
-		if (state() == TitleActions.SkinState.FAILED) fetch();
+		if (state() != TitleActions.SkinState.FAILED) return;
+		MinecraftClient mc = MinecraftClient.getInstance();
+		for (Identifier id : pending) {
+			mc.getTextureManager().close(id);
+			((TextureManagerAccessor) mc.getTextureManager()).snowball$textures().remove(id);
+		}
+		pending.clear();
+		fetch();
 	}
 
 	private static void fetch() {
 		MinecraftClient mc = MinecraftClient.getInstance();
 		GameProfile profile = mc.getSession().getProfile();
+		int which = ++attempt;
 		state = TitleActions.SkinState.LOADING;
 		startedAt = System.nanoTime();
+		skin = null;
+		cape = null;
 		Thread thread = new Thread(() -> {
 			Map<Type, MinecraftProfileTexture> textures = Map.of();
 			try {
@@ -55,26 +72,40 @@ final class LegacyOwnSkin {
 				SnowballClient.LOGGER.warn("Could not ask Mojang for your skin: {}", e.toString());
 			}
 			Map<Type, MinecraftProfileTexture> found = textures;
-			mc.submit(() -> show(found));
+			mc.submit(() -> show(which, found));
 		}, "Snowball skin");
 		thread.setDaemon(true);
 		thread.start();
 	}
 
-	private static void show(Map<Type, MinecraftProfileTexture> textures) {
+	private static void show(int which, Map<Type, MinecraftProfileTexture> textures) {
+		if (which != attempt) return;
 		MinecraftProfileTexture worn = textures.get(Type.SKIN);
 		if (worn == null) {
 			state = TitleActions.SkinState.FAILED;
 			return;
 		}
-		var provider = MinecraftClient.getInstance().getSkinProvider();
-		provider.loadSkin(worn, Type.SKIN, (type, id, texture) -> {
-			skin = id;
-			slim = "slim".equals(texture.getMetadata("model"));
-			state = TitleActions.SkinState.READY;
-		});
+		request(which, worn, Type.SKIN);
 		MinecraftProfileTexture back = textures.get(Type.CAPE);
-		if (back != null) provider.loadSkin(back, Type.CAPE, (type, id, texture) -> cape = id);
+		if (back != null) request(which, back, Type.CAPE);
+	}
+
+	/** One texture through the game's skin cache, which answers at once or later from its download thread. */
+	private static void request(int which, MinecraftProfileTexture texture, Type type) {
+		MinecraftClient mc = MinecraftClient.getInstance();
+		Identifier id = new Identifier("skins/" + texture.getHash());
+		if (mc.getTextureManager().getTexture(id) == null) pending.add(id);
+		mc.getSkinProvider().loadSkin(texture, type, (kind, loaded, details) -> mc.submit(() -> {
+			if (which != attempt) return;
+			pending.remove(loaded);
+			if (kind == Type.CAPE) {
+				cape = loaded;
+				return;
+			}
+			skin = loaded;
+			slim = "slim".equals(details.getMetadata("model"));
+			state = TitleActions.SkinState.READY;
+		}));
 	}
 
 	static TitleActions.SkinState state() {
