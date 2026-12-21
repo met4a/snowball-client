@@ -13,7 +13,7 @@ public final class Optimizations {
 	/** A sign's lines are fitted to the sign once, not on every frame. */
 	public static final Optimization SIGN_TEXT = new Optimization("sign-text", "Sign text", "Fit text to signs once",
 			List.of(),
-			"SignBlockEntityMixin", "SignRendererMixin");
+			"SignBlockEntityMixin", "SignRendererMixin", "FontChangeMixin");
 	/** A particle's light is looked up once per tick instead of once per frame. */
 	public static final Optimization PARTICLE_LIGHT = new Optimization("particle-light", "Particle light", "Look up particle light once per tick",
 			List.of(),
