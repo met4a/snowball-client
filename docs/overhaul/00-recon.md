@@ -75,4 +75,4 @@ See `02-licences.md` for the full matrix.
 
 ## Machine
 
-Ryzen 7 5700X, RTX 4060 (driver 621.01), 32 GB RAM, 1920x1080 at 60 Hz, Windows 11 build 26300, "Balanced" power plan. No integrated GPU, so nothing here says how Snowball runs on one.
+Ryzen 7 5700X, RTX 4060 (driver 621.01), 32 GB RAM, 1920x1080 at 180 Hz, Windows 11 build 26300, "Balanced" power plan. No integrated GPU, so nothing here says how Snowball runs on one.

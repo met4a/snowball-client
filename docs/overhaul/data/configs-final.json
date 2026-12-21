@@ -4,13 +4,43 @@
   "mods": [],
   "backend": "opengl"
  },
+ "plain-vk": {
+  "client": null,
+  "mods": [],
+  "backend": "vulkan"
+ },
  "alone-old-gl": {
   "client": "client/snowball-client-2.2.0+26.2.jar",
   "mods": [],
   "backend": "opengl"
  },
+ "alone-new-gl": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl"
+ },
+ "alone-none-gl": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ },
  "quality-old-gl": {
   "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.2+mc26.2.jar",
+   "mods/iris-fabric-1.11.4+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar"
+  ],
+  "backend": "opengl"
+ },
+ "quality-new-gl": {
+  "client": "client/dev.jar",
   "mods": [
    "mods/sodium-fabric-0.9.2+mc26.2.jar",
    "mods/iris-fabric-1.11.4+mc26.2.jar",
@@ -30,8 +60,24 @@
   ],
   "backend": "opengl"
  },
+ "boost-new-gl": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl"
+ },
  "alone-old-vk": {
   "client": "client/snowball-client-2.2.0+26.2.jar",
+  "mods": [],
+  "backend": "vulkan"
+ },
+ "alone-new-vk": {
+  "client": "client/dev.jar",
   "mods": [],
   "backend": "vulkan"
  },
@@ -46,37 +92,6 @@
   ],
   "backend": "vulkan"
  },
- "alone-new-gl": {
-  "client": "client/dev.jar",
-  "mods": [],
-  "backend": "opengl"
- },
- "quality-new-gl": {
-  "client": "client/dev.jar",
-  "mods": [
-   "mods/sodium-fabric-0.9.2+mc26.2.jar",
-   "mods/iris-fabric-1.11.4+mc26.2.jar",
-   "mods/ferritecore-9.0.0-fabric.jar",
-   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar"
-  ],
-  "backend": "opengl"
- },
- "boost-new-gl": {
-  "client": "client/dev.jar",
-  "mods": [
-   "mods/sodium-fabric-0.9.4+mc26.2.jar",
-   "mods/lithium-fabric-0.25.3+mc26.2.jar",
-   "mods/ferritecore-9.0.0-fabric.jar",
-   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
-   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
-  ],
-  "backend": "opengl"
- },
- "alone-new-vk": {
-  "client": "client/dev.jar",
-  "mods": [],
-  "backend": "vulkan"
- },
  "boost-new-vk": {
   "client": "client/dev.jar",
   "mods": [
@@ -87,5 +102,54 @@
    "mods/entityculling-fabric-1.12.3-mc26.2.jar"
   ],
   "backend": "vulkan"
+ },
+ "jvm-mojang": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-XX:+UseCompactObjectHeaders",
+   "-XX:+AlwaysPreTouch",
+   "-XX:+UseStringDeduplication",
+   "-XX:+UseZGC"
+  ]
+ },
+ "jvm-g1-compact": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-XX:+UseCompactObjectHeaders"
+  ]
+ },
+ "no-shadows": {
+  "client": "client/dev.jar",
+  "mods": [
+   "mods/sodium-fabric-0.9.4+mc26.2.jar",
+   "mods/lithium-fabric-0.25.3+mc26.2.jar",
+   "mods/ferritecore-9.0.0-fabric.jar",
+   "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+   "mods/entityculling-fabric-1.12.3-mc26.2.jar"
+  ],
+  "backend": "opengl",
+  "options": {
+   "entityShadows": "false"
+  }
  }
 }

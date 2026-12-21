@@ -1,0 +1,67 @@
+{
+ "vk-all": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan"
+ },
+ "vk-none": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ },
+ "vk-no-text-layout": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=text-layout"
+  ]
+ },
+ "vk-no-particle-light": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=particle-light"
+  ]
+ },
+ "vk-no-item-refresh": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=item-refresh"
+  ]
+ },
+ "vk-no-framebuffers": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=framebuffers"
+  ]
+ },
+ "vk-no-pass-switches": {
+  "client": "client/dev.jar",
+  "mods": [],
+  "backend": "vulkan",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=pass-switches"
+  ]
+ }
+}

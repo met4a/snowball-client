@@ -1,0 +1,182 @@
+{
+ "jvm_start_ms": 1797809132930,
+ "text_check": {
+  "cases": [
+   {
+    "text": "Kills: &a&l5",
+    "how": "shadow",
+    "differing_pixels": 125,
+    "width_snowball": 38,
+    "width_game": 44
+   },
+   {
+    "text": "&lBold then &rplain after",
+    "how": "shadow",
+    "differing_pixels": 0,
+    "width_snowball": 120,
+    "width_game": 120
+   },
+   {
+    "text": "&oItalic tail &l&obold italic",
+    "how": "shadow",
+    "differing_pixels": 356,
+    "width_snowball": 112,
+    "width_game": 123
+   },
+   {
+    "text": "\u0130stanbul &aGreen &bAqua &lend",
+    "how": "shadow",
+    "differing_pixels": 356,
+    "width_snowball": 133,
+    "width_game": 130
+   },
+   {
+    "text": "&cRed &lbold &r&9blue",
+    "how": "shadow",
+    "differing_pixels": 0,
+    "width_snowball": 78,
+    "width_game": 78
+   },
+   {
+    "text": "Base colour &rafter reset",
+    "how": "shadow",
+    "differing_pixels": 0,
+    "width_snowball": 129,
+    "width_game": 129
+   },
+   {
+    "text": "Plain white text 0123",
+    "how": "plain",
+    "differing_pixels": 0,
+    "width_snowball": 107,
+    "width_game": 107
+   },
+   {
+    "text": "&lBold to the end",
+    "how": "plain",
+    "differing_pixels": 0,
+    "width_snowball": 96,
+    "width_game": 96
+   },
+   {
+    "text": "&aGreen words that wrap onto another line &rreset and then more words here",
+    "how": "wrapped",
+    "differing_pixels": 319,
+    "width_snowball": 27,
+    "width_game": 27
+   },
+   {
+    "text": "&lBold words that wrap onto a second line of text &oand italic",
+    "how": "wrapped",
+    "differing_pixels": 0,
+    "width_snowball": 27,
+    "width_game": 27
+   },
+   {
+    "text": "Plain words &cthen red words that run past the edge &r and back",
+    "how": "wrapped",
+    "differing_pixels": 95,
+    "width_snowball": 27,
+    "width_game": 27
+   }
+  ],
+  "differing_pixels": 1251
+ },
+ "title_ms": 1797809141599,
+ "title_screen": "dev.snowballclient.client.platform.LegacyScreen",
+ "backend": "OpenGL",
+ "gpu": "NVIDIA GeForce RTX 4060/PCIe/SSE2",
+ "driver": "4.6.0 NVIDIA 621.01",
+ "java": "OpenJDK 64-Bit Server VM 21.0.12+8-LTS",
+ "jvm_args": [
+  "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.12.8-hotspot\\bin\\java.exe",
+  "-Xms1024M",
+  "-Xmx7680M",
+  "--enable-native-access=ALL-UNNAMED",
+  "-Djava.library.path=~\\Documents\\snowball-bench\\natives\\java",
+  "-Djna.tmpdir=~\\Documents\\snowball-bench\\natives\\jna",
+  "-Dorg.lwjgl.system.SharedLibraryExtractPath=~\\Documents\\snowball-bench\\natives\\lwjgl",
+  "-Dio.netty.native.workdir=~\\Documents\\snowball-bench\\natives\\netty",
+  "-Dminecraft.launcher.brand=snowball-bench",
+  "-Dminecraft.launcher.version=1",
+  "-Xlog:gc,safepoint:file=gc.log:uptime",
+  "-Dfabric.addMods=~\\Documents\\snowball-client\\client\\build\\scenebench\\snowball-scenebench-2.2.0+1.8.9.jar;~\\Documents\\snowball-bench\\client\\prefix-1.8.9.jar",
+  "-Dsnowball.scenes.out=~\\Documents\\snowball-bench\\game\\bench",
+  "-Dsnowball.scenes=textcheck",
+  "-Dsnowball.scenes.rd=12",
+  "-Dsnowball.scenes.warmup=60",
+  "-Dsnowball.scenes.settle=10",
+  "-Dsnowball.scenes.measure=20",
+  "-Dsnowball.scenes.screenshots=false",
+  "-cp",
+  "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "--username",
+  "SnowballBench",
+  "--version",
+  "1.8.9",
+  "--gameDir",
+  "~\\Documents\\snowball-bench\\game",
+  "--assetsDir",
+  "~\\.gradle\\caches\\fabric-loom\\assets",
+  "--assetIndex",
+  "1.8.9-1.8",
+  "--uuid",
+  "00000000000000000000000000000001",
+  "--accessToken",
+  "0",
+  "--versionType",
+  "release",
+  "--width",
+  "1920",
+  "--height",
+  "1080",
+  "--userProperties",
+  "{}",
+  "--userType",
+  "legacy",
+  "--graphicsBackend",
+  "opengl"
+ ],
+ "max_heap_mb": 7680,
+ "mods": {
+  "fabricloader": "0.19.5",
+  "java": "21",
+  "legacy-fabric-api": "1.13.5",
+  "minecraft": "1.8.9",
+  "snowballclient": "2.2.0",
+  "snowballclient-scenebench": "1.0.0"
+ },
+ "scenes": [],
+ "process_start_ms": 1797809132883,
+ "cold": false,
+ "cpu_load_before": 0.036,
+ "input_during_run": false,
+ "exit_code": 0,
+ "wall_seconds": 9.5,
+ "config": "prefix",
+ "minecraft": "1.8.9",
+ "options": {
+  "version": "0",
+  "enableVsync": "false",
+  "maxFps": "260",
+  "fullscreen": "true",
+  "exclusiveFullscreen": "true",
+  "renderDistance": "12",
+  "simulationDistance": "8",
+  "inactivityFpsLimit": "\"minimized\"",
+  "pauseOnLostFocus": "false",
+  "onboardAccessibility": "false",
+  "skipMultiplayerWarning": "true",
+  "tutorialStep": "none",
+  "joinedFirstServer": "true",
+  "narrator": "0",
+  "soundCategory_master": "0.0",
+  "guiScale": "0",
+  "realmsNotifications": "false"
+ },
+ "mod_files": {
+  "legacy-fabric-api-1.13.5.jar": "0fdd09f7a75e33eef8fac7b182e8aa2466dc9c30"
+ },
+ "log_warnings": 1,
+ "log_errors": 0
+}

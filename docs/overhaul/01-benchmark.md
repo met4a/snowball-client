@@ -34,7 +34,7 @@ Generated once, pre-generated with Chunky, zipped, and restored before every lau
 
 | | |
 |---|---|
-| PC | Ryzen 7 5700X, RTX 4060 (driver 621.01), 32 GB RAM, 1920x1080 at 60 Hz, Windows 11 build 26300, power plan "Balanced" |
+| PC | Ryzen 7 5700X, RTX 4060 (driver 621.01), 32 GB RAM, 1920x1080 at 180 Hz (read from Windows on 2026-12-21; a Parsec virtual display is also attached), Windows 11 build 26300, power plan "Balanced" |
 | Display | Exclusive fullscreen, VSync off, FPS unlimited |
 | Java | Temurin 25 (the exact build is in each `run.json`), the launcher's flags: `-Xms1024M -Xmx7680M` |
 | Video settings | Vanilla defaults except the ones above; render distance 12 or 32; simulation distance 8 |
@@ -48,6 +48,8 @@ Generated once, pre-generated with Chunky, zipped, and restored before every lau
 
 Per frame: frame time, CPU time (frame start to command submit, without waiting for a swapchain image), time spent waiting, GPU time (timestamp queries inside the game, on both OpenGL and Vulkan), and bytes allocated on the render thread. Per launch: the full command, options, mod files with SHA-1, GC log, game log, CPU load just before the start, whether anyone touched the PC, and whether the window ever lost focus. A launch with lost focus or user input is flagged and repeated.
 
+On OpenGL each launch also records `gl_query_ns`: one state call and one query, timed 1,000 times at the title screen. A driver that runs OpenGL on its own thread answers queries slowly and takes immediate-mode drawing cheaply, and it can choose differently from one launch to the next. On 2026-12-21 1.8.9's sign scene ran at about 205 FPS for twenty minutes and at about 130 before and after, with the same jars and nothing else running (`data/review-fixes-1.8.9.md`); this records which mode each run had.
+
 PresentMon is not used: it needs administrator rights on this PC, and in-game timestamps answer the same question (is the CPU or the GPU the limit).
 
 ## Definitions
@@ -60,7 +62,7 @@ PresentMon is not used: it needs administrator rights on this PC, and in-game ti
 
 ## Startup and reload
 
-Process launch to the first title-screen frame, and a full resource reload from the title screen. Medians of five cold and five warm launches. "Cold" means the runner made Windows drop the game's files from its file cache first; without administrator rights that is the closest thing to a fresh boot.
+Process launch to the first title-screen frame, and a full resource reload from the title screen. Medians of five cold and five warm launches. "Cold" means the runner made Windows drop the game's files from its file cache first (opening each one unbuffered); without administrator rights that is the closest thing to a fresh boot. Checked on 2026-12-21 with the 104 MB world archive: read from the cache in 30 to 36 ms, after the drop in 56 to 59 ms, three times out of three, and from the cache again on the next read. The disk is a fast SSD, so cold and warm launches differ only by what reading from it costs.
 
 ## Commands
 

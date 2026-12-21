@@ -1,0 +1,26 @@
+{
+ "old-720p": {
+  "options": {
+   "fullscreen": "false"
+  },
+  "window": [
+   1280,
+   720
+  ],
+  "backend": "opengl",
+  "mods": [],
+  "client": "client/snowball-client-2.2.0+1.8.9.jar"
+ },
+ "new-720p": {
+  "options": {
+   "fullscreen": "false"
+  },
+  "window": [
+   1280,
+   720
+  ],
+  "backend": "opengl",
+  "mods": [],
+  "client": "client/dev-1.8.9.jar"
+ }
+}

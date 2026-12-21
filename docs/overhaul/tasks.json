@@ -2,16 +2,16 @@
   "tasks": [
     {"id": "P0-recon", "title": "Phase 0: recon, 00-recon.md, baseline build and tests", "status": "done"},
     {"id": "P1-harness", "title": "Phase 1: dev-only benchmark harness, scenes, analysis script", "status": "done"},
-    {"id": "P1-baseline", "title": "Phase 1: baseline runs, 01-benchmark.md and data", "status": "in_progress", "note": "profile-gl run1 and release-vk run1 must be repeated, see PROGRESS.md"},
-    {"id": "P1-startup", "title": "Phase 1: startup and resource reload, five cold and five warm runs", "status": "todo", "note": "verify the file-cache eviction first"},
+    {"id": "P1-baseline", "title": "Phase 1: baseline runs, 01-benchmark.md and data", "status": "in_progress", "note": "separate baseline stopped after 10 runs; old and new are measured together in the final round"},
+    {"id": "P1-startup", "title": "Phase 1: startup and resource reload, five cold and five warm runs", "status": "todo", "note": "file-cache drop verified (104 MB: 30-36 ms cached, 56-59 ms after the drop); measured in the final batch"},
     {"id": "P2-upstream", "title": "Phase 2: 02-upstream.md, 02-licences.md, mod-manifest.json, THIRD_PARTY_NOTICES.md", "status": "done"},
     {"id": "P3-plan", "title": "Phase 3: Vulkan decision for 26.2 and 03-plan.md", "status": "in_progress", "note": "only the Vulkan decision is left, from the baseline"},
-    {"id": "P4-perf", "title": "Phase 4: performance changes, one per commit, each A/B measured", "status": "in_progress", "note": "four written, none compiled or measured"},
-    {"id": "P4-1.21.11", "title": "Phase 4 on 1.21.11: port each kept change, measure it there", "status": "todo", "note": "user asked for all versions on 2026-12-21"},
-    {"id": "P4-1.8.9", "title": "Phase 4 on 1.8.9: profile, write what helps there, measure it", "status": "todo", "note": "user asked for all versions on 2026-12-21"},
-    {"id": "P4-launcher", "title": "Launcher: versions that fit each other, Java settings", "status": "in_progress", "note": "Iris and Sodium fix written, not tested"},
-    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "in_progress", "note": "written, not compiled"},
-    {"id": "P5-menu-1.8.9", "title": "Phase 5 on 1.8.9: the same new menu", "status": "in_progress", "note": "user asked for all versions on 2026-12-21"},
+    {"id": "P4-perf", "title": "Phase 4: performance changes, one per commit, each A/B measured", "status": "in_progress", "note": "written, tested, run in game; each change is being measured against itself switched off"},
+    {"id": "P4-1.21.11", "title": "Phase 4 on 1.21.11: port each kept change, measure it there", "status": "done", "note": "All five changes measured on 1.21.11 (data/ab-code-1.21.11.md); every one helps there and stays on."},
+    {"id": "P4-1.8.9", "title": "Phase 4 on 1.8.9: profile, write what helps there, measure it", "status": "done", "note": "text-layout, sign-text, particle-light kept and committed one by one; error-checks measured and dropped (data/ab-code-1.8.9.md). Review fixes (text style and colour carry-over, sign text on font change, skin retry) in 8c8a382, c51ad80, e20e280; text-layout depends on the driver mode on this machine (+8% signs in the usual mode, -6% in the fast one), so the final batch measures it again."},
+    {"id": "P4-launcher", "title": "Launcher: versions that fit each other, Java settings", "status": "in_progress", "note": "mod versions done and tested; Java settings wait for their measurement"},
+    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "in_progress", "note": "committed and checked in game on 26.2 and 1.21.11; still to do: old/new screenshots, frame cost, real skin, Mod Menu button"},
+    {"id": "P5-menu-1.8.9", "title": "Phase 5 on 1.8.9: the same new menu", "status": "in_progress", "note": "committed and checked in game; still to do: larger sizes, frame cost"},
     {"id": "P6-verify", "title": "Phase 6: full verification, final benchmarks, review, REPORT.md", "status": "todo"}
   ]
 }

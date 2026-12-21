@@ -1,0 +1,69 @@
+{
+ "plain-gl": {
+  "client": null,
+  "mods": [],
+  "backend": "opengl"
+ },
+ "alone-old-gl": {
+  "client": "client/snowball-client-2.2.0+1.21.11.jar",
+  "mods": [],
+  "backend": "opengl"
+ },
+ "alone-new-gl": {
+  "client": "client/dev-1.21.11.jar",
+  "mods": [],
+  "backend": "opengl"
+ },
+ "alone-none-gl": {
+  "client": "client/dev-1.21.11.jar",
+  "mods": [],
+  "backend": "opengl",
+  "jvm": [
+   "-Xms1024M",
+   "-Xmx7680M",
+   "-Dsnowball.disable=all"
+  ]
+ },
+ "quality-old-gl": {
+  "client": "client/snowball-client-2.2.0+1.21.11.jar",
+  "mods": [
+   "mods-1.21.11/sodium-fabric-0.8.15+mc1.21.11.jar",
+   "mods-1.21.11/iris-fabric-1.10.8+mc1.21.11.jar",
+   "mods-1.21.11/ferritecore-8.2.0-fabric.jar",
+   "mods-1.21.11/ImmediatelyFast-Fabric-1.14.4+1.21.11.jar"
+  ],
+  "backend": "opengl"
+ },
+ "quality-new-gl": {
+  "client": "client/dev-1.21.11.jar",
+  "mods": [
+   "mods-1.21.11/sodium-fabric-0.8.15+mc1.21.11.jar",
+   "mods-1.21.11/iris-fabric-1.10.8+mc1.21.11.jar",
+   "mods-1.21.11/ferritecore-8.2.0-fabric.jar",
+   "mods-1.21.11/ImmediatelyFast-Fabric-1.14.4+1.21.11.jar"
+  ],
+  "backend": "opengl"
+ },
+ "boost-old-gl": {
+  "client": "client/snowball-client-2.2.0+1.21.11.jar",
+  "mods": [
+   "mods-1.21.11/sodium-fabric-0.8.15+mc1.21.11.jar",
+   "mods-1.21.11/lithium-fabric-0.21.4+mc1.21.11.jar",
+   "mods-1.21.11/ferritecore-8.2.0-fabric.jar",
+   "mods-1.21.11/ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
+   "mods-1.21.11/entityculling-fabric-1.12.3-mc1.21.11.jar"
+  ],
+  "backend": "opengl"
+ },
+ "boost-new-gl": {
+  "client": "client/dev-1.21.11.jar",
+  "mods": [
+   "mods-1.21.11/sodium-fabric-0.8.15+mc1.21.11.jar",
+   "mods-1.21.11/lithium-fabric-0.21.4+mc1.21.11.jar",
+   "mods-1.21.11/ferritecore-8.2.0-fabric.jar",
+   "mods-1.21.11/ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
+   "mods-1.21.11/entityculling-fabric-1.12.3-mc1.21.11.jar"
+  ],
+  "backend": "opengl"
+ }
+}
