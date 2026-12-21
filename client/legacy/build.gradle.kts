@@ -62,7 +62,7 @@ sourceSets.main {
 //   ./gradlew -p legacy sceneBenchJar
 val sceneBench: SourceSet = sourceSets.create("scenebench") {
     java.srcDir(rootDir.resolve("../src/scenebench/java"))
-    java.include("**/Legacy*.java", "**/BenchConfig.java", "**/SnowballModules.java")
+    java.include("**/Legacy*.java", "**/BenchConfig.java", "**/SnowballModules.java", "**/GlSync.java")
     compileClasspath += sourceSets.main.get().compileClasspath + sourceSets.main.get().output
 }
 val sceneBenchNamedJar = tasks.register<Jar>("sceneBenchNamedJar") {

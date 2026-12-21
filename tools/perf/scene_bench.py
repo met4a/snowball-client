@@ -10,7 +10,8 @@ affect the next.
 
 The configs file maps a name to {"client": jar or null, "mods": [jars], "backend": "opengl"|"vulkan",
 "jvm": [flags], "options": {options.txt overrides}, "snowball": {config file: content}, "window":
-[width, height] (needs "fullscreen": "false" in the options)}. Relative paths are
+[width, height] (needs "fullscreen": "false" in the options), "account": {"name", "uuid"} (offline; a real
+UUID makes the game fetch that player's public skin)}. Relative paths are
 looked up in the benchmark home (--home, outside the repository).
 """
 import argparse
@@ -230,8 +231,8 @@ def launch(install, home, config, properties, world=None, cold=False, timeout=LA
                "-Xlog:gc,safepoint:file=gc.log:uptime", "-Dfabric.addMods=" + os.pathsep.join(added),
                f"-Dsnowball.scenes.out={out}", *[f"-Dsnowball.scenes{'.' + k if k else ''}={v}" for k, v in properties.items()],
                "-cp", os.pathsep.join(install.classpath), install.main,
-               "--username", "SnowballBench", "--version", install.minecraft, "--gameDir", str(game), "--assetsDir", str(install.assets),
-               "--assetIndex", install.asset_index, "--uuid", "0" * 31 + "1", "--accessToken", "0", "--versionType", "release",
+               "--username", config.get("account", {}).get("name", "SnowballBench"), "--version", install.minecraft, "--gameDir", str(game), "--assetsDir", str(install.assets),
+               "--assetIndex", install.asset_index, "--uuid", config.get("account", {}).get("uuid", "0" * 31 + "1"), "--accessToken", "0", "--versionType", "release",
                "--width", str(width), "--height", str(height), *install.version.arguments]
     if config.get("backend"):
         command += ["--graphicsBackend", config["backend"]]

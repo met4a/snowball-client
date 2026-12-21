@@ -163,6 +163,28 @@ def compare(folder, before, after):
     report(left_out)
 
 
+def side(folder, reference, configs, key="fps"):
+    """One row per scene, one column per configuration: the mean, and its change from the reference configuration."""
+    scenes, left_out = load(folder)
+    title = dict((k, t) for k, t, _ in COLUMNS)[key]
+    print(f"{title}, mean of the runs; change from {reference}; (noise) where the runs overlap.\n")
+    print("| Scene | RD | " + " | ".join(configs) + " |")
+    print("|---" * (len(configs) + 2) + "|")
+    for (scene, distance), found in scenes.items():
+        base = [r[key] for r in found.get(reference, [])]
+
+        def cell(config):
+            runs = [r[key] for r in found.get(config, [])]
+            if not runs:
+                return "-"
+            text = f"{statistics.mean(runs):.0f}"
+            if base and config != reference:
+                text += f" ({100 * (statistics.mean(runs) / statistics.mean(base) - 1):+.0f}%" + (", noise)" if verdict(base, runs) == "noise" else ")")
+            return text
+        print(f"| {scene} | {distance or '-'} | " + " | ".join(cell(c) for c in configs) + " |")
+    report(left_out)
+
+
 def startup(folder):
     print("| Configuration | Cold: launch to title, ms | Warm: launch to title, ms | Resource reload, ms |\n|---|---|---|---|")
     for config in sorted(p for p in Path(folder).iterdir() if p.is_dir()):
@@ -205,6 +227,11 @@ def main():
     comparing = commands.add_parser("compare")
     for name in ("folder", "before", "after"):
         comparing.add_argument(name)
+    beside = commands.add_parser("side", help="every configuration side by side, against one of them")
+    beside.add_argument("folder")
+    beside.add_argument("reference")
+    beside.add_argument("configs", help="comma separated, in column order")
+    beside.add_argument("--metric", default="fps", choices=[k for k, _, _ in COLUMNS])
     commands.add_parser("startup").add_argument("folder")
     commands.add_parser("presentmon").add_argument("files", nargs="+")
     commands.add_parser("selftest")
@@ -213,6 +240,8 @@ def main():
         table(args.folder)
     elif args.command == "compare":
         compare(args.folder, args.before, args.after)
+    elif args.command == "side":
+        side(args.folder, args.reference, args.configs.split(","), args.metric)
     elif args.command == "startup":
         startup(args.folder)
     elif args.command == "selftest":

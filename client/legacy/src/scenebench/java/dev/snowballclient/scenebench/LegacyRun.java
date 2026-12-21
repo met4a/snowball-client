@@ -39,6 +39,7 @@ final class LegacyRun {
 	private static final double VISTA_TURNS = 1 / 20.0;
 	private static final int PARTICLES_PER_TICK = 240;
 	private static final int CHAT_EVERY_TICKS = 40;
+	private static final int RELOADS = 5;
 
 	/** Returns true once the step is complete; {@code seconds} counts from when the step began. */
 	private interface Step {
@@ -65,6 +66,7 @@ final class LegacyRun {
 			if (MinecraftClient.getInstance().currentScreen == null) return false;
 			result.addProperty("title_ms", System.currentTimeMillis());
 			result.addProperty("title_screen", client().currentScreen.getClass().getName());
+			result.addProperty("gl_query_ns", GlSync.nanosPerQuery());
 			return true;
 		});
 		if (config.scenes().contains("prepare")) prepare();
@@ -135,6 +137,12 @@ final class LegacyRun {
 	}
 
 	private void measure() {
+		if (config.scenes().contains("reload")) {
+			JsonArray reloads = new JsonArray();
+			result.add("reload_ms", reloads);
+			for (int i = 0; i < RELOADS; i++) addReload(reloads);
+		}
+		if (config.scenes().contains("textcheck")) addTextCheck();
 		if (config.scenes().contains("menu")) {
 			add("menu settle", STEP_TIMEOUT, s -> s >= TITLE_SETTLE);
 			if (config.screenshots()) addScreenshot("menu");
@@ -144,16 +152,49 @@ final class LegacyRun {
 			addRecording("menufree", 0, MENU_MEASURE);
 			once("restore menu cap", () -> LegacyRecorder.menuUncapped = false);
 		}
+		if (config.scenes().stream().allMatch(LegacyRun::outsideWorld)) return;
 		openWorld();
 		boolean warm = false;
 		for (int distance : config.renderDistances()) {
 			once("render distance " + distance, () -> client().options.viewDistance = distance);
 			for (String id : config.scenes()) {
-				if (id.equals("menu")) continue;
+				if (outsideWorld(id)) continue;
 				addScene(id, distance, warm ? config.settle() : config.warmup());
 				warm = true;
 			}
 		}
+	}
+
+	private static boolean outsideWorld(String id) {
+		return id.equals("menu") || id.equals("reload") || id.equals("startup") || id.equals("textcheck");
+	}
+
+	/** Snowball's recorded text against the game's own drawing of the same lines; see {@link LegacyTextCheck}. */
+	private void addTextCheck() {
+		JsonObject check = new JsonObject();
+		result.add("text_check", check);
+		int[] frames = {0};
+		add("text check warm-up", STEP_TIMEOUT, s -> {
+			if (!FabricLoader.getInstance().isModLoaded("snowballclient") || !LegacyTextCheck.applies()) {
+				check.addProperty("skipped", "Snowball's text-layout is not on");
+				return true;
+			}
+			LegacyTextCheck.warm();
+			return ++frames[0] >= LegacyTextCheck.WARM_FRAMES;
+		});
+		once("text check", () -> {
+			if (!check.has("skipped")) LegacyTextCheck.compare(check, config.out());
+		});
+	}
+
+	/** A resource reload as F3+T starts it; on 1.8.9 it finishes before the call returns. */
+	private void addReload(JsonArray reloads) {
+		add("reload settle", STEP_TIMEOUT, s -> s >= 1);
+		once("reload", () -> {
+			long start = System.nanoTime();
+			client().reloadResources();
+			reloads.add(new JsonPrimitive((System.nanoTime() - start) / 1_000_000));
+		});
 	}
 
 	private void openWorld() {

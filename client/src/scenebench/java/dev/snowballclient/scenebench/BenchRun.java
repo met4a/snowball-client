@@ -132,7 +132,16 @@ final class BenchRun {
 		if (overlay(mc) != null) return false;
 		result.addProperty("title_ms", System.currentTimeMillis());
 		result.addProperty("title_screen", mc.gui.screen().getClass().getName());
+		if (openGl()) result.addProperty("gl_query_ns", GlSync.nanosPerQuery());
 		return true;
+	}
+
+	private static boolean openGl() {
+		//? if >=26.2 {
+		return RenderSystem.getDevice().getDeviceInfo().backendName().equals("OpenGL");
+		//?} else {
+		/*return RenderSystem.getDevice().getBackendName().equals("OpenGL");
+		*///?}
 	}
 
 	private static Overlay overlay(Minecraft mc) {
