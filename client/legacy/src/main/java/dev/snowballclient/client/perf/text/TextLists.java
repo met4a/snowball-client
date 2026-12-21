@@ -9,6 +9,7 @@ import org.lwjgl.opengl.GL11;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Iterator;
+import java.util.Locale;
 import java.util.Map;
 import java.util.function.IntFunction;
 
@@ -18,9 +19,14 @@ import java.util.function.IntFunction;
  * recorded here once, letter for letter the way the game places them, and then drawn with one call.
  *
  * <p>Left to the game: random (§k), underlined and struck-through text, and lines that mix letters from
- * several font pictures. One per font, render thread only.
+ * several font pictures. The game resets bold and italic once per call, not per layer or wrapped line, so a
+ * style left on at the end of one carries into the next; a line is kept apart by the style it starts with,
+ * and leaves behind the style and colour the game would. One per font, render thread only.
  */
 public final class TextLists {
+	public static final int BOLD = 1;
+	public static final int ITALIC = 2;
+
 	/** Counters and coordinates change too often for a list to pay off. */
 	private static final int RECORD_AFTER = 8;
 	private static final int FORGET_AFTER_TICKS = 200;
@@ -39,6 +45,8 @@ public final class TextLists {
 	private static final class Line {
 		final boolean shadow;
 		final int color;
+		/** {@link #BOLD} and {@link #ITALIC} as the line starts. */
+		final int style;
 		final Line next;
 		int uses;
 		int lastTick;
@@ -48,10 +56,14 @@ public final class TextLists {
 		Identifier texture;
 		int width;
 		int lastColor;
+		int endStyle;
+		/** The colour of the line's last colour code, which the game keeps for its next wrapped line, or -1. */
+		int endColor;
 
-		Line(boolean shadow, int color, Line next) {
+		Line(boolean shadow, int color, int style, Line next) {
 			this.shadow = shadow;
 			this.color = color;
+			this.style = style;
 			this.next = next;
 		}
 	}
@@ -63,6 +75,8 @@ public final class TextLists {
 
 	private final Map<String, Line> lines = new HashMap<>();
 	private int lastSweep;
+	private int endStyle;
+	private int endColor;
 
 	// The line being recorded.
 	private final float[] quads = new float[MOST_QUADS * 8];
@@ -72,19 +86,22 @@ public final class TextLists {
 	/**
 	 * Draws the line if it has been recorded.
 	 *
+	 * @param style {@link #BOLD} and {@link #ITALIC} as the game has them on when the line starts
 	 * @return how far the pen moved, or -1 when the game has to draw this one
 	 */
-	public int draw(Font font, String text, float x, float y, int color, boolean shadow, boolean unicode) {
+	public int draw(Font font, String text, float x, float y, int color, boolean shadow, boolean unicode, int style) {
 		int tick = ClientTicks.now();
 		if (tick - lastSweep >= SWEEP_EVERY_TICKS) sweep(tick);
 		if ((color & 0xFC000000) == 0) color |= WHOLE_ALPHA;
 		if (shadow) color = (color & 0xFCFCFC) >> 2 | color & WHOLE_ALPHA;
 		// Without colour codes the list holds no colours, so one serves every colour and every step of a fade.
 		boolean coloured = text.indexOf(CODE) >= 0;
-		Line line = find(text, shadow, coloured ? color : 0);
+		Line line = find(text, shadow, coloured ? color : 0, style);
 		if (line == null) return -1;
 		line.lastTick = tick;
 		if (line.list == 0 && (line.gameDraws || ++line.uses < RECORD_AFTER || !record(line, font, text, color, shadow, unicode))) return -1;
+		endStyle = line.endStyle;
+		endColor = line.endColor;
 		font.textures().bindTexture(line.texture);
 		color(color);
 		GlStateManager.pushMatrix();
@@ -99,15 +116,25 @@ public final class TextLists {
 		return line.width;
 	}
 
-	private Line find(String text, boolean shadow, int color) {
+	/** After {@link #draw} drew a line: the styles still on at its end. */
+	public int endStyle() {
+		return endStyle;
+	}
+
+	/** After {@link #draw} drew a line: the colour the game would now keep for a next wrapped line, or -1 to keep it as it is. */
+	public int endColor() {
+		return endColor;
+	}
+
+	private Line find(String text, boolean shadow, int color, int style) {
 		Line first = lines.get(text);
 		int variants = 0;
 		for (Line line = first; line != null; line = line.next) {
-			if (line.shadow == shadow && line.color == color) return line;
+			if (line.shadow == shadow && line.color == color && line.style == style) return line;
 			variants++;
 		}
 		if (variants >= MOST_VARIANTS) return null;
-		Line line = new Line(shadow, color, first);
+		Line line = new Line(shadow, color, style, first);
 		lines.put(text, line);
 		return line;
 	}
@@ -155,17 +182,22 @@ public final class TextLists {
 		line.texture = null;
 		int pen = 0;
 		int current = color;
-		boolean bold = false;
-		boolean italic = false;
+		line.endColor = -1;
+		boolean bold = (line.style & BOLD) != 0;
+		boolean italic = (line.style & ITALIC) != 0;
 		float step = unicode ? 0.5F : 1F;
+		// The game reads codes from the whole line lower-cased in English, where a dotted capital I becomes two
+		// characters, so after one it reads each code one place late. Recording is rare enough for the copy.
+		String lower = text.toLowerCase(Locale.ENGLISH);
 		for (int i = 0; i < text.length(); i++) {
 			char c = text.charAt(i);
 			if (c == CODE && i + 1 < text.length()) {
-				int code = CODES.indexOf(Character.toLowerCase(text.charAt(++i)));
+				int code = CODES.indexOf(lower.charAt(++i));
 				if (code < 16) {
 					bold = italic = false;
 					int index = (code < 0 ? 15 : code) + (shadow ? 16 : 0);
-					current = font.colors()[index] | color & WHOLE_ALPHA;
+					line.endColor = font.colors()[index];
+					current = line.endColor | color & WHOLE_ALPHA;
 				} else if (code == 17) {
 					bold = true;
 				} else if (code == 20) {
@@ -200,6 +232,7 @@ public final class TextLists {
 		}
 		line.width = pen;
 		line.lastColor = current;
+		line.endStyle = (bold ? BOLD : 0) | (italic ? ITALIC : 0);
 		return count > 0;
 	}
 
@@ -262,9 +295,14 @@ public final class TextLists {
 		return version;
 	}
 
+	/** The font's letters changed, whether or not any lists were kept. */
+	public static void fontChanged() {
+		version++;
+	}
+
 	/** The font itself changed: another resource pack or language. */
 	public void clear() {
-		version++;
+		fontChanged();
 		lines.values().forEach(TextLists::delete);
 		lines.clear();
 	}

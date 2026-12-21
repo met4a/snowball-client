@@ -36,6 +36,19 @@ public abstract class TextRendererMixin {
 	private boolean unicode;
 	@Shadow
 	private boolean rightToLeft;
+	@Shadow
+	private boolean obfuscated;
+	@Shadow
+	private boolean bold;
+	@Shadow
+	private boolean italic;
+	@Shadow
+	private boolean underline;
+	@Shadow
+	private boolean strikethrough;
+	/** The colour the game keeps for the next wrapped line. */
+	@Shadow
+	private int color;
 
 	/** The game's letters in the order of its font picture, taken from the first call that looks one up. */
 	@Unique
@@ -56,13 +69,20 @@ public abstract class TextRendererMixin {
 	@Inject(method = "drawLayer(Ljava/lang/String;FFIZ)I", at = @At("HEAD"), cancellable = true)
 	private void snowball$fromList(String text, float x, float y, int color, boolean shadow, CallbackInfoReturnable<Integer> cir) {
 		if (!Optimizations.TEXT_LAYOUT.on() || rightToLeft || text == null || text.isEmpty()) return;
+		// A style still on from the layer or line before carries into this one; these three only the game draws.
+		if (obfuscated || underline || strikethrough) return;
 		if (snowball$font == null) {
 			if (snowball$glyphs == null) getCharWidth('a');
 			if (snowball$glyphs == null) return;
 			snowball$font = new TextLists.Font(snowball$glyphs, characterWidths, glyphWidths, colorCodes, fontTexture, this::getFontPage, textureManager);
 		}
-		int width = snowball$lists.draw(snowball$font, text, x, y, color, shadow, unicode);
-		if (width >= 0) cir.setReturnValue((int) (x + width));
+		int width = snowball$lists.draw(snowball$font, text, x, y, color, shadow, unicode, (bold ? TextLists.BOLD : 0) | (italic ? TextLists.ITALIC : 0));
+		if (width < 0) return;
+		// Leaves behind what the game's own pass would, for the next layer or wrapped line.
+		bold = (snowball$lists.endStyle() & TextLists.BOLD) != 0;
+		italic = (snowball$lists.endStyle() & TextLists.ITALIC) != 0;
+		if (snowball$lists.endColor() >= 0) this.color = snowball$lists.endColor();
+		cir.setReturnValue((int) (x + width));
 	}
 
 	@WrapOperation(method = "getCharWidth", at = @At(value = "INVOKE", target = "Ljava/lang/String;indexOf(I)I"))
