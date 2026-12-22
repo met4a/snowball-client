@@ -1,8 +1,10 @@
 package dev.snowballclient.client.perf;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.function.Predicate;
 
 /**
@@ -23,6 +25,8 @@ public final class Optimization {
 	private final String description;
 	private final List<String> sameJob;
 	private final List<String> mixins;
+	/** Mods it would get in the way of, each with the reason. */
+	private final Map<String, String> notWith = new LinkedHashMap<>();
 	/** Why it is not installed, or null when its mixins are in. Decided once, before the game starts. */
 	private String blocked = "not installed";
 	/** The player's switch in the menu. */
@@ -35,6 +39,12 @@ public final class Optimization {
 		this.description = description;
 		this.sameJob = sameJob;
 		this.mixins = List.of(mixins);
+	}
+
+	/** Stays out when this mod is installed, for a reason other than doing the same job. */
+	Optimization notWith(String mod, String reason) {
+		notWith.put(mod, reason);
+		return this;
 	}
 
 	public String id() {
@@ -83,6 +93,7 @@ public final class Optimization {
 			if (name.trim().equals("all") || name.trim().equals(id)) return "-D" + KILL_SWITCH;
 		}
 		for (String mod : sameJob) if (isLoaded.test(mod)) return mod + " does this";
+		for (Map.Entry<String, String> mod : notWith.entrySet()) if (isLoaded.test(mod.getKey())) return mod.getValue();
 		return null;
 	}
 

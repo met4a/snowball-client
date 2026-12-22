@@ -34,7 +34,16 @@ public final class Optimizations {
 			List.of("polydium", "iris", "immediatelyfast"),
 			"GlPassMixin");
 
-	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH, FRAMEBUFFERS, PASS_SWITCHES);
+	//? if >=26.2 {
+	/** Graphics API on Default starts on Vulkan. Iris can only draw shaders on OpenGL. */
+	public static final Optimization VULKAN_DEFAULT = new Optimization("vulkan-default", "Vulkan by default", "Start on Vulkan, not OpenGL. Needs a restart",
+			List.of(),
+			"MinecraftBackendMixin").notWith("iris", "Iris needs OpenGL");
+
+	public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH, FRAMEBUFFERS, PASS_SWITCHES, VULKAN_DEFAULT);
+	//?} else {
+	/*public static final List<Optimization> ALL = List.of(TEXT_LAYOUT, PARTICLE_LIGHT, ITEM_REFRESH, FRAMEBUFFERS, PASS_SWITCHES);
+	*///?}
 
 	private Optimizations() {
 	}

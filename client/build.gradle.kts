@@ -106,9 +106,9 @@ tasks {
         if (project.hasProperty("flickerReport")) (this as JavaExec).systemProperty("snowball.flicker.report", "true")
         // Runs only some of the tests, by name: -Ponly=menu,flicker,render
         if (project.hasProperty("only")) (this as JavaExec).systemProperty("snowball.only", project.property("only").toString())
-        // Another graphics backend (26.2 can run on Vulkan): -Pbackend=vulkan
+        // Another graphics backend (26.2 can run on Vulkan): -Pbackend=vulkan. Always named on 26.2, where Snowball starts on Vulkan by default.
         val backend = project.findProperty("backend")?.toString() ?: "opengl"
-        if (backend != "opengl") (this as JavaExec).args("--graphicsBackend", backend)
+        if (sc.current.parsed >= "26.2") (this as JavaExec).args("--graphicsBackend", backend)
         // Compatibility runs: an Iris shader pack the Snowglass test turns on (Iris must be in -PcompatMods.<version>)
         project.findProperty("compatShaderpack")?.let { (this as JavaExec).systemProperty("snowball.compat.shaderpack", it.toString()) }
         // Pretends the glass shaders failed, to check menus fall back to solid panels: -PglassFail
@@ -154,6 +154,8 @@ tasks.matching { it.name == "runClientBench" }.configureEach {
     project.findProperty("benchSetup")?.let { exec.systemProperty("snowball.bench.setup", it.toString()) }
     project.findProperty("benchWarmup")?.let { exec.systemProperty("snowball.bench.warmup", it.toString()) }
     project.findProperty("benchCapture")?.let { exec.systemProperty("snowball.bench.capture", it.toString()) }
+    // The recorded numbers are on OpenGL, so new ones stay comparable.
+    if (sc.current.parsed >= "26.2") exec.args("--graphicsBackend", "opengl")
 }
 
 // The scene benchmark (docs/overhaul/01-benchmark.md): another development-only mod in its own source
