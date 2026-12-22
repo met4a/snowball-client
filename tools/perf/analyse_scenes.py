@@ -107,6 +107,9 @@ def load(folder):
         if run.get("error") or run.get("exit_code"):
             left_out.append(f"{config}/{file.parent.name}: {run.get('error') or 'exit code ' + str(run['exit_code'])}")
             continue
+        if run.get("input_during_run"):
+            left_out.append(f"{config}/{file.parent.name}: someone used the PC during the run")
+            continue
         for scene in run["scenes"]:
             distance = scene["render_distance"]
             name = f"rd{distance}_{scene['scene']}" if distance else scene["scene"]

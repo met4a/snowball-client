@@ -9,7 +9,7 @@ Branch `overhaul/perf-and-menu`, local only, never pushed. Based on released 2.2
 - **Phase 3**: `03-plan.md`, except the Vulkan decision, which waits for the baseline.
 
 ## Running
-- Next: full build and tests, fresh jars into `../snowball-bench/client/`, then the final batch (`final.sh` in the scratchpad; setups `data/configs-final*.json`, `configs-menu-720p*.json`), at the protocol's 60 s warm-up, 10 s settle, 20 s measured, five interleaved launches. About 18 h, in this order: 720p menu shots; start-up and reload (5 cold, 5 warm); 1.8.9 with 5 setups (plain, old, new, all changes off, text-layout off); 1.21.11 with 8 (adds all changes off); 26.2 with 16 (adds all changes off); 26.2 at render distance 32.
+- **Final batch, started 11:23** (`../snowball-bench/final/`, log `../snowball-bench/final.log`). Build and tests passed first (26.2 and 1.21.11: 320 tests each, 0 failures, 1 skipped; 1.8.9 builds); the bench jars are byte-identical to that build. 720p menu shots done 11:28 (launches flagged for input, pictures fine), start-up done 12:41, 1.8.9 render distance 12 done about 14:37. Script `final.sh` in the scratchpad; setups `data/configs-final*.json`, `configs-menu-720p*.json`; the protocol's 60 s warm-up, 10 s settle, 20 s measured, five interleaved launches. About 18 h, in this order: 720p menu shots; start-up and reload (5 cold, 5 warm); 1.8.9 with 5 setups (plain, old, new, all changes off, text-layout off); 1.21.11 with 8 (adds all changes off); 26.2 with 16 (adds all changes off); 26.2 at render distance 32.
 
 ## Committed
 - `44c26b4` new main menu on all three versions. `36d6f76` launcher installs the Sodium that Iris was built for.
@@ -60,16 +60,48 @@ Every change is kept on every version it exists on. Tables in `data/ab-code-*.md
 - **Entities** is now the slowest 26.2 scene: Sodium building models (34%) and vanilla copying vertices to the GPU (`StagedVertexBuffer`, 19%) are where the time goes. No cheap win left there that our own code can take.
 - The monitor runs at 180 Hz (Windows reports it), not 60 Hz: fixed in `00-recon.md` and `01-benchmark.md`.
 - 1.8.9 benchmark now times start-up and reloads too (`LegacyRun`).
+- **The new 1.8.9 menu lost the "Not affiliated with Mojang or Microsoft" line** that 2.2.0's showed (seen in the batch's 720p pictures). The shared view drew it only as the Credits link, and 1.8.9 has no credits to open. Fixed in `TitleMenuView` (plain text when there are no credits; 26.2 and 1.21.11 unchanged) with a test; built and tested after the batch, since nothing may build while it runs. Not in the measured jars: one more line of text on the 1.8.9 menu.
+- **Vulkan, what already exists**: vanilla 26.2 lists Graphics API in its own Video Settings (`VideoSettingsScreen`, `options.preferredGraphicsBackend()`), Sodium on its General page. Vanilla already falls back to the other backend when one fails to start, and after an unclean start resets a Vulkan choice to Default (OpenGL first). A launcher `--graphicsBackend` flag would lose that reset; Snowball's launcher passes none. So the option and the recovery path exist without new code; only the default is left, from the batch.
+
+## Final batch results so far
+- **1.8.9** (5 launches a setup, `../snowball-bench/final/1.8.9`; `gl_query_ns` 1,170 to 1,680 on every launch but one, so no mode change): against 2.2.0, signs 118 to 141 (+18.7%, 1% low +26.7%, garbage 2,180 to 297 KB a frame), particles 271 to 348 (+28.3%); terrain, entities, HUD and inventory level on average, terrain 1% low -3.9% and 0.1% low -4.9% (runs apart; against the same jar with every change off, noise). Text-layout on its own: signs +7.6% (131 to 141), HUD +2%, so it stays on. Against plain Minecraft: signs +15%, particles +25%, terrain and entities -2 to -3%, HUD -30% and inventory -27%, because Snowball draws about a dozen HUD widgets plain Minecraft has none of (same in 2.2.0). Menu uncapped: 2.2.0 873, new 785 (-10%): 0.93 ms CPU and 0.58 ms GPU a frame against 0.85 and 0.44; capped, 30 to 180 FPS (the cap, not speed).
+- **Start-up and reload** (medians of 5 cold and 5 warm launches, 20 reloads): no change made start-up faster, and none was aimed at it. 26.2: plain 14.24 s cold, Snowball alone 14.33 (2.2.0) and 14.38 (new), with mods 14.99 and 14.80 (ranges overlap); reload about 1.03 to 1.05 s everywhere. 1.21.11: about 21 s for all, reload level. 1.8.9: cold 8.51 plain, 8.57 2.2.0, **8.78 new (+0.2 s, ranges apart)**, warm level, reload level (0.56 to 0.58 s). Java settings on 26.2 with mods: Mojang's flags 15.07 s cold, G1 with compact headers 14.94, the launcher's own 14.80: neither helps start-up.
+- **Logs** (every run keeps its `latest.log.gz`): no mixin warnings or conflicts on any version. Errors per launch: 2.2.0 two, new build three, plain Minecraft three. The third is "Couldn't connect to realms": the new menu has a Realms entry and asks Realms what vanilla's title screen asks; the offline bench account can't reach it, as with plain Minecraft. Warnings are the same in old, new and plain (1.8.9: the sound library's author lines; with mods: Entity Culling's refmap and Sodium's driver notice). The gate's line shows it working: with ImmediatelyFast, `pass-switches` is left out.
+- **Sodium turns NVIDIA's threaded optimisation off for its own process** (`NVIDIA_THREADED_OPTIMIZATIONS_BROKEN` workaround in every log with Sodium). Setups with Sodium therefore run without it, the others with the driver's default (Auto). This fits the 1.8.9 mode change seen earlier.
+- **Disturbed launches.** From 15:00 to 16:08 someone used the PC: 11 of the 1.21.11 launches are flagged for input, three of them ran at 10 FPS (Minecraft's limit for a minimised window). On 26.2, `plain-vk` and `alone-old-gl` run1 are flagged. `analyse_scenes.py` now leaves out any launch flagged for input, as the protocol says; the missing launches are run again after the batch (1.21.11: two more launches of every setup). Since about 15:20 **Adobe Desktop Service** (Creative Cloud) has used about 5% of the machine all the time, so load before each launch is 10 to 19% instead of 3 to 8%. Launches are interleaved, so every setup carries it alike.
+- **1.21.11, first look** (3 or 4 undisturbed launches a setup; final after the top-up), average FPS against plain Minecraft: Snowball alone new terrain +13%, entities +21%, particles +35%, HUD -7% (2.2.0 alone: -4%, -6%, -1%, -26%); with mods new terrain +34%, entities +70%, signs +56%, particles +47%, HUD +25%, flight +43% (2.2.0 with mods +20%, +60%, +41%, +16%, 0%, +36%); Visual Quality new terrain +27%, HUD +22%. New against 2.2.0 with mods: terrain +10.8%, particles +26.1%, HUD +25.0% (1% low +25.8%), inventory +21.5%, flight +5.2%; alone: entities +28.9%, particles +36.3%, inventory +28.4%, the rest noise so far.
+- **The batch stopped at 23:25 on 2026-12-21: the PC was powered off** (System log, event 1074), in round 4 of 5 on 26.2. Finished there: rounds 1 to 3 of all 16 setups, round 4 of 9. Flagged for input and left out: `plain-vk` run1, `alone-old-gl` run1, `alone-new-vk` run2, `alone-old-vk` run2, `boost-old-gl` run4. Render distance 32 has not run at all.
+- **26.2 so far** (2 to 4 undisturbed launches a setup, not final), average FPS against plain Minecraft on OpenGL:
+
+  | Scene | plain | 2.2.0 alone | new alone | 2.2.0 mods | new mods | new Visual Quality | plain Vulkan | new mods Vulkan |
+  |---|---|---|---|---|---|---|---|---|
+  | terrain | 785 | +1% (noise) | +16% | +35% | +49% | +33% | +53% | +100% |
+  | entities | 166 | -3% (noise) | +39% | +79% | +103% | +80% | +45% | +133% |
+  | signs | 178 | +6% (noise) | +11% | +56% | +89% | +61% | +18% | +119% |
+  | particles | 298 | -2% (noise) | +33% | +17% | +48% | +40% | +24% | +89% |
+  | hud | 634 | -20% | -7% | +3% (noise) | +28% | +15% | +60% | +107% |
+  | inventory | 548 | -18% | -8% | +4% (noise) | +26% | +16% | +58% | +105% |
+  | flight | 660 | 0% (noise) | +12% | +38% | +54% | +35% | +51% | +133% |
+
+  New against 2.2.0 with mods, OpenGL: +10.8% (terrain) to +27.2% (particles). On Vulkan our gains are signs, particles, HUD and inventory (+16 to 28%); terrain and flight level. Vulkan against OpenGL, new with mods: +14.5% (entities) to +62.6% (inventory), 1% lows level or better. The new menu uncapped is 11% slower than 2.2.0's on OpenGL, 14% on Vulkan. Java settings and shadows not read yet.
+
+## To resume
+1. The PC must be free for about 5 hours, not shut down, with no game open, and the power plan back on Balanced (Razer Cortex switches it while a game runs; it was on "Razer Cortex Power Plan" at 23:30 on 2026-12-22). Adobe Creative Cloud was quit on 2026-12-22 with the user's yes; it comes back after a restart.
+2. Finished runs are skipped, so the last two 26.2 lines of the batch script can be run again as they are:
+   - `python -B tools/perf/scene_bench.py run --configs docs/overhaul/data/configs-final.json --out ../snowball-bench/final/26.2 --runs 5 --rd 12 --warmup 60 --settle 10 --measure 20 --screenshots`
+   - the same with `--only plain-gl,alone-old-gl,alone-new-gl,boost-old-gl,boost-new-gl,boost-old-vk,boost-new-vk --out ../snowball-bench/final/26.2-rd32 --rd 32 --scenes terrain,flight`, without `--screenshots`
+   - 1.21.11 top-up: `--minecraft 1.21.11 run --configs docs/overhaul/data/configs-final-1.21.11.json --out ../snowball-bench/final/1.21.11 --first 6 --runs 2` with the same timing options.
+   Round 4 of 26.2 would then mix two days; add a whole round (`--first 6 --runs 1`) and say so in the report.
+3. Not built or tested yet: the disclaimer fix in `TitleMenuView` and its test (uncommitted). Then retake the 1.8.9 menu pictures.
+4. Then: the 1.8.9 cold start (+0.2 s) with JFR, the Vulkan default and Java settings, `REPORT.md` (a draft with gaps, uncommitted; so is the Vulkan section of `03-plan.md`).
 
 ## Open questions
 - The 1.21.11 and 26.2 HUD scenes show recipe and advancement toasts; same in every configuration, so comparisons stand.
 - The benchmark uses Fabric Loader 0.19.5 for 1.8.9 too (Snowball's 1.8.9 build asks for 0.19.3 or newer).
 
 ## Next
-1. Full build and tests; commit docs and data.
-2. Copy the fresh jars into `../snowball-bench/client/` and start the final batch.
-3. During it: `REPORT.md` skeleton, results sections of `01-benchmark.md`, Vulkan decision in `03-plan.md`.
-4. After it: analysis; launcher Java settings if the numbers favour them; `REPORT.md` with the numbers.
+1. During the batch: `REPORT.md` skeleton, results sections of `01-benchmark.md`, Vulkan decision in `03-plan.md`.
+2. After it: build and test the disclaimer fix; analysis; launcher Java settings if the numbers favour them; `REPORT.md` with the numbers.
 
 ## Scope, as the user set it on 2026-12-21
 **"I want these to be for all versions and built in."** So:
