@@ -221,6 +221,8 @@ public final class TitleMenuView extends View {
 	private double measuredDensity;
 	private boolean measuredSmooth;
 	private String version = "";
+	/** Where the disclaimer starts when it is plain text (no credits to open), or -1 when it does not fit. */
+	private int disclaimerX = -1;
 	/** How far the snowball has rolled, in GUI units, and where it was last frame. */
 	private float rolled;
 	private float rollerAt = Float.NaN;
@@ -439,9 +441,11 @@ public final class TitleMenuView extends View {
 		retry.place(x - 4 - PLATE_H, y, PLATE_H, PLATE_H);
 
 		version = "Snowball Client " + client.version() + "  ·  Minecraft " + actions.minecraftVersion() + (actions.demo() ? " Demo" : "") + (actions.modded() ? " (modded)" : "");
-		if (credits == null) return;
 		// Both footer lines share one row, so on a narrow window the disclaimer gives way first.
 		boolean both = margin * 2 + UiText.width(c, version, UiText.DETAIL) + 10 + UiText.width(c, DISCLAIMER, UiText.DETAIL) <= width;
+		// Where the game has no credits screen the disclaimer is still shown, as plain text.
+		disclaimerX = credits == null && both ? width - margin - UiText.width(c, DISCLAIMER, UiText.DETAIL) : -1;
+		if (credits == null) return;
 		credits.shown = both ? DISCLAIMER : "Credits";
 		int creditsW = UiText.width(c, credits.shown, UiText.DETAIL);
 		int line = Math.round(UiText.lineHeight(c, UiText.DETAIL));
@@ -780,6 +784,7 @@ public final class TitleMenuView extends View {
 		int colour = Theme.lerpColor(theme.mutedText(), theme.text(), 0.35f);
 		int y = height - 6 - Math.round(UiText.lineHeight(c, UiText.DETAIL));
 		UiText.draw(c, version, UiText.DETAIL, margin, y, scaleAlpha(colour, alpha));
+		if (disclaimerX >= 0) UiText.draw(c, DISCLAIMER, UiText.DETAIL, disclaimerX, y, scaleAlpha(colour, alpha));
 		if (credits == null) return;
 		if (credits.focused) focusRing(c, credits, 3, alpha);
 		UiText.draw(c, credits.shown, UiText.DETAIL, credits.x, y, scaleAlpha(Theme.lerpColor(colour, 0xFFFFFFFF, credits.hover.get()), alpha));

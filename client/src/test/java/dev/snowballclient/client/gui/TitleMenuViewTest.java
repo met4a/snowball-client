@@ -48,6 +48,7 @@ class TitleMenuViewTest {
 		final List<String> done = new ArrayList<>();
 		String blocked;
 		boolean demo;
+		boolean noCredits;
 		SkinState skin = SkinState.READY;
 		List<RecentServers.Server> servers = List.of(new RecentServers.Server("A very long server name indeed", "play.example.com:25565"),
 				new RecentServers.Server("", "192.0.2.1"), new RecentServers.Server("Third", "third.example"), new RecentServers.Server("Fourth", "fourth.example"));
@@ -65,7 +66,7 @@ class TitleMenuViewTest {
 		@Override public void language() { done.add("language"); }
 		@Override public boolean hasAccessibility() { return true; }
 		@Override public void accessibility() { done.add("accessibility"); }
-		@Override public Runnable credits() { return () -> done.add("credits"); }
+		@Override public Runnable credits() { return noCredits ? null : () -> done.add("credits"); }
 		@Override public void quit() { done.add("quit"); }
 		@Override public void showVanillaTitle() { fail("the menu is on"); }
 		@Override public String minecraftVersion() { return "26.2"; }
@@ -154,6 +155,19 @@ class TitleMenuViewTest {
 		}
 		target(view, "Not affiliated with Mojang or Microsoft").press();
 		assertEquals(List.of("singleplayer", "multiplayer", "realms", "mods", "options", "quit", "friends", "language", "accessibility", "join third.example", "credits"), actions.done);
+	}
+
+	@Test
+	void theDisclaimerIsShownEvenWithNoCreditsToOpen() throws InterruptedException {
+		actions.noCredits = true;
+		TitleMenuView view = shown(854, 480);
+		// The menu fades in, and text too faint to see is not drawn.
+		for (int i = 0; i < 200 && !canvas.drawn.contains("Not affiliated with Mojang or Microsoft"); i++) {
+			Thread.sleep(5);
+			view.render(canvas, -1, -1, 0f);
+		}
+		assertTrue(canvas.drawn.contains("Not affiliated with Mojang or Microsoft"));
+		assertThrows(AssertionError.class, () -> target(view, "Not affiliated with Mojang or Microsoft"));
 	}
 
 	@Test
