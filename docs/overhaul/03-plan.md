@@ -52,17 +52,18 @@ What already exists, read from 26.2's own source and Sodium's (`notes/sodium.md`
 
 - **The option.** Vanilla lists Graphics API in its own Video Settings (`VideoSettingsScreen`, `options.preferredGraphicsBackend()`): Default, OpenGL, Vulkan. Sodium shows the same option on its General page as "Prefer Vulkan". A player can choose Vulkan with or without Sodium; nothing for Snowball to add.
 - **The recovery path.** If the chosen backend fails to start, vanilla logs it, closes the window and tries the other one; only if both fail does the game stop with a message. After a start that did not end cleanly, a Vulkan choice is reset to Default, which tries OpenGL first. A `--graphicsBackend` launch argument skips that reset, so the launcher must not force a backend; it doesn't.
-- **What would need code** is only a different default, which the measurements below decide.
+- **What needs code** is only a different default.
 
 **What was measured** (`data/final-26.2.md`, one PC, render distance 12): Vulkan is faster in every in-game scene. With the FPS Boost mods, against the same build on OpenGL: terrain +34%, entities +15%, signs +16%, particles +27%, HUD +61%, inventory +63%, flight +51%; 1% lows level or better everywhere.
 
-**Decision: OpenGL stays the default. Vulkan stays the player's choice, and the report recommends it to players with a graphics card of their own who don't use shaders.** Speed is not what holds it back:
+**Decision (the user's, 2026-12-23): Vulkan is the default on 26.2 where Iris is not installed.** My advice had been to wait for an AMD card and an integrated GPU; the user chose the speed now. How it works (`vulkan-default`: `perf/DefaultBackend`, `mixin/perf/MinecraftBackendMixin`):
 
-1. **Shaders stop working.** Iris 1.11.4, the newest for 26.2 on 2026-12-20, says so itself (read from its jar): "Iris cannot run when using Vulkan", and choosing Vulkan on its settings page warns that it "will remove your ability to use shaders". A Vulkan default would break the Visual Quality profile's purpose.
-2. **One NVIDIA card is not enough evidence for everybody.** No AMD, Intel or integrated graphics was measured, and render distance 32 was not either.
-3. **It is experimental on this version.** Sodium's changelog says so, and Mojang made Vulkan its own default only in 26.4.
+- **It changes only what "Default" means.** A player who picked OpenGL or Vulkan under Graphics API keeps their pick, and `options.txt` still says `default`.
+- **Vulkan goes first only if Minecraft's own check finds a card that can run it.** OpenGL stays second, so a card that passes the check and still fails gets OpenGL in the same start.
+- **A start that never reached the menu ends on OpenGL.** Vanilla moves Vulkan back to Default and Default on to OpenGL. With Default meaning Vulkan the first step would only fail again, so it goes straight to OpenGL. Any start that is cut short counts, also one closed by hand while loading: that player stays on OpenGL until they pick Default or Vulkan again.
+- **With Iris installed nothing changes.** Iris 1.11.4, the newest for 26.2 on 2026-12-20, says so itself (read from its jar): "Iris cannot run when using Vulkan". Adding Iris later brings OpenGL back at the next start.
 
-What would change this: the same batch on an AMD and an integrated GPU. The default could then be Vulkan where Iris is not installed.
+What is still open: no AMD, Intel or integrated graphics and no Mac was tried; Sodium's changelog calls Vulkan experimental on this version, and Mojang made it its own default only in 26.4. A mod that calls OpenGL directly can crash on Vulkan; of the mods the launcher's profiles install only Sodium and Iris contain such calls, and Sodium supports both.
 
 **1.21.11 and 1.8.9** have no Vulkan. The two ways to add it there are ruled out (Polydium's licence; VulkanMod drops Sodium and Iris). A player who wants it has Snowball on 26.2 already. Moving Snowball to 26.4, where Vulkan is the default and newer Iris builds have a Vulkan backend (from the research in the brief, not checked here), is the clean route to Vulkan for everyone; it needs a port to Renderpearl and SDL3 and was not part of this work.
 

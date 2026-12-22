@@ -1,15 +1,15 @@
 # Snowball overhaul: report
 
-Every number below comes from benchmark runs made on 2026-12-21 on one PC, with raw files in `data/runs/` and the protocol in `01-benchmark.md`. The branch is `overhaul/perf-and-menu`: local, not pushed, not released.
+Every speed below comes from benchmark runs made on 2026-12-21 on one PC, with raw files in `data/runs/` and the protocol in `01-benchmark.md`. The branch is `overhaul/perf-and-menu`: local, not pushed, not released.
 
 ## Outcome
 
 **Snowball is faster on all three versions, and the new main menu is in.** Everything is built into Snowball's own jar.
 
-- **With the launcher's FPS Boost mods**, the new build runs 11 to 27% faster than 2.2.0 on 26.2 and 5 to 26% faster on 1.21.11, in every in-game scene. Against plain Minecraft that makes 26 to 103% more FPS on 26.2 and 25 to 70% on 1.21.11.
-- **Snowball with no other mods** used to be level with plain Minecraft or slower. On 26.2 it is now 11 to 39% faster in the world and 7 to 8% slower with every HUD module on (2.2.0: 18 to 20% slower).
+- **With the launcher's FPS Boost mods**, on OpenGL, the new build runs 11 to 27% faster than 2.2.0 on 26.2 and 5 to 26% faster on 1.21.11, in every in-game scene. Against plain Minecraft that makes 26 to 103% more FPS on 26.2 and 25 to 70% on 1.21.11.
+- **Snowball with no other mods** used to be level with plain Minecraft or slower. On 26.2 with OpenGL it is now 11 to 39% faster in the world and 7 to 8% slower with every HUD module on (2.2.0: 18 to 20% slower).
 - **1.8.9**: sign-heavy views +19%, particle-heavy views +28% over 2.2.0; everything else is level.
-- **Vulkan is the largest gain still open on 26.2:** 15 to 63% faster than OpenGL with the same mods. It stays off by default, because Iris shaders do not run on it and only one graphics card was tested. **This is the one decision left for you.**
+- **26.2 now starts on Vulkan where Iris is not installed** (your decision of 2026-12-23). It ran 15 to 63% faster than OpenGL with the same mods, which makes 89 to 133% over plain Minecraft on its own default; Snowball alone gets 27 to 54%. It was measured on one NVIDIA card only, and falls back to OpenGL when it can't start.
 - **No gain:** start-up and resource reloads are level, and 1.8.9 starts about 0.2 s slower from cold. The new menu costs 0.04 to 0.13 ms more per frame than the old one.
 - **Measured less than planned:** the PC was powered off with 23 of the 80 launches on 26.2 still to go, and render distance 32 was never measured. Details under "Not verified".
 
@@ -26,6 +26,7 @@ All of it is in Snowball's own jar, on every version it applies to. Sodium, Iris
 | Fewer buffer switches (`pass-switches`) | 26.2, 1.21.11 | OpenGL passes stay on one framebuffer instead of switching back to the window's in between | `52eb9c3` |
 | Sign text (`sign-text`) | 1.8.9 | A sign's lines are fitted to its width once, not every frame | `673b9ec`, `c51ad80` |
 | Smart Culling steps aside | 26.2, 1.21.11 | When Entity Culling is installed, Snowball's own culler stops, so the two don't do the same job | `b072505` |
+| Vulkan by default (`vulkan-default`) | 26.2 | Graphics API on Default starts on Vulkan. Not with Iris, not when Minecraft finds no card for it, not after a failed start; a player's own pick is kept | `67a8770` |
 | New main menu | all three | Large 3D preview of the signed-in player's skin, turned with the mouse or keys; Snowball's look; every vanilla destination kept | `44c26b4`, `e20e280`, `68b107c` |
 | Launcher: matching mod versions | launcher | Installs the exact Sodium that Iris was built for. 2.2.0's Visual Quality profile did not start on 26.2 (Sodium 0.9.4 with Iris 1.11.4) | `36d6f76` |
 | Launcher: Mojang's Java settings | launcher, Minecraft 26.2 and newer | Passes the settings in Mojang's own version file (ZGC, compact object headers), which the launcher used to drop. Only with 4 GB of memory or more, and never when the player chose a garbage collector | `a064385` |
@@ -103,6 +104,20 @@ On Vulkan the OpenGL-only changes have nothing to do, so terrain and flying stay
 
 Most of this is Minecraft's and Sodium's own work: plain Minecraft gains 18 to 60% from Vulkan too.
 
+What a player gets on 26.2 without Iris, now that Vulkan is the default (average FPS, change from plain Minecraft on its own default, OpenGL):
+
+| Scene | Plain, OpenGL | Plain, Vulkan | Snowball alone, Vulkan | With mods, Vulkan |
+|---|---|---|---|---|
+| Terrain | 785 | 1202 (+53%) | 1189 (+51%) | **1569 (+100%)** |
+| 400 mobs | 166 | 240 (+45%) | 238 (+43%) | **387 (+133%)** |
+| Signs, chests, banners | 178 | 210 (+18%) | 227 (+27%) | **390 (+119%)** |
+| Particles | 298 | 370 (+24%) | 460 (+54%) | **562 (+89%)** |
+| Every HUD module | 634 | 1011 (+60%) | 944 (+49%) | **1310 (+107%)** |
+| The same, inventory open | 548 | 866 (+58%) | 822 (+50%) | **1121 (+105%)** |
+| Flying into new chunks | 660 | 998 (+51%) | 981 (+49%) | **1536 (+133%)** |
+
+These runs chose Vulkan with a launch argument, before it was the default. The renderer is the same either way.
+
 ### Which change gave what
 
 Each change against itself switched off (3 launches a side, quick settings; full tables in `data/ab-code-*.md`):
@@ -145,10 +160,11 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 
 ## What was checked
 
-- **Build and tests:** all three versions build. 26.2 and 1.21.11: 321 tests each, 0 failures, 1 skipped as before. Launcher: 226 tests, 0 failures. 1.8.9 has no unit tests of its own.
-- **In the game:** the game tests on 26.2 and 1.21.11 passed: singleplayer world, menu switch, every screen the menu links to. 1.8.9's menu was checked by launching it and looking at screenshots. These ran before the last two commits (the 1.8.9 disclaimer line and the launcher's Java settings).
+- **Build and tests:** all three versions build. Before the Vulkan default, 26.2 and 1.21.11 had 321 tests each, 0 failures, 1 skipped as before; its own results are below. Launcher: 226 tests, 0 failures. 1.8.9 has no unit tests of its own.
+- **In the game:** the game tests on 26.2 and 1.21.11 passed: singleplayer world, menu switch, every screen the menu links to. 1.8.9's menu was checked by launching it and looking at screenshots. These ran before the last three code commits (the 1.8.9 disclaimer line, the launcher's Java settings and the Vulkan default).
 - **Logs:** every benchmark launch ended cleanly, with no mixin conflicts and the same warnings as 2.2.0. The new menu adds one log error for an account that can't reach Realms ("Couldn't connect to realms"), the same one plain Minecraft logs.
 - **Vulkan and OpenGL:** every scene drew correctly on both with all changes on.
+- **The Vulkan default:** 26.2 was started to the main menu eight times on 2026-12-23, windowed. Default gives Vulkan, alone and with the FPS Boost mods. OpenGL is used with Iris, with "Prefer OpenGL" picked, with the Engine Tweaks switch off, with no Vulkan driver (no failed attempt, no error), and after a start that never reached the menu, whether the setting was Default or Vulkan. No new warnings or mixin trouble. After this change 26.2 passes 327 tests and 1.21.11 321, 0 failures, 1 skipped each; 1.21.11's jar contains none of it.
 - **Skin:** a real skin with outer layer and cape was shown correctly, using a public account.
 - **Review:** a fresh read-only review of the whole diff found six faults, all on 1.8.9, all fixed (`data/review-fixes-1.8.9.md`).
 
@@ -167,7 +183,8 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 
 - **Render distance 32**: not measured on any version.
 - **26.2 has fewer launches than the five planned.** 2.2.0 alone on OpenGL has only two, so "alone, 2.2.0 against new" on 26.2 is the weakest comparison here.
-- **Other hardware**: one PC, one NVIDIA card. No AMD, Intel or integrated graphics, and no slower processor.
+- **Other hardware**: one PC, one NVIDIA card. No AMD, Intel or integrated graphics, no Mac, and no slower processor. This matters most for the Vulkan default.
+- **The game tests on Vulkan**: only the scenes above were looked at there. The full game tests ran on OpenGL.
 - **Java settings**: measured with a 7.5 GB heap and 16 processor threads. ZGC works alongside the game, so a 4-thread PC may lose average FPS.
 - **The disclaimer line on 1.8.9** passes its test but has not been seen in the game. The 1.8.9 menu pictures predate it.
 - **1.8.9's extra 0.2 s**: the likely cause is painting the new menu's background, which takes 0.23 to 0.25 s the first time in a fresh Java process. Not confirmed in the game.
@@ -180,7 +197,9 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 - **1.8.9 text from display lists.** A mod that records the game's text into a display list of its own keeps a call to one of Snowball's lists, which Snowball may later delete or re-record. No such mod is known; the kill switch covers it.
 - **1.8.9 speed depends on the driver's mode.** For twenty minutes on 2026-12-21 the same jars ran 1.8.9's sign scene at 205 FPS instead of about 130, and in that mode text-layout cost 6% instead of gaining 8% (`data/review-fixes-1.8.9.md`). Every final run records `gl_query_ns` to show which mode it had, and all but one of the 25 final 1.8.9 launches were in the usual one.
 - **Hooks are written for one game version each.** The gate checks the exact version and stands a change down on any other, so a game update turns the changes off rather than breaking them.
-- **Vulkan on 26.2 is experimental**, by Sodium's own description. Minecraft falls back to OpenGL if it fails to start, and goes back to its default after an unclean start.
+- **Vulkan on 26.2 is experimental**, by Sodium's own description, and Snowball now starts on it. If it can't start, the player gets OpenGL in the same start; if the game dies before the menu, OpenGL from the next start on. A crash later, in a world, does not switch back by itself: the player has to pick "Prefer OpenGL".
+- **Other mods on Vulkan.** A mod that calls OpenGL directly can crash there. None of the launcher's profile mods does, apart from Sodium, which supports both, and Iris, which keeps the game on OpenGL.
+- **Exclusive fullscreen on Vulkan** was listed by Mojang as not working in the 26.2 snapshots (MC-307383); whether the release fixed it was not checked.
 - **Mojang's Java settings** use more processor time in the background in exchange for shorter pauses.
 
 ## Permissions pending
@@ -194,13 +213,14 @@ Nothing Snowball ships needs a permission: no third-party code is bundled or cop
 
 ## How to switch each change off
 
-- **In the game:** Snowball menu → FPS Boost → Engine Tweaks lists every change on this version, each with its own switch, applied at once. Turning the module off turns them all off.
+- **In the game:** Snowball menu → FPS Boost → Engine Tweaks lists every change on this version, each with its own switch, applied at once (Vulkan by default: at the next start). Turning the module off turns them all off.
 - **At launch:** `-Dsnowball.disable=<id>[,<id>…]` with the ids in the first table, or `-Dsnowball.disable=all`. The game log names what is on.
 - **Smart Culling stepping aside:** remove Entity Culling, or turn Smart Culling off.
 - **New main menu:** Snowball menu → Menu & Accessibility → "Snowball main menu" off shows Minecraft's title screen.
 - **Launcher versions:** the profile's mod list; a mod with no matching version is installed as before.
 - **Java settings:** put `-XX:+UseG1GC` in the instance's JVM arguments, and the launcher adds none of Mojang's.
 
-## For you to decide
+## Switching back to OpenGL on 26.2
 
-**Should Vulkan become the default on 26.2 for players without Iris?** My advice is not yet: test it on an AMD card and an integrated GPU first. Until then, tell players with their own graphics card and no shaders to try it: Options → Video Settings → Graphics API → Vulkan, then restart. The reasoning is in `03-plan.md`, "Vulkan on 26.2".
+- **One player:** Options → Video Settings → Graphics API → "Prefer OpenGL", then restart.
+- **Everyone:** take `VULKAN_DEFAULT` out of `perf/Optimizations.ALL`, and `DefaultBackendTest` with it. "Default" is then Minecraft's own again.

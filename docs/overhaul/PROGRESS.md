@@ -13,7 +13,7 @@ The user chose to finish without the rest of the benchmark ("Finish without it")
 - Build and tests at `a064385`: 26.2 and 1.21.11 321 tests each, 0 failures, 1 skipped; 1.8.9 builds; launcher 226 tests, 0 failures, typecheck clean.
 - `68b107c` disclaimer back on the 1.8.9 menu. `a064385` launcher passes Mojang's Java settings on 26.2 and newer.
 - **Java settings decided from the runs:** Mojang's set against the launcher's own, 4 launches a side: 0.1% lows +45% terrain, +43% HUD, +28% inventory, +120% flight (runs apart), average -6 to +1% (noise). Compact headers alone and shadows off: noise everywhere, so neither is used.
-- **Vulkan decided:** OpenGL stays the default. Iris 1.11.4 has no shaders on Vulkan (read from its jar), and only one NVIDIA card was measured. Reasoning in `03-plan.md`.
+- **Vulkan decided by the user, 2026-12-23 ("Make Vulkan default"):** default on 26.2 where Iris is not installed. My advice had been to wait for other graphics cards. `vulkan-default`, how it works in `03-plan.md`. Build after it: 26.2 327 tests, 1.21.11 321, 0 failures, 1 skipped each; 1.21.11's jar has none of it. Started 26.2 to the menu eight times on an invisible desktop to check it (results in `REPORT.md`).
 - **1.8.9 cold start:** `TitleArt.prepare` takes 229 to 252 ms the first time in a fresh Java 21 process and about 45 ms after that (timed outside the game, 1080p sizes). That is the size of the +0.2 s, but it was not confirmed in the game. Painting it on another thread during start-up would hide it; not done, because it can't be checked on a Mac here.
 - Not done in the game after the last two commits: the 1.8.9 disclaimer line and the launcher's Java settings through the launcher itself. The user was using the PC, and game windows would have opened over theirs.
 - Final tables in `data/final-*.md`, every raw run (disturbed ones too) in `data/runs/final/`.
@@ -105,7 +105,7 @@ Every change is kept on every version it exists on. Tables in `data/ab-code-*.md
 - The benchmark uses Fabric Loader 0.19.5 for 1.8.9 too (Snowball's 1.8.9 build asks for 0.19.3 or newer).
 
 ## Next
-Nothing is open. Possible follow-ups: measure Vulkan on an AMD card and an integrated GPU; render distance 32; look at the 1.8.9 menu once in the game.
+Nothing is open. Possible follow-ups: try Vulkan, now the default, on an AMD card, an integrated GPU and a Mac before a release; render distance 32; look at the 1.8.9 menu once in the game.
 
 ## Scope, as the user set it on 2026-12-21
 **"I want these to be for all versions and built in."** So:
