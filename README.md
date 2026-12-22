@@ -8,6 +8,8 @@ Snowball Client is a legitimate client-side customisation, accessibility and per
 It contains no ESP, X-ray, combat automation, reach, aim assistance, player tracking or anti-cheat
 bypasses.
 
+**Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.**
+
 ```
 snowball-client/
 ├── client/        Snowball Client (Fabric; one source tree built for Minecraft 26.2 and 1.21.11
