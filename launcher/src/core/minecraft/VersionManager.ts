@@ -57,6 +57,7 @@ export function mergeVersionJson(parent: VersionJson, child: VersionJson): Versi
         ? {
             game: [...(parent.arguments?.game ?? []), ...(child.arguments?.game ?? [])],
             jvm: [...(parent.arguments?.jvm ?? []), ...(child.arguments?.jvm ?? [])],
+            'default-user-jvm': child.arguments?.['default-user-jvm'] ?? parent.arguments?.['default-user-jvm'],
           }
         : undefined,
     minecraftArguments: child.minecraftArguments ?? parent.minecraftArguments,

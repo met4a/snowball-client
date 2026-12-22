@@ -49,6 +49,36 @@ describe('launch arguments', () => {
     expect(plan.args.join(' ')).not.toContain('${');
   });
 
+  it("adds Mojang's Java settings for the version, never over the player's own", () => {
+    const root = tempDir();
+    const version: VersionJson = {
+      ...modernVersion,
+      arguments: {
+        ...modernVersion.arguments,
+        // As in 26.2's version file.
+        'default-user-jvm': [
+          { value: ['-Xms2G', '-Xmx4G', '-XX:+UseCompactObjectHeaders', '-XX:+AlwaysPreTouch', '-XX:+UseStringDeduplication'] },
+          { rules: [{ action: 'allow', os: { name: 'osx' } }, { action: 'allow', os: { name: 'linux' } }, { action: 'allow', os: { name: 'windows', versionRange: { min: '10.0.17134' } } }], value: ['-XX:+UseZGC'] },
+          { rules: [{ action: 'allow', os: { name: 'windows', versionRange: { max: '10.0.17134' } } }], value: ['-XX:+UnlockExperimentalVMOptions', '-XX:+UseG1GC', '-XX:MaxGCPauseMillis=50'] },
+        ],
+      },
+    };
+    const flags = (maxMb: number, own: string[], osVersion = '10.0.26300', v = version) => {
+      const instance = normalizeInstanceConfig({ id: 'T', name: 'T', minecraftVersion: '26.2', memory: { minMb: 1024, maxMb }, jvmArgs: own }, 'T');
+      const plan = buildLaunchPlan({ instance, gameDir: root, version: v, paths: createLauncherPaths(root), account: { name: 'a', uuid: 'b', accessToken: 'c', type: 'offline' }, nativesDir: root, launcherName: 'x', launcherVersion: '1', ruleContext: { ...ctx, osVersion } });
+      return plan.jvmArgs.filter((a) => /^-X(X|m[sx])/.test(a));
+    };
+    const heap = ['-Xms1024M', '-Xmx7680M'];
+    const always = ['-XX:+UseCompactObjectHeaders', '-XX:+AlwaysPreTouch', '-XX:+UseStringDeduplication'];
+    expect(flags(7680, [])).toEqual([...heap, ...always, '-XX:+UseZGC']);
+    expect(flags(7680, [], '10.0.16299')).toEqual([...heap, ...always, '-XX:+UnlockExperimentalVMOptions', '-XX:+UseG1GC', '-XX:MaxGCPauseMillis=50']);
+    // The player's collector replaces the whole set; any other setting of theirs comes last, where it wins.
+    expect(flags(7680, ['-XX:+UseG1GC'])).toEqual([...heap, '-XX:+UseG1GC']);
+    expect(flags(7680, ['-XX:-UseCompactObjectHeaders'])).toEqual([...heap, ...always, '-XX:+UseZGC', '-XX:-UseCompactObjectHeaders']);
+    expect(flags(2048, [])).toEqual(['-Xms1024M', '-Xmx2048M']);
+    expect(flags(7680, [], '10.0.26300', modernVersion)).toEqual(heap);
+  });
+
   it('rejects control characters from instance arguments', () => {
     const root = tempDir();
     const instance = normalizeInstanceConfig({ id: 'T', name: 'T', minecraftVersion: '26.2' }, 'T');

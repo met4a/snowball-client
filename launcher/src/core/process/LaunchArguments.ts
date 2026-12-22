@@ -60,6 +60,19 @@ function substitute(arg: string, vars: Record<string, string>): string {
   return arg.replace(/\$\{([a-zA-Z_]+)\}/g, (whole, key: string) => (key in vars ? vars[key] : whole));
 }
 
+/** The heap Mojang picked its Java settings for; smaller ones keep Java's own defaults. */
+const MOJANG_HEAP_MB = 4096;
+
+/**
+ * The Java settings Mojang ships for this version (26.2 and newer: ZGC, compact object headers), minus
+ * its heap size, which the instance decides. A player who picks a garbage collector gets none of them:
+ * Java refuses to start with two.
+ */
+function mojangJvmArgs(version: VersionJson, instance: InstanceConfig, ctx: RuleContext): string[] {
+  if (instance.memory.maxMb < MOJANG_HEAP_MB || instance.jvmArgs.some((a) => /^-XX:\+Use\w*GC$/.test(a))) return [];
+  return expand(version.arguments?.['default-user-jvm'], ctx).filter((a) => !/^-Xm[sx]/.test(a));
+}
+
 /** Builds the java command line for a resolved (inheritance-flattened) version. */
 export function buildLaunchPlan(input: LaunchInput): LaunchPlan {
   const { instance, version, paths, account } = input;
@@ -103,7 +116,7 @@ export function buildLaunchPlan(input: LaunchInput): LaunchPlan {
     library_directory: paths.libraries,
   };
 
-  const jvmArgs = [`-Xms${instance.memory.minMb}M`, `-Xmx${instance.memory.maxMb}M`];
+  const jvmArgs = [`-Xms${instance.memory.minMb}M`, `-Xmx${instance.memory.maxMb}M`, ...mojangJvmArgs(version, instance, ctx)];
   if (version.arguments?.jvm) {
     jvmArgs.push(...expand(version.arguments.jvm, ctx).map((a) => substitute(a, vars)));
   } else {

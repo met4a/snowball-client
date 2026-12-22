@@ -114,6 +114,22 @@ describe('version metadata', () => {
     expect(rulesAllow(undefined, ctx)).toBe(true);
   });
 
+  it('reads version ranges, which meet without overlapping', () => {
+    const on = (osVersion: string) => ({ os: 'windows' as const, arch: 'x64', osVersion, features: {} });
+    const newer = [{ action: 'allow' as const, os: { name: 'windows', versionRange: { min: '10.0.17134' } } }];
+    const older = [{ action: 'allow' as const, os: { name: 'windows', versionRange: { max: '10.0.17134' } } }];
+    for (const [version, isNewer] of [['10.0.26300', true], ['10.0.17134', true], ['10.0.9999', false], ['6.1.7601', false]] as const) {
+      expect(rulesAllow(newer, on(version)), version).toBe(isNewer);
+      expect(rulesAllow(older, on(version)), version).toBe(!isNewer);
+    }
+  });
+
+  it('keeps the Java settings of the vanilla version under a loader profile', () => {
+    const vanilla = { id: '26.2', mainClass: 'Main', libraries: [], arguments: { game: [], jvm: [], 'default-user-jvm': ['-XX:+UseZGC'] } };
+    const fabric = { id: 'fabric-26.2', inheritsFrom: '26.2', mainClass: 'Knot', libraries: [], arguments: { game: [], jvm: [] } };
+    expect(mergeVersionJson(vanilla, fabric).arguments?.['default-user-jvm']).toEqual(['-XX:+UseZGC']);
+  });
+
   it('keeps the natives of a library a loader profile replaces (Legacy Fabric LWJGL 2)', () => {
     const natives = { windows: 'natives-windows', linux: 'natives-linux', osx: 'natives-osx' };
     const vanilla = {

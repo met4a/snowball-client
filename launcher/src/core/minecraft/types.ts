@@ -46,7 +46,8 @@ export interface VersionJson {
   type?: string;
   mainClass: string;
   minecraftArguments?: string;
-  arguments?: { game?: ArgumentValue[]; jvm?: ArgumentValue[] };
+  /** `default-user-jvm` holds the Java settings Mojang picked for this version (26.2 and newer). */
+  arguments?: { game?: ArgumentValue[]; jvm?: ArgumentValue[]; 'default-user-jvm'?: ArgumentValue[] };
   assetIndex?: { id: string; url: string; sha1: string; size: number; totalSize?: number };
   assets?: string;
   downloads?: { client?: Artifact; server?: Artifact; client_mappings?: Artifact };

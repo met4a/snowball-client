@@ -13,7 +13,7 @@ export interface RuleContext {
 
 export interface Rule {
   action: 'allow' | 'disallow';
-  os?: { name?: string; arch?: string; version?: string };
+  os?: { name?: string; arch?: string; version?: string; versionRange?: { min?: string; max?: string } };
   features?: Record<string, boolean>;
 }
 
@@ -41,6 +41,17 @@ export function rulesAllow(rules: Rule[] | undefined, ctx: RuleContext): boolean
   return allowed;
 }
 
+/** Compares dotted version numbers part by part; a missing part counts as 0. */
+function compareVersions(a: string, b: string): number {
+  const x = a.split('.');
+  const y = b.split('.');
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const d = (parseInt(x[i], 10) || 0) - (parseInt(y[i], 10) || 0);
+    if (d !== 0) return d;
+  }
+  return 0;
+}
+
 function ruleMatches(rule: Rule, ctx: RuleContext): boolean {
   if (rule.os) {
     if (rule.os.name && rule.os.name !== ctx.os) return false;
@@ -52,6 +63,10 @@ function ruleMatches(rule: Rule, ctx: RuleContext): boolean {
         return false;
       }
     }
+    // Mojang ends one rule and starts the next at the same build, so the upper end is not part of the range.
+    const { min, max } = rule.os.versionRange ?? {};
+    if (min && compareVersions(ctx.osVersion, min) < 0) return false;
+    if (max && compareVersions(ctx.osVersion, max) >= 0) return false;
   }
   if (rule.features) {
     for (const [key, value] of Object.entries(rule.features)) {
