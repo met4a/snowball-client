@@ -9,6 +9,42 @@ installer once.
 
 ---
 
+## 2.3.0
+
+### What's new
+- **More FPS on every version.** Snowball does less work for the same picture.
+  Places full of particles ran a quarter to a third faster in our tests. On 26.2
+  and 1.21.11 crowds of mobs and a full HUD gain too, and on 1.8.9 so do places
+  full of signs. If something looks wrong, each change has its own switch under
+  FPS Boost, Advanced, Engine Tweaks.
+- **26.2 starts on Vulkan.** Minecraft's newer way of using your graphics card
+  was up to 60% faster than OpenGL in our tests. It is still marked
+  experimental, and we measured it on one graphics card only.
+  - With Iris installed the game stays on OpenGL, because shaders need it. It
+    also stays there if your PC can't run Vulkan, or if you picked OpenGL
+    yourself.
+  - If the game crashes or looks wrong, open Options, Video Settings, Graphics
+    API, choose "Prefer OpenGL" and restart. Tell us which graphics card you
+    have.
+- **A new main menu** on every version, with your own skin in 3D that you can
+  turn with the mouse or the keyboard. For Minecraft's own menu, turn off
+  "Snowball main menu" under Menu & Accessibility.
+- **Fewer stutters on 26.2 and newer.** The launcher now uses the Java settings
+  Mojang ships with those versions, when the game has 4 GB of memory or more.
+
+### Changed
+- **Performance profiles no longer install Entity Culling**, for licence reasons.
+  If a profile put it in your mods folder, the launcher removes it the next time
+  you press Play, and Snowball's own Smart Culling does the job. A copy you added
+  yourself stays.
+- The launcher and the 1.8.9 client now include all their licence texts.
+
+### Fixed
+- **The Visual Quality profile starts on 26.2 again.** It installed a Sodium
+  that refuses Iris; it now installs the one Iris was made for.
+
+---
+
 ## 2.2.0
 
 ### What's new
