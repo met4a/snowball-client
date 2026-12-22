@@ -82,6 +82,30 @@ python tools/perf/scene_bench.py startup --configs docs/overhaul/data/configs-ba
 python tools/perf/analyse_scenes.py table <folder>
 ```
 
-## Baseline results
+## Results
 
-Not measured yet. The tables go here when the runs are complete.
+The baseline (2.2.0) and this branch were measured together, interleaved, on 2026-12-21, so both saw the same machine.
+
+| What | Table | Undisturbed launches a setup |
+|---|---|---|
+| 26.2, render distance 12, 16 setups | `data/final-26.2.md` | 3 or 4; 2 for 2.2.0 alone on OpenGL |
+| 1.21.11, render distance 12, 8 setups | `data/final-1.21.11.md` | 3 or 4 |
+| 1.8.9, render distance 12, 5 setups | `data/final-1.8.9.md` | 5 |
+| Start-up and reload, all versions | `data/final-startup.md` | 5 cold, 5 warm |
+| Each change against itself switched off | `data/ab-code-*.md`, `data/review-fixes-1.8.9.md` | 3 (quick settings) |
+
+**What differs from the protocol above**
+
+- **26.2 stopped early.** Five launches a setup were planned. The PC was powered off at 23:25 on 2026-12-21 in round 4, and the user chose to finish without the rest.
+- **Render distance 32 was not measured** on any version.
+- **Someone used the PC** during 11 launches on 1.21.11 and 5 on 26.2. The analysis leaves them out; their raw files are kept.
+- **A background program** (Adobe Desktop Service) used about 5% of the machine from about 15:20. Launches are interleaved, so every setup carried it alike.
+
+To finish 26.2, run the same command again; launches that exist are skipped:
+
+```bash
+python tools/perf/scene_bench.py run --configs docs/overhaul/data/configs-final.json --out <folder> --runs 5 --rd 12 --screenshots
+```
+```bash
+python tools/perf/scene_bench.py run --configs docs/overhaul/data/configs-final.json --only plain-gl,alone-old-gl,alone-new-gl,boost-old-gl,boost-new-gl,boost-old-vk,boost-new-vk --out <folder> --runs 5 --rd 32 --scenes terrain,flight
+```

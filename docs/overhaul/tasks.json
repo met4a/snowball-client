@@ -2,16 +2,17 @@
   "tasks": [
     {"id": "P0-recon", "title": "Phase 0: recon, 00-recon.md, baseline build and tests", "status": "done"},
     {"id": "P1-harness", "title": "Phase 1: dev-only benchmark harness, scenes, analysis script", "status": "done"},
-    {"id": "P1-baseline", "title": "Phase 1: baseline runs, 01-benchmark.md and data", "status": "in_progress", "note": "separate baseline stopped after 10 runs; old and new are measured together in the final round"},
-    {"id": "P1-startup", "title": "Phase 1: startup and resource reload, five cold and five warm runs", "status": "done", "note": "measured in the final batch (5 cold, 5 warm, 20 reloads per setup, all three versions): no change made start-up faster; 1.8.9 new build +0.2 s cold, being looked into. Results in PROGRESS.md"},
+    {"id": "P1-baseline", "title": "Phase 1: baseline runs, 01-benchmark.md and data", "status": "done", "note": "old and new measured together: data/final-*.md; what is missing is its own task, P1-rest"},
+    {"id": "P1-startup", "title": "Phase 1: startup and resource reload, five cold and five warm runs", "status": "done", "note": "start-up and reload level on every version, except 1.8.9 cold +0.2 s (likely the new menu's background, not confirmed in the game): data/final-startup.md"},
     {"id": "P2-upstream", "title": "Phase 2: 02-upstream.md, 02-licences.md, mod-manifest.json, THIRD_PARTY_NOTICES.md", "status": "done"},
-    {"id": "P3-plan", "title": "Phase 3: Vulkan decision for 26.2 and 03-plan.md", "status": "in_progress", "note": "only the Vulkan decision is left, from the baseline"},
-    {"id": "P4-perf", "title": "Phase 4: performance changes, one per commit, each A/B measured", "status": "in_progress", "note": "written, tested, run in game; each change is being measured against itself switched off"},
+    {"id": "P3-plan", "title": "Phase 3: Vulkan decision for 26.2 and 03-plan.md", "status": "done", "note": "Vulkan: OpenGL stays the default, reasons in 03-plan.md"},
+    {"id": "P4-perf", "title": "Phase 4: performance changes, one per commit, each A/B measured", "status": "done", "note": "each change measured against itself switched off, all kept: data/ab-code-26.2.md"},
     {"id": "P4-1.21.11", "title": "Phase 4 on 1.21.11: port each kept change, measure it there", "status": "done", "note": "All five changes measured on 1.21.11 (data/ab-code-1.21.11.md); every one helps there and stays on."},
     {"id": "P4-1.8.9", "title": "Phase 4 on 1.8.9: profile, write what helps there, measure it", "status": "done", "note": "text-layout, sign-text, particle-light kept and committed one by one; error-checks measured and dropped (data/ab-code-1.8.9.md). Review fixes (text style and colour carry-over, sign text on font change, skin retry) in 8c8a382, c51ad80, e20e280; text-layout depends on the driver mode on this machine (+8% signs in the usual mode, -6% in the fast one), so the final batch measures it again."},
-    {"id": "P4-launcher", "title": "Launcher: versions that fit each other, Java settings", "status": "in_progress", "note": "mod versions done and tested; Java settings wait for their measurement"},
-    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "in_progress", "note": "committed and checked in game on 26.2 and 1.21.11; still to do: old/new screenshots, frame cost, real skin, Mod Menu button"},
-    {"id": "P5-menu-1.8.9", "title": "Phase 5 on 1.8.9: the same new menu", "status": "in_progress", "note": "committed and checked in game; 720p and 1080p screenshots and frame cost measured in the final batch; disclaimer line restored (built and tested after the batch)"},
-    {"id": "P6-verify", "title": "Phase 6: full verification, final benchmarks, review, REPORT.md", "status": "todo"}
+    {"id": "P4-launcher", "title": "Launcher: versions that fit each other, Java settings", "status": "done", "note": "mod versions 36d6f76, Mojang's Java settings a064385; 226 launcher tests pass; not launched through the launcher itself"},
+    {"id": "P5-menu", "title": "Phase 5: new title screen with 3D player preview, screenshots, frame cost", "status": "done", "note": "screenshots in screenshots/menu, frame cost in REPORT.md; the user's own signed-in skin not tested"},
+    {"id": "P5-menu-1.8.9", "title": "Phase 5 on 1.8.9: the same new menu", "status": "done", "note": "screenshots and frame cost measured; the disclaimer line (68b107c) passes its test, not seen in the game yet"},
+    {"id": "P6-verify", "title": "Phase 6: full verification, final benchmarks, review, REPORT.md", "status": "done", "note": "build, tests, logs, review, REPORT.md; what was not verified is listed there"},
+    {"id": "P1-rest", "title": "Render distance 32, the last 23 of 80 launches on 26.2, repeats for disturbed 1.21.11 launches, OneClient as a reference", "status": "blocked", "note": "needs the PC free for about 5 hours; on 2026-12-23 the user chose to finish without it. Commands in 01-benchmark.md"}
   ]
 }

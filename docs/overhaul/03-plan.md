@@ -35,20 +35,36 @@ None of it is copied or translated from any project. Ideas 1 to 4 are general ca
 | 6 | Smart Culling | Stands down when Entity Culling is installed; one clock read per thing instead of two | Read in our code: two clock reads per entity, two mods testing the same thing | entities, blockentities | Entity Culling | Low |
 | 7 | Main menu start | The old menu waited on the network for your profile on the render thread; the new one does not | Read in our code | Start-up when offline or on a slow line | none | Low |
 
-**Judged again after these, from a new profile:** reusing entity render states, remembering block entity light, the notification and waypoint lookups in our HUD. Each is built only if it still shows up.
+**Judged again after these, from a new profile:** reusing entity render states, remembering block entity light, the notification and waypoint lookups in our HUD. Each is built only if it still shows up. **Result:** none was built. After changes 1 to 6 the slowest scene, `entities`, spends its time in Sodium building models (34%) and vanilla copying vertices to the GPU (19%), neither of which is ours to change.
 
 ## Mods and settings
 
 | Change | Why | How it enters | Licence | Measured by |
 |---|---|---|---|---|
 | Sodium and Iris versions that fit each other | The launcher takes the newest of each, and on 26.2 that pair refuses to start (Sodium 0.9.4, Iris 1.11.4) | The launcher follows the exact version Iris's Modrinth entry asks for (Sodium 0.9.2) | Both downloaded unmodified, as today | Launches or does not |
-| Java settings | Mojang ships ZGC, compact object headers and string deduplication for 26.2; our launcher passes none of them | Launcher, read from Mojang's own version file, never over the player's own flags | none | `release` with and without, all scenes, lows first |
-| ModernFix-mVUS in Maximum FPS | The profile names a project with no 26.2 build | Launcher | LGPL-3.0, downloaded | Start-up and reload; only if it helps |
-| First-run settings | OneClient ships VSync off, unlimited FPS, no entity shadows | **Not changed silently.** They change what players see. Measured separately and offered as a visible choice only if worth it | none | Same build, settings on and off |
+| Java settings (**done**: 0.1% lows +28 to +120%, average within noise) | Mojang ships ZGC, compact object headers and string deduplication for 26.2; our launcher passed none of them | Launcher, read from Mojang's own version file, never over the player's own flags | none | `release` with and without, all scenes, lows first |
+| ModernFix-mVUS in Maximum FPS (**not done**: still no 26.2 build) | The profile names a project with no 26.2 build | Launcher | LGPL-3.0, downloaded | Start-up and reload; only if it helps |
+| First-run settings (**not done**: no entity shadows is within noise in every scene) | OneClient ships VSync off, unlimited FPS, no entity shadows | **Not changed silently.** They change what players see. Measured separately and offered as a visible choice only if worth it | none | Same build, settings on and off |
 
 ## Vulkan on 26.2
 
-_Decided from the baseline; see the end of this file._
+What already exists, read from 26.2's own source and Sodium's (`notes/sodium.md`, section 2):
+
+- **The option.** Vanilla lists Graphics API in its own Video Settings (`VideoSettingsScreen`, `options.preferredGraphicsBackend()`): Default, OpenGL, Vulkan. Sodium shows the same option on its General page as "Prefer Vulkan". A player can choose Vulkan with or without Sodium; nothing for Snowball to add.
+- **The recovery path.** If the chosen backend fails to start, vanilla logs it, closes the window and tries the other one; only if both fail does the game stop with a message. After a start that did not end cleanly, a Vulkan choice is reset to Default, which tries OpenGL first. A `--graphicsBackend` launch argument skips that reset, so the launcher must not force a backend; it doesn't.
+- **What would need code** is only a different default, which the measurements below decide.
+
+**What was measured** (`data/final-26.2.md`, one PC, render distance 12): Vulkan is faster in every in-game scene. With the FPS Boost mods, against the same build on OpenGL: terrain +34%, entities +15%, signs +16%, particles +27%, HUD +61%, inventory +63%, flight +51%; 1% lows level or better everywhere.
+
+**Decision: OpenGL stays the default. Vulkan stays the player's choice, and the report recommends it to players with a graphics card of their own who don't use shaders.** Speed is not what holds it back:
+
+1. **Shaders stop working.** Iris 1.11.4, the newest for 26.2 on 2026-12-20, says so itself (read from its jar): "Iris cannot run when using Vulkan", and choosing Vulkan on its settings page warns that it "will remove your ability to use shaders". A Vulkan default would break the Visual Quality profile's purpose.
+2. **One NVIDIA card is not enough evidence for everybody.** No AMD, Intel or integrated graphics was measured, and render distance 32 was not either.
+3. **It is experimental on this version.** Sodium's changelog says so, and Mojang made Vulkan its own default only in 26.4.
+
+What would change this: the same batch on an AMD and an integrated GPU. The default could then be Vulkan where Iris is not installed.
+
+**1.21.11 and 1.8.9** have no Vulkan. The two ways to add it there are ruled out (Polydium's licence; VulkanMod drops Sodium and Iris). A player who wants it has Snowball on 26.2 already. Moving Snowball to 26.4, where Vulkan is the default and newer Iris builds have a Vulkan backend (from the research in the brief, not checked here), is the clean route to Vulkan for everyone; it needs a port to Renderpearl and SDL3 and was not part of this work.
 
 ## Rejected
 
