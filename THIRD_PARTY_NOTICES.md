@@ -34,7 +34,6 @@ When a player turns on a performance profile, the launcher downloads each mod, u
 | Lithium | LGPL-3.0 |
 | FerriteCore | MIT |
 | ImmediatelyFast | LGPL-3.0 or later |
-| Entity Culling | tr7zw Protective License |
 | ModernFix-mVUS | LGPL-3.0 or later |
 | Iris Shaders | LGPL-3.0 |
 | Fabric API, Fabric Loader | Apache-2.0 |

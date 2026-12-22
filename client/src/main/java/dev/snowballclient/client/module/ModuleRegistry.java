@@ -163,7 +163,6 @@ public final class ModuleRegistry {
 				{"mod_sodium", "Faster Rendering", "Sodium, after restart", "sodium"},
 				{"mod_lithium", "Faster Game Logic", "Lithium, after restart", "lithium"},
 				{"mod_ferritecore", "Lower Memory Use", "FerriteCore, after restart", "ferritecore"},
-				{"mod_entityculling", "Skip Hidden Mobs", "Entity Culling, after restart", "entityculling"},
 				{"mod_immediatelyfast", "Faster HUD", "ImmediatelyFast, after restart", "immediatelyfast"},
 		};
 		for (String[] e : external) {

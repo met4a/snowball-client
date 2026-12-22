@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, statSync, utimesSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { AuthManager, offlineUuid, type SecretCipher } from '../src/core/auth/AuthManager.js';
@@ -9,7 +9,7 @@ import { parseJavaMajor, parseJavaProperties, recommendMemory, validateMemory, J
 import { LogSink, Logger, redactData } from '../src/core/logging/Logger.js';
 import { mergeVersionJson, resolveLibraries } from '../src/core/minecraft/VersionManager.js';
 import { mavenPath, rulesAllow } from '../src/core/minecraft/rules.js';
-import { CONFLICT_RULES, getProfile, resolveProfile } from '../src/core/performance/PerformanceProfiles.js';
+import { CONFLICT_RULES, getProfile, PERFORMANCE_PROFILES, removeRetiredMods, resolveProfile } from '../src/core/performance/PerformanceProfiles.js';
 import { normalizeSettings, SettingsStore } from '../src/core/settings/LauncherSettings.js';
 import { sha1File } from '../src/core/util/fsutil.js';
 import { assertSafeRelativePath, safeJoin, sanitizeFileName } from '../src/core/util/paths.js';
@@ -355,6 +355,25 @@ describe('performance profiles', () => {
   it('has Sodium-based stacks and conflict rules', () => {
     expect(getProfile('fps-boost')?.mods.map((m) => m.modId)).toContain('sodium');
     expect(CONFLICT_RULES.some((r) => r.modB === 'optifabric')).toBe(true);
+  });
+
+  it('does not install Entity Culling', () => {
+    for (const profile of PERFORMANCE_PROFILES) expect(profile.mods.map((m) => m.modId)).not.toContain('entityculling');
+  });
+
+  it('removes Entity Culling a profile installed earlier, and never the player\'s own copy', async () => {
+    const game = tempDir();
+    const mods = join(game, 'mods');
+    mkdirSync(mods, { recursive: true });
+    const jar = (id: string) => makeZip({ 'fabric.mod.json': JSON.stringify({ id }) });
+    writeFileSync(join(mods, 'sodium.jar'), jar('sodium'));
+    writeFileSync(join(mods, 'entityculling-fabric-1.12.3.jar'), jar('entityculling'));
+    writeFileSync(join(mods, 'my-culling.jar'), jar('entityculling'));
+    expect(await removeRetiredMods(game, ['sodium.jar', 'entityculling-fabric-1.12.3.jar'])).toEqual(['sodium.jar']);
+    expect(readdirSync(mods).sort()).toEqual(['my-culling.jar', 'sodium.jar']);
+    writeFileSync(join(mods, 'entityculling-fabric-1.12.3.jar.disabled'), jar('entityculling'));
+    expect(await removeRetiredMods(game, ['entityculling-fabric-1.12.3.jar', 'gone.jar'])).toEqual(['gone.jar']);
+    expect(readdirSync(mods).sort()).toEqual(['my-culling.jar', 'sodium.jar']);
   });
 
   it('resolves Modrinth files and reports unavailable mods', async () => {

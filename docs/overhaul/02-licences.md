@@ -16,7 +16,7 @@ No code from any project below was copied into Snowball.
 |---|---|---|---|---|
 | Sodium | PolyForm Shield 1.0.0 | **No** without CaffeineMC's written permission | Yes, unmodified, as today | Not for a product that competes with Sodium. Don't patch its internals |
 | Polydium | PolyForm Shield 1.0.0 | **No** | **No** | Polyfrost ships it in OneClient, which Snowball competes with. Study only |
-| Entity Culling | tr7zw Protective License | **No** | Today's profiles do; **open question** | No use for commercial advantage, and Snowball sells Snowball+. Ask the author |
+| Entity Culling | tr7zw Protective License | **No** | **No**, since 2.3.0 | Its licence does not fit. Taken out of the profiles; Smart Culling does the job |
 | MoreCulling | GPL-3.0 | **No** | Not without asking | Its page asks clients for permission first |
 | Lithium | LGPL-3.0 | With notices and source offer | Yes | |
 | FerriteCore | MIT | Yes, with notice | Yes | |
@@ -58,9 +58,9 @@ No code from any project below was copied into Snowball.
 
 Collected in [`THIRD_PARTY_NOTICES.md`](../../THIRD_PARTY_NOTICES.md), which did not exist before.
 
-## To report, not changed
+## Fixed in 2.3.0
 
-1. **Entity Culling in two launcher profiles.** The licence bars use for commercial advantage; Snowball sells Snowball+. Ask tr7zw, or take the mod out of the profiles. Snowball's own Smart Culling does a similar job without it.
-2. **The 1.8.9 client jar carries no copy of Snowball's `LICENSE`.** The other two do.
-3. **`lazy-val` (MIT)** ships in the launcher without its licence text. `THIRD_PARTY_NOTICES.md` now names it.
-4. **The images in `client/tools/source-logos/`** have no written statement of where they came from.
+1. **Entity Culling** is out of the launcher profiles and the in-game mod switches. The launcher also removes the copy a profile installed earlier, never one the player added.
+2. **The 1.8.9 client jar** now carries Snowball's `LICENSE`, like the other two.
+3. **`lazy-val` (MIT):** its licence text now ships with the launcher, in `THIRD_PARTY_NOTICES.md` in the install's resources folder.
+4. **The images in `client/tools/source-logos/`:** the commit that added them (`658d119`) calls them hand-drawn, original artwork.

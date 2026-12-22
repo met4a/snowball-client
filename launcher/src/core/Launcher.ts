@@ -17,7 +17,7 @@ import { usesLwjgl2, VersionManager } from './minecraft/VersionManager.js';
 import { ModLoaderRegistry } from './modloader/ModLoaderRegistry.js';
 import { ModManager, type ModIssue } from './mods/ModManager.js';
 import { ModrinthService } from './mods/Modrinth.js';
-import { getProfile, installProfile, PERFORMANCE_PROFILES, resolveProfile } from './performance/PerformanceProfiles.js';
+import { getProfile, installProfile, PERFORMANCE_PROFILES, removeRetiredMods, resolveProfile } from './performance/PerformanceProfiles.js';
 import { scanJars, type ScanReport } from './security/ModScanner.js';
 import { GameActivityInterpreter } from './process/GameOutput.js';
 import { buildLaunchPlan } from './process/LaunchArguments.js';
@@ -438,6 +438,13 @@ export class Launcher extends EventEmitter {
       if (config.pendingFabricApi) {
         stage(`Installing ${fabricApiFor(mc).name}`);
         await this.installPendingFabricApi(instanceId, signal);
+      }
+      const left = await removeRetiredMods(gameDir, config.managedMods);
+      if (left.length !== config.managedMods.length) {
+        config = await this.instances.update(instanceId, (c) => {
+          c.managedMods = left;
+        });
+        this.activity.add(instanceId, 'info', "Removed Entity Culling: performance profiles no longer install it. Snowball's Smart Culling takes over");
       }
       const requests = await this.mods.applyClientRequests(gameDir);
       // A profile chosen at creation (or in-game) is installed on the first launch that needs it. Its optimisation

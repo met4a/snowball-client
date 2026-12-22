@@ -1,7 +1,7 @@
 {
   "name": "snowball-client-launcher",
   "productName": "Snowball Client Launcher",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Instance-based Minecraft launcher for Snowball Client",
   "license": "MIT",
   "main": "dist/main/main.js",
@@ -35,6 +35,14 @@
         "filter": [
           "*.jar"
         ]
+      },
+      {
+        "from": "../LICENSE",
+        "to": "LICENSE.snowball.txt"
+      },
+      {
+        "from": "../THIRD_PARTY_NOTICES.md",
+        "to": "THIRD_PARTY_NOTICES.md"
       }
     ],
     "icon": "build-resources/icon.png",

@@ -15,7 +15,7 @@ Every speed below comes from benchmark runs made on 2026-12-21 on one PC, with r
 
 ## What changed
 
-All of it is in Snowball's own jar, on every version it applies to. Sodium, Iris, Entity Culling and the other mods stay unmodified downloads by the launcher.
+All of it is in Snowball's own jar, on every version it applies to. Sodium, Iris and the other mods stay unmodified downloads by the launcher.
 
 | Change | Versions | What it does | Commit |
 |---|---|---|---|
@@ -181,6 +181,7 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 
 ## Not verified
 
+- **FPS with mods without Entity Culling.** Every "with mods" number was measured with Entity Culling 1.12.3, which the profile no longer installs since 2.3.0. Snowball's Smart Culling does that job now; the difference was not measured. "Snowball alone" and Visual Quality are not affected.
 - **Render distance 32**: not measured on any version.
 - **26.2 has fewer launches than the five planned.** 2.2.0 alone on OpenGL has only two, so "alone, 2.2.0 against new" on 26.2 is the weakest comparison here.
 - **Other hardware**: one PC, one NVIDIA card. No AMD, Intel or integrated graphics, no Mac, and no slower processor. This matters most for the Vulkan default.
@@ -202,14 +203,13 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 - **Exclusive fullscreen on Vulkan** was listed by Mojang as not working in the 26.2 snapshots (MC-307383); whether the release fixed it was not checked.
 - **Mojang's Java settings** use more processor time in the background in exchange for shorter pauses.
 
-## Permissions pending
+## Licences
 
-Nothing Snowball ships needs a permission: no third-party code is bundled or copied. Found and reported, not changed (`02-licences.md`):
+Nothing Snowball ships needs a permission: no third-party code is bundled or copied. Settled in 2.3.0 (`02-licences.md`):
 
-1. **Entity Culling** is downloaded by two launcher profiles; its licence bars use for commercial advantage, and Snowball sells Snowball+. Ask tr7zw, or take it out of the profiles (Smart Culling then does the job).
-2. The **1.8.9 client jar** carries no copy of Snowball's `LICENSE`; the other two do.
-3. **`lazy-val`** ships in the launcher without its licence text.
-4. The images in **`client/tools/source-logos/`** have no record of where they came from.
+1. **Entity Culling** is out of the launcher profiles, and the launcher removes the copy a profile installed earlier. Smart Culling does the job.
+2. The **1.8.9 client jar** carries Snowball's `LICENSE`, like the other two.
+3. **`lazy-val`**'s licence text ships with the launcher, in `THIRD_PARTY_NOTICES.md`.
 
 ## How to switch each change off
 

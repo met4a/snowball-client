@@ -8,6 +8,9 @@ Branch `overhaul/perf-and-menu`, local only, never pushed. Based on released 2.2
 - **Phase 2**: `02-upstream.md`, `02-licences.md`, `THIRD_PARTY_NOTICES.md`, `mod-manifest.json`.
 - **Phase 3**: `03-plan.md`, with the Vulkan decision.
 
+## 2.3.0
+The user asked on 2026-12-23 to settle the licences and release. Entity Culling is out of the profiles, the missing licence texts ship, version 2.3.0. Release steps are the ones 2.2.0 used (`../v3/PROGRESS.md`): Mac checks from a `ci/` branch first, then `main`, the tag, a local `npm run dist` and the release on met4a/snowball-website.
+
 ## Finished 2026-12-23
 The user chose to finish without the rest of the benchmark ("Finish without it"). `REPORT.md` has the outcome. Nothing is running.
 - Build and tests at `a064385`: 26.2 and 1.21.11 321 tests each, 0 failures, 1 skipped; 1.8.9 builds; launcher 226 tests, 0 failures, typecheck clean.

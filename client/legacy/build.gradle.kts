@@ -93,6 +93,11 @@ tasks {
         options.compilerArgs.addAll(listOf("-Xmaxerrs", "5000"))
     }
 
+    // remapJar copies it into the jar players get.
+    jar {
+        from(rootDir.resolve("../../LICENSE")) { rename { "${it}_snowball-client" } }
+    }
+
     processResources {
         val props = mapOf("version" to modVersion, "minecraft" to minecraftVersion, "java" to javaVersion.toString())
         inputs.properties(props)

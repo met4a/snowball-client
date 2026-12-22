@@ -25,7 +25,7 @@
   // Categories and rows as ModuleCategory and ModuleRegistry have them in Snowball Client 1.11.0.
   const CATS = [
     { name: 'CLIENT', rows: ['client_hud', 'presets', 'hud_layout', 'interface', 'cosmetics', 'skins', 'menu_3d', 'watermark', 'custom_text', 'fps_counter', 'ping_display', 'coordinates', 'direction_hud', 'memory_usage', 'pack_display', 'anti_crash'] },
-    { name: 'FPS BOOST', cards: true, rows: ['fps_boost', 'smart_culling', 'advanced', 'mod_sodium', 'mod_lithium', 'mod_ferritecore', 'mod_entityculling', 'mod_immediatelyfast', 'animation_optimization', 'inactive_fps', 'particle_limiter', 'performance_advisor'] },
+    { name: 'FPS BOOST', cards: true, rows: ['fps_boost', 'smart_culling', 'advanced', 'mod_sodium', 'mod_lithium', 'mod_ferritecore', 'mod_immediatelyfast', 'animation_optimization', 'inactive_fps', 'particle_limiter', 'performance_advisor'] },
     { name: 'RENDER', rows: ['fps_boost', 'smart_culling', 'fov_settings', 'weather_effects', 'potion_hud', 'no_hurt_shake', 'low_fire', 'block_outline', 'time_changer', 'zoom', 'freelook', 'third_person'] },
     { name: 'PVP', rows: ['crosshair', 'armor_hud', 'cps_counter', 'combo_counter', 'reach_display', 'target_info', 'crystal_glow'] },
     { name: 'MOVE', rows: ['speed_display', 'toggle_sprint'] },
@@ -75,7 +75,6 @@
     mod_sodium: ['Faster Rendering', 'Sodium, after restart', 't', false, false, 'MISSING', true],
     mod_lithium: ['Faster Game Logic', 'Lithium, after restart', 't', false, false, 'MISSING', true],
     mod_ferritecore: ['Lower Memory Use', 'FerriteCore, after restart', 't', false, false, 'MISSING', true],
-    mod_entityculling: ['Skip Hidden Mobs', 'Entity Culling, after restart', 't', false, false, 'MISSING', true],
     mod_immediatelyfast: ['Faster HUD', 'ImmediatelyFast, after restart', 't', false, false, 'MISSING', true],
     animation_optimization: ['Animation Optimization', 'Slower animated textures', 't', false, true, null, true],
     inactive_fps: ['Background FPS Limit', 'Lower FPS when tabbed out', 't', true, true, null, true],

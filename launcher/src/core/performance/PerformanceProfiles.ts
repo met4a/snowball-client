@@ -5,7 +5,7 @@ import type { DownloadManager } from '../download/DownloadManager.js';
 import type { PerformanceProfileId } from '../instance/InstanceManager.js';
 import { getLogger } from '../logging/Logger.js';
 import { pickVersion, type ModrinthVersion } from '../mods/Modrinth.js';
-import { folderProtection } from '../snowball/protection.js';
+import { folderProtection, readModId } from '../snowball/protection.js';
 import { safeJoin, sanitizeFileName } from '../util/paths.js';
 
 const log = getLogger('performance');
@@ -29,17 +29,22 @@ const SODIUM: OptimizationMod = { slug: 'sodium', modId: 'sodium', name: 'Sodium
 const LITHIUM: OptimizationMod = { slug: 'lithium', modId: 'lithium', name: 'Lithium' };
 const FERRITE: OptimizationMod = { slug: 'ferrite-core', modId: 'ferritecore', name: 'FerriteCore' };
 const IMMEDIATELY_FAST: OptimizationMod = { slug: 'immediatelyfast', modId: 'immediatelyfast', name: 'ImmediatelyFast' };
-const ENTITY_CULLING: OptimizationMod = { slug: 'entityculling', modId: 'entityculling', name: 'Entity Culling' };
 const MODERNFIX: OptimizationMod = { slug: 'modernfix', modId: 'modernfix', name: 'ModernFix' };
 const IRIS: OptimizationMod = { slug: 'iris', modId: 'iris', name: 'Iris Shaders' };
 
 /** Fabric optimisation stacks. Every stack is Sodium-based, so none of them can collide with OptiFine. */
 export const PERFORMANCE_PROFILES: PerformanceProfile[] = [
   { id: 'balanced', name: 'Balanced', description: 'Rendering, logic and memory optimisations with no visual changes.', mods: [SODIUM, LITHIUM, FERRITE] },
-  { id: 'fps-boost', name: 'FPS Boost', description: 'Balanced plus faster HUD rendering and entity culling.', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST, ENTITY_CULLING] },
-  { id: 'maximum-fps', name: 'Maximum FPS', description: 'Everything in FPS Boost, plus ModernFix on the Minecraft versions it supports (not 1.21.11 or 26.2).', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST, ENTITY_CULLING, MODERNFIX] },
+  { id: 'fps-boost', name: 'FPS Boost', description: 'Balanced plus faster HUD rendering.', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST] },
+  { id: 'maximum-fps', name: 'Maximum FPS', description: 'Everything in FPS Boost, plus ModernFix on the Minecraft versions it supports (not 1.21.11 or 26.2).', mods: [SODIUM, LITHIUM, FERRITE, IMMEDIATELY_FAST, MODERNFIX] },
   { id: 'visual-quality', name: 'Visual Quality', description: 'Sodium with Iris for shader packs, plus memory savings.', mods: [SODIUM, IRIS, FERRITE, IMMEDIATELY_FAST] },
 ];
+
+/**
+ * Mods profiles installed before 2.3.0 and no longer do, for their licence. Snowball's own Smart
+ * Culling does Entity Culling's job.
+ */
+const RETIRED_MODS = new Set(['entityculling']);
 
 export interface ConflictRule {
   kind: 'conflict' | 'requires';
@@ -139,4 +144,24 @@ export async function installProfile(gameDir: string, previouslyManaged: string[
   );
   log.info('Installed performance profile', { files: [...keep] });
   return [...keep];
+}
+
+/**
+ * Removes retired mods a profile installed earlier. Only the launcher's own files are looked at: a
+ * copy the player added is theirs to keep. Returns the managed files that are left.
+ */
+export async function removeRetiredMods(gameDir: string, managed: string[]): Promise<string[]> {
+  const modsDir = join(gameDir, 'mods');
+  const left: string[] = [];
+  for (const name of managed) {
+    const paths = [name, name + '.disabled'].map((file) => safeJoin(modsDir, file)).filter((path) => existsSync(path));
+    const ids = await Promise.all(paths.map(readModId));
+    if (!ids.some((id) => id !== null && RETIRED_MODS.has(id))) {
+      left.push(name);
+      continue;
+    }
+    for (const path of paths) await rm(path);
+    log.info('Removed a mod profiles no longer install', { file: name });
+  }
+  return left;
 }
