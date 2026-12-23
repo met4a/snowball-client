@@ -11,6 +11,11 @@ Branch `overhaul/perf-and-menu`, local only, never pushed. Based on released 2.2
 ## 2.3.0
 The user asked on 2026-12-23 to settle the licences and release. Entity Culling is out of the profiles, the missing licence texts ship, version 2.3.0. Release steps are the ones 2.2.0 used (`../v3/PROGRESS.md`): Mac checks from a `ci/` branch first, then `main`, the tag, a local `npm run dist` and the release on met4a/snowball-website.
 
+Checked before the release:
+- Game tests: 26.2 on OpenGL and on Vulkan, 1.21.11 on OpenGL, all passed (in a copy of the repo, so `npm run dist` skipped its own run). On Vulkan they first crashed twice because of Fabric's test API (`52bf4d4`).
+- Launcher: 228 tests. 26.2 and 1.8.9 started through the launcher's own code on Windows: 26.2 came up on Vulkan, and the Entity Culling copy an older profile had installed was removed.
+- Macs: 1.21.11 starts on Intel. 26.2 closes on Intel right after "Backend library", as 2.1.0 and 2.2.0 did there. GitHub had no Apple Silicon machine free, so 26.2 on Vulkan there is unknown. Mac files wait for that result.
+
 ## Finished 2026-12-23
 The user chose to finish without the rest of the benchmark ("Finish without it"). `REPORT.md` has the outcome. Nothing is running.
 - Build and tests at `a064385`: 26.2 and 1.21.11 321 tests each, 0 failures, 1 skipped; 1.8.9 builds; launcher 226 tests, 0 failures, typecheck clean.

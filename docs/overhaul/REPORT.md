@@ -161,9 +161,9 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 ## What was checked
 
 - **Build and tests:** all three versions build. Before the Vulkan default, 26.2 and 1.21.11 had 321 tests each, 0 failures, 1 skipped as before; its own results are below. Launcher: 226 tests, 0 failures. 1.8.9 has no unit tests of its own.
-- **In the game:** the game tests on 26.2 and 1.21.11 passed: singleplayer world, menu switch, every screen the menu links to. 1.8.9's menu was checked by launching it and looking at screenshots. These ran before the last three code commits (the 1.8.9 disclaimer line, the launcher's Java settings and the Vulkan default).
+- **In the game:** the game tests on 26.2 and 1.21.11 passed: singleplayer world, menu switch, every screen the menu links to. 1.8.9's menu was checked by launching it and looking at screenshots. They ran again for 2.3.0: 26.2 on OpenGL and on Vulkan, 1.21.11 on OpenGL, all passed.
 - **Logs:** every benchmark launch ended cleanly, with no mixin conflicts and the same warnings as 2.2.0. The new menu adds one log error for an account that can't reach Realms ("Couldn't connect to realms"), the same one plain Minecraft logs.
-- **Vulkan and OpenGL:** every scene drew correctly on both with all changes on.
+- **Vulkan and OpenGL:** every scene drew correctly on both with all changes on. The window was also resized 30 times in a row on Vulkan, without an error. The game tests first crashed there (`VK_ERROR_DEVICE_LOST`) because of a fault in Fabric's test API, which players don't have; the test mod now guards against it (`52bf4d4`).
 - **The Vulkan default:** 26.2 was started to the main menu eight times on 2026-12-23, windowed. Default gives Vulkan, alone and with the FPS Boost mods. OpenGL is used with Iris, with "Prefer OpenGL" picked, with the Engine Tweaks switch off, with no Vulkan driver (no failed attempt, no error), and after a start that never reached the menu, whether the setting was Default or Vulkan. No new warnings or mixin trouble. After this change 26.2 passes 327 tests and 1.21.11 321, 0 failures, 1 skipped each; 1.21.11's jar contains none of it.
 - **Skin:** a real skin with outer layer and cape was shown correctly, using a public account.
 - **Review:** a fresh read-only review of the whole diff found six faults, all on 1.8.9, all fixed (`data/review-fixes-1.8.9.md`).
@@ -185,7 +185,6 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 - **Render distance 32**: not measured on any version.
 - **26.2 has fewer launches than the five planned.** 2.2.0 alone on OpenGL has only two, so "alone, 2.2.0 against new" on 26.2 is the weakest comparison here.
 - **Other hardware**: one PC, one NVIDIA card. No AMD, Intel or integrated graphics, no Mac, and no slower processor. This matters most for the Vulkan default.
-- **The game tests on Vulkan**: only the scenes above were looked at there. The full game tests ran on OpenGL.
 - **Java settings**: measured with a 7.5 GB heap and 16 processor threads. ZGC works alongside the game, so a 4-thread PC may lose average FPS.
 - **The disclaimer line on 1.8.9** passes its test but has not been seen in the game. The 1.8.9 menu pictures predate it.
 - **1.8.9's extra 0.2 s**: the likely cause is painting the new menu's background, which takes 0.23 to 0.25 s the first time in a fresh Java process. Not confirmed in the game.
