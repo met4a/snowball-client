@@ -7,6 +7,7 @@
 	"entrypoints": {
 		"fabric-client-gametest": ["dev.snowballclient.gametest.SnowballMenuGameTest", "dev.snowballclient.gametest.SnowballFlickerGameTest", "dev.snowballclient.gametest.SnowballRenderGameTest", "dev.snowballclient.gametest.SnowballSkyGameTest", "dev.snowballclient.gametest.SnowballSkinsGameTest", "dev.snowballclient.gametest.SnowballSpatialGameTest", "dev.snowballclient.gametest.SnowballAntiCrashGameTest", "dev.snowballclient.gametest.SnowballMapArtGameTest", "dev.snowballclient.gametest.SnowballSceneCapture", "dev.snowballclient.gametest.SnowglassGameTest", "dev.snowballclient.gametest.SnowballSpotifyGameTest", "dev.snowballclient.gametest.SnowballUtilsGameTest"]
 	},
+	"mixins": ["snowballclient-gametest.mixins.json"],
 	"depends": {
 		"snowballclient": "*"
 	}
