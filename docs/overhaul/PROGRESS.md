@@ -14,7 +14,13 @@ The user asked on 2026-12-23 to settle the licences and release. Entity Culling 
 Checked before the release:
 - Game tests: 26.2 on OpenGL and on Vulkan, 1.21.11 on OpenGL, all passed (in a copy of the repo, so `npm run dist` skipped its own run). On Vulkan they first crashed twice because of Fabric's test API (`52bf4d4`).
 - Launcher: 228 tests. 26.2 and 1.8.9 started through the launcher's own code on Windows: 26.2 came up on Vulkan, and the Entity Culling copy an older profile had installed was removed.
-- Macs: 1.21.11 starts on Intel. 26.2 closes on Intel right after "Backend library", as 2.1.0 and 2.2.0 did there. GitHub had no Apple Silicon machine free, so 26.2 on Vulkan there is unknown. Mac files wait for that result.
+- Macs: 1.21.11 starts on Intel. 26.2 closes on Intel right after "Backend library", as 2.1.0 and 2.2.0 did there. GitHub had no Apple Silicon machine free until the tag's run (`51254935710`): there 1.21.11 and 26.2 start, 26.2 on Vulkan (MoltenVK), and 1.8.9 fails with "Could not create pixel format" as it did for 2.2.0.
+
+**Released on 2026-12-23** as the latest release on met4a/snowball-website, Windows first and the Mac app the same day:
+- `main` was fast-forwarded to `f1d1391` and tagged `2.3.0`. GitHub's own Windows build of the tag passed.
+- The installers were built on the user's PC with `npm run dist` at `51e743c`; only test code and notes changed after that. They are not signed, like every release so far.
+- `latest.yml` in public says 2.3.0 and matches the installer, so installed Windows launchers update themselves. `latest-mac.yml` stayed on 2.2.0 until the Mac files were up, because without one Mac launchers show an update error.
+- Website: Windows downloads and checksums on 2.3.0 (`252a9e9` here, `085b5bb` in the website repo), read back live. The Mac downloads followed after the Apple Silicon check.
 
 ## Finished 2026-12-23
 The user chose to finish without the rest of the benchmark ("Finish without it"). `REPORT.md` has the outcome. Nothing is running.

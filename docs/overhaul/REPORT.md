@@ -184,7 +184,7 @@ Only 1.8.9's difference is outside the noise. Resource reloads are level (about 
 - **FPS with mods without Entity Culling.** Every "with mods" number was measured with Entity Culling 1.12.3, which the profile no longer installs since 2.3.0. Snowball's Smart Culling does that job now; the difference was not measured. "Snowball alone" and Visual Quality are not affected.
 - **Render distance 32**: not measured on any version.
 - **26.2 has fewer launches than the five planned.** 2.2.0 alone on OpenGL has only two, so "alone, 2.2.0 against new" on 26.2 is the weakest comparison here.
-- **Other hardware**: one PC, one NVIDIA card. No AMD, Intel or integrated graphics, no Mac, and no slower processor. This matters most for the Vulkan default.
+- **Other hardware**: one PC, one NVIDIA card. No AMD, Intel or integrated graphics and no slower processor. On Macs only that the game starts was checked, on GitHub's machines: 26.2 does on Apple Silicon, on Vulkan, and closes on Intel, as it did with 2.2.0. This matters most for the Vulkan default.
 - **Java settings**: measured with a 7.5 GB heap and 16 processor threads. ZGC works alongside the game, so a 4-thread PC may lose average FPS.
 - **The disclaimer line on 1.8.9** passes its test but has not been seen in the game. The 1.8.9 menu pictures predate it.
 - **1.8.9's extra 0.2 s**: the likely cause is painting the new menu's background, which takes 0.23 to 0.25 s the first time in a fresh Java process. Not confirmed in the game.
